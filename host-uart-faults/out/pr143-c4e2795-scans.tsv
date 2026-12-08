@@ -1,0 +1,127 @@
+subject	scenario	busy	scan	truth_match	result	start_ms	elapsed_ms	commands
+pr143-c4e2795	none	queues	1	1	E:ok	10000	2150	3
+pr143-c4e2795	none	queues	2	0	U:ok	15150	2150	3
+pr143-c4e2795	none	queues	3	1	E:ok	20300	2150	3
+pr143-c4e2795	none	queues	4	0	U:ok	25450	2150	3
+pr143-c4e2795	none	queues	5	1	E:ok	30600	2150	3
+pr143-c4e2795	none	queues	6	0	U:ok	35750	2150	3
+pr143-c4e2795	none	queues	7	1	E:ok	40900	2150	3
+pr143-c4e2795	none	queues	8	0	U:ok	46050	2150	3
+pr143-c4e2795	none	queues	9	1	E:ok	51200	2150	3
+pr143-c4e2795	none	drops	1	1	E:ok	10000	2150	3
+pr143-c4e2795	none	drops	2	0	U:ok	15150	2150	3
+pr143-c4e2795	none	drops	3	1	E:ok	20300	2150	3
+pr143-c4e2795	none	drops	4	0	U:ok	25450	2150	3
+pr143-c4e2795	none	drops	5	1	E:ok	30600	2150	3
+pr143-c4e2795	none	drops	6	0	U:ok	35750	2150	3
+pr143-c4e2795	none	drops	7	1	E:ok	40900	2150	3
+pr143-c4e2795	none	drops	8	0	U:ok	46050	2150	3
+pr143-c4e2795	none	drops	9	1	E:ok	51200	2150	3
+pr143-c4e2795	getImage reply lost	queues	1	1	E:ok	10000	3150	4
+pr143-c4e2795	getImage reply lost	queues	2	0	U:ok	16150	2150	3
+pr143-c4e2795	getImage reply lost	queues	3	1	E:ok	21300	2150	3
+pr143-c4e2795	getImage reply lost	queues	4	0	U:ok	26450	2150	3
+pr143-c4e2795	getImage reply lost	queues	5	1	E:ok	31600	2150	3
+pr143-c4e2795	getImage reply lost	queues	6	0	U:ok	36750	2150	3
+pr143-c4e2795	getImage reply lost	queues	7	1	E:ok	41900	2150	3
+pr143-c4e2795	getImage reply lost	queues	8	0	U:ok	47050	2150	3
+pr143-c4e2795	getImage reply lost	queues	9	1	E:ok	52200	2150	3
+pr143-c4e2795	getImage reply lost	drops	1	1	E:ok	10000	3150	4
+pr143-c4e2795	getImage reply lost	drops	2	0	U:ok	16150	2150	3
+pr143-c4e2795	getImage reply lost	drops	3	1	E:ok	21300	2150	3
+pr143-c4e2795	getImage reply lost	drops	4	0	U:ok	26450	2150	3
+pr143-c4e2795	getImage reply lost	drops	5	1	E:ok	31600	2150	3
+pr143-c4e2795	getImage reply lost	drops	6	0	U:ok	36750	2150	3
+pr143-c4e2795	getImage reply lost	drops	7	1	E:ok	41900	2150	3
+pr143-c4e2795	getImage reply lost	drops	8	0	U:ok	47050	2150	3
+pr143-c4e2795	getImage reply lost	drops	9	1	E:ok	52200	2150	3
+pr143-c4e2795	image2Tz reply lost	queues	1	1	E:rej	10000	2050	2
+pr143-c4e2795	image2Tz reply lost	queues	2	0	U:ok	15050	2150	3
+pr143-c4e2795	image2Tz reply lost	queues	3	1	E:ok	20200	2150	3
+pr143-c4e2795	image2Tz reply lost	queues	4	0	U:ok	25350	2150	3
+pr143-c4e2795	image2Tz reply lost	queues	5	1	E:ok	30500	2150	3
+pr143-c4e2795	image2Tz reply lost	queues	6	0	U:ok	35650	2150	3
+pr143-c4e2795	image2Tz reply lost	queues	7	1	E:ok	40800	2150	3
+pr143-c4e2795	image2Tz reply lost	queues	8	0	U:ok	45950	2150	3
+pr143-c4e2795	image2Tz reply lost	queues	9	1	E:ok	51100	2150	3
+pr143-c4e2795	image2Tz reply lost	drops	1	1	E:rej	10000	2050	2
+pr143-c4e2795	image2Tz reply lost	drops	2	0	U:ok	15050	2150	3
+pr143-c4e2795	image2Tz reply lost	drops	3	1	E:ok	20200	2150	3
+pr143-c4e2795	image2Tz reply lost	drops	4	0	U:ok	25350	2150	3
+pr143-c4e2795	image2Tz reply lost	drops	5	1	E:ok	30500	2150	3
+pr143-c4e2795	image2Tz reply lost	drops	6	0	U:ok	35650	2150	3
+pr143-c4e2795	image2Tz reply lost	drops	7	1	E:ok	40800	2150	3
+pr143-c4e2795	image2Tz reply lost	drops	8	0	U:ok	45950	2150	3
+pr143-c4e2795	image2Tz reply lost	drops	9	1	E:ok	51100	2150	3
+pr143-c4e2795	search reply lost	queues	1	1	E:rej	10000	3100	3
+pr143-c4e2795	search reply lost	queues	2	0	U:ok	16100	2150	3
+pr143-c4e2795	search reply lost	queues	3	1	E:ok	21250	2150	3
+pr143-c4e2795	search reply lost	queues	4	0	U:ok	26400	2150	3
+pr143-c4e2795	search reply lost	queues	5	1	E:ok	31550	2150	3
+pr143-c4e2795	search reply lost	queues	6	0	U:ok	36700	2150	3
+pr143-c4e2795	search reply lost	queues	7	1	E:ok	41850	2150	3
+pr143-c4e2795	search reply lost	queues	8	0	U:ok	47000	2150	3
+pr143-c4e2795	search reply lost	queues	9	1	E:ok	52150	2150	3
+pr143-c4e2795	search reply lost	drops	1	1	E:rej	10000	3100	3
+pr143-c4e2795	search reply lost	drops	2	0	U:ok	16100	2150	3
+pr143-c4e2795	search reply lost	drops	3	1	E:ok	21250	2150	3
+pr143-c4e2795	search reply lost	drops	4	0	U:ok	26400	2150	3
+pr143-c4e2795	search reply lost	drops	5	1	E:ok	31550	2150	3
+pr143-c4e2795	search reply lost	drops	6	0	U:ok	36700	2150	3
+pr143-c4e2795	search reply lost	drops	7	1	E:ok	41850	2150	3
+pr143-c4e2795	search reply lost	drops	8	0	U:ok	47000	2150	3
+pr143-c4e2795	search reply lost	drops	9	1	E:ok	52150	2150	3
+pr143-c4e2795	getImage reply late (1100 ms)	queues	1	1	E:WRONG#256	10000	3200	4
+pr143-c4e2795	getImage reply late (1100 ms)	queues	2	0	U:FA#256	16200	2100	3
+pr143-c4e2795	getImage reply late (1100 ms)	queues	3	1	E:WRONG#256	21300	2150	4
+pr143-c4e2795	getImage reply late (1100 ms)	queues	4	0	U:FA#256	26450	2100	3
+pr143-c4e2795	getImage reply late (1100 ms)	queues	5	1	E:WRONG#256	31550	2150	4
+pr143-c4e2795	getImage reply late (1100 ms)	queues	6	0	U:FA#256	36700	2100	3
+pr143-c4e2795	getImage reply late (1100 ms)	queues	7	1	E:WRONG#256	41800	2150	4
+pr143-c4e2795	getImage reply late (1100 ms)	queues	8	0	U:FA#256	46950	2100	3
+pr143-c4e2795	getImage reply late (1100 ms)	queues	9	1	E:WRONG#256	52050	2150	4
+pr143-c4e2795	getImage reply late (1100 ms)	drops	1	1	E:ok	10000	3200	4
+pr143-c4e2795	getImage reply late (1100 ms)	drops	2	0	U:ok	16200	2150	3
+pr143-c4e2795	getImage reply late (1100 ms)	drops	3	1	E:ok	21350	2150	3
+pr143-c4e2795	getImage reply late (1100 ms)	drops	4	0	U:ok	26500	2150	3
+pr143-c4e2795	getImage reply late (1100 ms)	drops	5	1	E:ok	31650	2150	3
+pr143-c4e2795	getImage reply late (1100 ms)	drops	6	0	U:ok	36800	2150	3
+pr143-c4e2795	getImage reply late (1100 ms)	drops	7	1	E:ok	41950	2150	3
+pr143-c4e2795	getImage reply late (1100 ms)	drops	8	0	U:ok	47100	2150	3
+pr143-c4e2795	getImage reply late (1100 ms)	drops	9	1	E:ok	52250	2150	3
+pr143-c4e2795	image2Tz reply late (1100 ms)	queues	1	1	E:rej	10000	2050	2
+pr143-c4e2795	image2Tz reply late (1100 ms)	queues	2	0	U:FA#256	15050	2100	3
+pr143-c4e2795	image2Tz reply late (1100 ms)	queues	3	1	E:WRONG#256	20150	2150	4
+pr143-c4e2795	image2Tz reply late (1100 ms)	queues	4	0	U:FA#256	25300	2100	3
+pr143-c4e2795	image2Tz reply late (1100 ms)	queues	5	1	E:WRONG#256	30400	2150	4
+pr143-c4e2795	image2Tz reply late (1100 ms)	queues	6	0	U:FA#256	35550	2100	3
+pr143-c4e2795	image2Tz reply late (1100 ms)	queues	7	1	E:WRONG#256	40650	2150	4
+pr143-c4e2795	image2Tz reply late (1100 ms)	queues	8	0	U:FA#256	45800	2100	3
+pr143-c4e2795	image2Tz reply late (1100 ms)	queues	9	1	E:WRONG#256	50900	2150	4
+pr143-c4e2795	image2Tz reply late (1100 ms)	drops	1	1	E:rej	10000	2050	2
+pr143-c4e2795	image2Tz reply late (1100 ms)	drops	2	0	U:ok	15050	2100	3
+pr143-c4e2795	image2Tz reply late (1100 ms)	drops	3	1	E:ok	20150	2150	3
+pr143-c4e2795	image2Tz reply late (1100 ms)	drops	4	0	U:ok	25300	2150	3
+pr143-c4e2795	image2Tz reply late (1100 ms)	drops	5	1	E:ok	30450	2150	3
+pr143-c4e2795	image2Tz reply late (1100 ms)	drops	6	0	U:ok	35600	2150	3
+pr143-c4e2795	image2Tz reply late (1100 ms)	drops	7	1	E:ok	40750	2150	3
+pr143-c4e2795	image2Tz reply late (1100 ms)	drops	8	0	U:ok	45900	2150	3
+pr143-c4e2795	image2Tz reply late (1100 ms)	drops	9	1	E:ok	51050	2150	3
+pr143-c4e2795	search reply late (1100 ms)	queues	1	1	E:rej	10000	3100	3
+pr143-c4e2795	search reply late (1100 ms)	queues	2	0	U:FA#256	16100	2100	3
+pr143-c4e2795	search reply late (1100 ms)	queues	3	1	E:WRONG#256	21200	2150	4
+pr143-c4e2795	search reply late (1100 ms)	queues	4	0	U:FA#256	26350	2100	3
+pr143-c4e2795	search reply late (1100 ms)	queues	5	1	E:WRONG#256	31450	2150	4
+pr143-c4e2795	search reply late (1100 ms)	queues	6	0	U:FA#256	36600	2100	3
+pr143-c4e2795	search reply late (1100 ms)	queues	7	1	E:WRONG#256	41700	2150	4
+pr143-c4e2795	search reply late (1100 ms)	queues	8	0	U:FA#256	46850	2100	3
+pr143-c4e2795	search reply late (1100 ms)	queues	9	1	E:WRONG#256	51950	2150	4
+pr143-c4e2795	search reply late (1100 ms)	drops	1	1	E:rej	10000	3100	3
+pr143-c4e2795	search reply late (1100 ms)	drops	2	0	U:ok	16100	2100	3
+pr143-c4e2795	search reply late (1100 ms)	drops	3	1	E:ok	21200	2150	3
+pr143-c4e2795	search reply late (1100 ms)	drops	4	0	U:ok	26350	2150	3
+pr143-c4e2795	search reply late (1100 ms)	drops	5	1	E:ok	31500	2150	3
+pr143-c4e2795	search reply late (1100 ms)	drops	6	0	U:ok	36650	2150	3
+pr143-c4e2795	search reply late (1100 ms)	drops	7	1	E:ok	41800	2150	3
+pr143-c4e2795	search reply late (1100 ms)	drops	8	0	U:ok	46950	2150	3
+pr143-c4e2795	search reply late (1100 ms)	drops	9	1	E:ok	52100	2150	3

@@ -1,0 +1,2 @@
+__TEXT	__DATA	__OBJC	others	dec	hex
+4346	0	0	896	5242	147a

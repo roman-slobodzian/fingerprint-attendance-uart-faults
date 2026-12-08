@@ -1,0 +1,5 @@
+In file included from drivers/stock-2.1.3/Adafruit_Fingerprint.cpp:29:
+drivers/stock-2.1.3/Adafruit_Fingerprint.h:222:11: warning: private field 'recvPacket' is not used [-Wunused-private-field]
+  222 |   uint8_t recvPacket[20];
+      |           ^
+1 warning generated.

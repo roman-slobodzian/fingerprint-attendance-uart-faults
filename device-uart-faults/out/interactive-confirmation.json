@@ -1,0 +1,14 @@
+{
+  "source": "operator confirmation and final serial/GPIO record",
+  "utc_recorded": "2026-11-22T16:32:12.120226+00:00",
+  "unregistered_finger": "Denied, D2 off",
+  "enrolled_finger": "Success, D2 on",
+  "touch_ui": "Shows scanning/results",
+  "serial_observation": "Final diagnostic logging window captured normal refusal and ID 1 acceptance, with GPIO2 readback agreeing in both cases.",
+  "firmware_sha256": "0a799db024206061650d2eafef19cfa63b23cdd745df82bc3e982bc0332bbb3e",
+  "templates_retained": [
+    1,
+    2
+  ],
+  "serial_check_complete": true
+}

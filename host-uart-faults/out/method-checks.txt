@@ -1,0 +1,17 @@
+PASS sequence gate and single use of converted image
+PASS success then failure clears decision; next scan recovers
+PASS lost/truncated/corrupt/wrong-shape responses abort at each stage (12 cases)
+PASS continuous RX bounded at 2000 ms; no commands until recovery succeeds
+PASS pre-command stale bytes refuse without TX, then clean scan succeeds
+PASS explicit recovery invalidates a partial scan
+PASS invalid profiles inhibit all commands (4 cases)
+PASS non-default full address
+PASS zero-based capacity boundaries (5 cases)
+PASS optional occupied-slot map narrows faults but cannot authenticate a match
+PASS recovery and absolute timeout across clock rollover
+PASS late reply at all stages, queue/drop: 8 correct following scans with zero idle (6 cases)
+PASS absolute deadline: 999 ms accepted, 1000 ms refused
+PASS 652 synthetic clean replies: every admitted ID at four score boundaries
+PASS last-byte read cannot bypass the absolute deadline
+PASS failed write cannot produce a decision
+16 production property groups passed (ASan/UBSan).

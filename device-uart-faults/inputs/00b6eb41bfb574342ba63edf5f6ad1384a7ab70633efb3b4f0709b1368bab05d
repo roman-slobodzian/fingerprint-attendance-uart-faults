@@ -1,0 +1,20 @@
+[platformio]
+default_envs = method
+build_dir = ../build/pio
+
+[env]
+platform = espressif32@6.10.0
+board = esp32doit-devkit-v1
+framework = arduino
+monitor_speed = 115200
+upload_speed = 115200
+build_flags = -Wall -Wextra -I../../../host-uart-faults/method
+
+[env:method]
+build_flags = ${env.build_flags} -DFP_SUBJECT=2
+
+[env:stock]
+build_flags = ${env.build_flags} -DFP_SUBJECT=0
+
+[env:pr143]
+build_flags = ${env.build_flags} -DFP_SUBJECT=1

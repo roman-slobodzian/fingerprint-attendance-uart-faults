@@ -1,0 +1,12 @@
+{"kind":"console","text":"ets Jul 29 2019 12:21:46\r\n","host_utc":"2026-11-22T16:23:09.305101+00:00"}
+{"kind":"console","text":"\r\n","host_utc":"2026-11-22T16:23:09.305729+00:00"}
+{"kind":"console","text":"rst:0x1 (POWERON_RESET),boot:0x17 (SPI_FAST_FLASH_BOOT)\r\n","host_utc":"2026-11-22T16:23:09.310531+00:00"}
+{"kind":"console","text":"configsip: 0, SPIWP:0xee\r\n","host_utc":"2026-11-22T16:23:09.313260+00:00"}
+{"kind":"console","text":"clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00\r\n","host_utc":"2026-11-22T16:23:09.318867+00:00"}
+{"kind":"console","text":"mode:DIO, clock div:2\r\n","host_utc":"2026-11-22T16:23:09.321609+00:00"}
+{"kind":"console","text":"load:0x3fff0030,len:1184\r\n","host_utc":"2026-11-22T16:23:09.324375+00:00"}
+{"kind":"console","text":"load:0x40078000,len:13232\r\n","host_utc":"2026-11-22T16:23:09.327171+00:00"}
+{"kind":"console","text":"load:0x40080400,len:3028\r\n","host_utc":"2026-11-22T16:23:09.327285+00:00"}
+{"kind":"console","text":"entry 0x400805e4\r\n","host_utc":"2026-11-22T16:23:09.330490+00:00"}
+{"kind":"console","text":"Fingerprint sensor found!\r\n","host_utc":"2026-11-22T16:23:09.570360+00:00"}
+{"kind":"live-ready","mode":"method_offline","parameters_status":0,"capacity_reported":150,"count_status":0,"template_count_reported":2,"access_gpio":2,"host_utc":"2026-11-22T16:23:09.620578+00:00"}

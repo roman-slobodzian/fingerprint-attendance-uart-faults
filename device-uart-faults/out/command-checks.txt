@@ -1,0 +1,1 @@
+PASS standard 0x04 search, capacity boundaries, compact refusals, invalid opcode/no TX

@@ -1,0 +1,11 @@
+{"kind":"console","text":"ets Jul 29 2019 12:21:46\r\n","host_utc":"2026-11-22T11:49:23.692724+00:00"}
+{"kind":"console","text":"\r\n","host_utc":"2026-11-22T11:49:23.692992+00:00"}
+{"kind":"console","text":"rst:0x1 (POWERON_RESET),boot:0x17 (SPI_FAST_FLASH_BOOT)\r\n","host_utc":"2026-11-22T11:49:23.698171+00:00"}
+{"kind":"console","text":"configsip: 0, SPIWP:0xee\r\n","host_utc":"2026-11-22T11:49:23.700955+00:00"}
+{"kind":"console","text":"clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00\r\n","host_utc":"2026-11-22T11:49:23.706572+00:00"}
+{"kind":"console","text":"mode:DIO, clock div:2\r\n","host_utc":"2026-11-22T11:49:23.709243+00:00"}
+{"kind":"console","text":"load:0x3fff0030,len:1184\r\n","host_utc":"2026-11-22T11:49:23.712068+00:00"}
+{"kind":"console","text":"load:0x40078000,len:13232\r\n","host_utc":"2026-11-22T11:49:23.714877+00:00"}
+{"kind":"console","text":"load:0x40080400,len:3028\r\n","host_utc":"2026-11-22T11:49:23.714957+00:00"}
+{"kind":"console","text":"entry 0x400805e4\r\n","host_utc":"2026-11-22T11:49:23.718329+00:00"}
+{"kind":"ready","subject":2,"cpu_mhz":240,"heap":341380,"capacity":0,"timeout_ms":1000,"guard_ms":1200,"quiet_ms":20,"recovery_limit_ms":2000,"host_utc":"2026-11-22T11:49:23.895556+00:00"}

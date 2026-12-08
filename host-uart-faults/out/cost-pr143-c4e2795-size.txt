@@ -1,0 +1,2 @@
+__TEXT	__DATA	__OBJC	others	dec	hex
+4430	0	0	896	5326	14ce

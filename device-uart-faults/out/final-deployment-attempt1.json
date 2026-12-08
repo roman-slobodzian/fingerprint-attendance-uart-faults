@@ -1,0 +1,32 @@
+{
+  "phase": "final-live-deployment",
+  "subject": "method_offline",
+  "utc": "2026-11-22T16:23:10.392216+00:00",
+  "firmware_sha256": "f0bdd1e1bfee77416efa8f421b7600f181da879bb4bc520e66417b23387f2ad3",
+  "firmware_bytes": 404336,
+  "output": "interactive-final.jsonl",
+  "test_injector": false,
+  "network": "offline",
+  "inputs": {
+    "device-uart-faults/integration/platformio.ini": "e93b97275e911e21ab072ec6d14a7f8c2cdffbb89a0d8a11b5e31405c1b32f5b",
+    "device-uart-faults/integration/src/ResearchDriver.cpp": "469fdaf889e7f0f47b150273cf9bb46249b7958daaf8a7f61ad94a6a1042b681",
+    "device-uart-faults/integration/src/main.cpp": "d4c70352542780977f7b8cdad9698fc0caf12b7afc707fb03fc2e78835be78c7",
+    "device-uart-faults/integration/lib/MqttClient/MqttClient.cpp": "0728a190e040058670055613d68175adeddcecf50f91d504babab39901df7b2d",
+    "device-uart-faults/integration/lib/OledDisplay/OledDisplay.cpp": "c885bfc887efc702d4dd381e23cbe90c44a4ded46e32bf5565e5c8b2e8c37bf1",
+    "device-uart-faults/integration/lib/ApiClient/ApiClient.cpp": "abec7bf03ba1f1748b99dd89f89fdd40dba61f52f1df622d78dc8e42a66fa792",
+    "device-uart-faults/integration/lib/SystemLogic/State.cpp": "a4a3a987db4f8f6186c1676a27c40baa773162dd26a35eeab878b76557c16731",
+    "device-uart-faults/integration/lib/SystemLogic/States.cpp": "95ae176d5308040215eeef42a9b098a9a65f388aff88dffe6a7b0be4bb38d859",
+    "device-uart-faults/integration/lib/SystemLogic/App.cpp": "8d38693f76a506ccc93cac4e7de5ed3790f6b61202c614e4a4657137c1cb3eb0",
+    "device-uart-faults/integration/lib/FailSafeFingerprint/FailSafeFingerprint.cpp": "f9f94084567482e13af966b63cc84716ed3073a3e1dd6667ec511a337f8d24f7",
+    "device-uart-faults/integration/lib/MqttClient/MqttClient.h": "432fcee0d572e8707f23d41b77b8c2e3d6c6c02e3ffc80b3f3527a1482e8b9bc",
+    "device-uart-faults/integration/lib/OledDisplay/OledDisplay.h": "9569ccaf5f1653dde689d4f830ac020451a2a47ac9fe8e8db16b8f3e558165d6",
+    "device-uart-faults/integration/lib/ApiClient/ApiClient.h": "3e9d4fc592f31189acc7ba79cb0a4fe23b446fcb3753be9990c422e87059721e",
+    "device-uart-faults/integration/lib/SystemLogic/App.h": "d6dc157a93ebcf29d119c21d21c3c487d3b47b5882cd1496b3d2a9f67669fdf5",
+    "device-uart-faults/integration/lib/SystemLogic/States.h": "cf2a7643004d9d90dd6fb6b389fc6a01e9973d86a79c4dfb7c48bef1ccf80454",
+    "device-uart-faults/integration/lib/SystemLogic/State.h": "eb0ecd77d79165c3a8200dace8ff8b37a2cb6039dbf4c0d6a22b5ae81e905f41",
+    "device-uart-faults/integration/lib/TestFaultStream/FaultStream.h": "28456a63d7dad1e9eace96b0877be38aa7d7f12e6b8a8c6654d992c17c835b7f",
+    "device-uart-faults/integration/lib/FailSafeFingerprint/FailSafeFingerprint.h": "e60efe67cc459909d90cffcb9e2a372e4af80123b0b8f974a90782e11f545e20",
+    "device-uart-faults/integration/lib/FailSafeFingerprint/SensorProfile.h": "8da21c15a71e56ef201bb9eb8ff18db56d07fc8cf1440dfc1d57523320fa492c",
+    "device-uart-faults/integration/lib/FailSafeFingerprint/AccessOutput.h": "475771036f7723a742e59c9259c2b3a71da526d222d1188b13b660569b17dc70"
+  }
+}

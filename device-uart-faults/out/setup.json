@@ -1,0 +1,11 @@
+{
+  "stage": "initial-profiling",
+  "utc": "2026-11-22T11:48:59.212662+00:00",
+  "firmware_sha256": "db87fcbe0ecbdab33c5373cc1c63f6aeb1b1c9bf26895e40458dfe050f71c658",
+  "original_flash_backup_bytes": 4194304,
+  "original_flash_backup_sha256": "3adc9b4a2e8e49d93bfce86ac0fdec5ca7411c51e6c405bcd26bb2f7237c8551",
+  "cpu_mhz": 240,
+  "uart_baud": 57600,
+  "uart_rx_pin": 16,
+  "uart_tx_pin": 17
+}

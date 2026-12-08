@@ -1,0 +1,2 @@
+__TEXT	__DATA	__OBJC	others	dec	hex
+2398	104	0	480	2982	ba6

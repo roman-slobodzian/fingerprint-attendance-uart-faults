@@ -1,0 +1,26 @@
+[
+  {
+    "kind": "evaluated-ui",
+    "subject": "stock",
+    "firmware_sha256": "52bc0b79dd44b39ddb855983ff31eb56ee6443052bb9825483707dd39e67d6cc",
+    "firmware_bytes": 432752,
+    "dram_data_bss_bytes": 26772,
+    "sections_file": "evaluated-sections/52bc0b79dd44b39ddb855983ff31eb56ee6443052bb9825483707dd39e67d6cc.txt"
+  },
+  {
+    "kind": "evaluated-ui",
+    "subject": "pr143",
+    "firmware_sha256": "2abf2d8faf4d9cbd46b989d974c145251cdcb7c035f94c518dfb85a9890af63d",
+    "firmware_bytes": 432832,
+    "dram_data_bss_bytes": 26772,
+    "sections_file": "evaluated-sections/2abf2d8faf4d9cbd46b989d974c145251cdcb7c035f94c518dfb85a9890af63d.txt"
+  },
+  {
+    "kind": "evaluated-ui",
+    "subject": "method",
+    "firmware_sha256": "10cebf6b76eaf99f1dff78065adcecf06fc32a1f4e75df6c6942271d77935f03",
+    "firmware_bytes": 435136,
+    "dram_data_bss_bytes": 26820,
+    "sections_file": "evaluated-sections/10cebf6b76eaf99f1dff78065adcecf06fc32a1f4e75df6c6942271d77935f03.txt"
+  }
+]

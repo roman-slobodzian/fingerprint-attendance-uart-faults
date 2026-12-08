@@ -1,0 +1,4 @@
+b7199a4811b448aab6ee32759d35bfda7faf2fc6319e46564665a5692a103eab  drivers/pr143-c4e2795/Adafruit_Fingerprint.cpp
+a614052ec3f49af537b2fe85d9ce53312b0181c95c08aac74c85e730f6db54bc  drivers/pr143-c4e2795/Adafruit_Fingerprint.h
+7f408a85a007fad81116a235877136917d82be8715a46c1828e77a28dda78885  drivers/stock-2.1.3/Adafruit_Fingerprint.cpp
+4a5c0ea27654e7e167262d96d7379cb7b249b7f3b2d5e471c4359c5e3423e4ab  drivers/stock-2.1.3/Adafruit_Fingerprint.h

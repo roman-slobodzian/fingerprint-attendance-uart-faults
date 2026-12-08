@@ -1,0 +1,607 @@
+{"kind":"console","text":"ets Jul 29 2019 12:21:46\r\n","host_utc":"2026-11-22T12:37:23.894332+00:00"}
+{"kind":"console","text":"\r\n","host_utc":"2026-11-22T12:37:23.894648+00:00"}
+{"kind":"console","text":"rst:0x1 (POWERON_RESET),boot:0x17 (SPI_FAST_FLASH_BOOT)\r\n","host_utc":"2026-11-22T12:37:23.899638+00:00"}
+{"kind":"console","text":"configsip: 0, SPIWP:0xee\r\n","host_utc":"2026-11-22T12:37:23.902408+00:00"}
+{"kind":"console","text":"clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00\r\n","host_utc":"2026-11-22T12:37:23.908026+00:00"}
+{"kind":"console","text":"mode:DIO, clock div:2\r\n","host_utc":"2026-11-22T12:37:23.910727+00:00"}
+{"kind":"console","text":"load:0x3fff0030,len:1184\r\n","host_utc":"2026-11-22T12:37:23.913576+00:00"}
+{"kind":"console","text":"load:0x40078000,len:13232\r\n","host_utc":"2026-11-22T12:37:23.916364+00:00"}
+{"kind":"console","text":"load:0x40080400,len:3028\r\n","host_utc":"2026-11-22T12:37:23.916458+00:00"}
+{"kind":"console","text":"entry 0x400805e4\r\n","host_utc":"2026-11-22T12:37:23.919684+00:00"}
+{"kind":"console","text":"Fingerprint sensor found!\r\n","host_utc":"2026-11-22T12:37:24.169251+00:00"}
+{"kind":"state","state":"idle","us":65194,"host_utc":"2026-11-22T12:37:24.173339+00:00"}
+{"kind":"terminal-ready","host_utc":"2026-11-22T12:37:24.196370+00:00"}
+{"subject":"stock","label":"fault0-cmd4-truth1-repeat0","device":{"kind":"state","state":"idle","us":99198},"host_utc":"2026-11-22T12:37:24.205833+00:00"}
+{"subject":"stock","label":"fault0-cmd4-truth1-repeat0","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:37:24.230698+00:00"}
+{"subject":"stock","label":"fault0-cmd4-truth1-repeat0","request":"F 0 4 1 1","kind":"begin","host_utc":"2026-11-22T12:37:24.231013+00:00"}
+{"subject":"stock","label":"fault0-cmd4-truth1-repeat0","device":{"kind":"state","state":"scanning","us":132435},"host_utc":"2026-11-22T12:37:24.238861+00:00"}
+{"subject":"stock","label":"fault0-cmd4-truth1-repeat0","device":{"kind":"state","state":"processing","us":158440},"host_utc":"2026-11-22T12:37:24.265419+00:00"}
+{"subject":"stock","label":"fault0-cmd4-truth1-repeat0","device":{"kind":"background-gap","us":52076,"max_us":52076,"calls":1769},"host_utc":"2026-11-22T12:37:24.292867+00:00"}
+{"subject":"stock","label":"fault0-cmd4-truth1-repeat0","device":{"kind":"comparison-accept","id":5},"host_utc":"2026-11-22T12:37:24.296600+00:00"}
+{"subject":"stock","label":"fault0-cmd4-truth1-repeat0","device":{"kind":"console","text":"Found ID #5\n"},"host_utc":"2026-11-22T12:37:24.297017+00:00"}
+{"subject":"stock","label":"fault0-cmd4-truth1-repeat0","device":{"kind":"state","state":"idle","us":2210722},"host_utc":"2026-11-22T12:37:26.316852+00:00"}
+{"subject":"stock","label":"fault0-cmd4-truth1-repeat0","device":{"kind":"background-gap","us":2052116,"max_us":2052116,"calls":1770},"host_utc":"2026-11-22T12:37:26.345136+00:00"}
+{"subject":"stock","label":"fault0-cmd4-truth1-repeat0","device":{"kind":"uart-trace","injected":0,"commands":3,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":"ef01ffffffff0700070000050078008b"},"host_utc":"2026-11-22T12:37:26.360043+00:00"}
+{"subject":"stock","label":"fault0-cmd4-truth1-repeat1","device":{"kind":"state","state":"idle","us":2262306},"host_utc":"2026-11-22T12:37:26.368734+00:00"}
+{"subject":"stock","label":"fault0-cmd4-truth1-repeat1","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:37:26.392916+00:00"}
+{"subject":"stock","label":"fault0-cmd4-truth1-repeat1","request":"F 0 4 1 1","kind":"begin","host_utc":"2026-11-22T12:37:26.393439+00:00"}
+{"subject":"stock","label":"fault0-cmd4-truth1-repeat1","device":{"kind":"state","state":"scanning","us":2294694},"host_utc":"2026-11-22T12:37:26.401158+00:00"}
+{"subject":"stock","label":"fault0-cmd4-truth1-repeat1","device":{"kind":"state","state":"processing","us":2320676},"host_utc":"2026-11-22T12:37:26.427574+00:00"}
+{"subject":"stock","label":"fault0-cmd4-truth1-repeat1","device":{"kind":"background-gap","us":51998,"max_us":2052116,"calls":4370},"host_utc":"2026-11-22T12:37:26.457007+00:00"}
+{"subject":"stock","label":"fault0-cmd4-truth1-repeat1","device":{"kind":"comparison-accept","id":5},"host_utc":"2026-11-22T12:37:26.458732+00:00"}
+{"subject":"stock","label":"fault0-cmd4-truth1-repeat1","device":{"kind":"console","text":"Found ID #5\n"},"host_utc":"2026-11-22T12:37:26.458879+00:00"}
+{"subject":"stock","label":"fault0-cmd4-truth1-repeat1","device":{"kind":"state","state":"idle","us":4372722},"host_utc":"2026-11-22T12:37:28.479335+00:00"}
+{"subject":"stock","label":"fault0-cmd4-truth1-repeat1","device":{"kind":"background-gap","us":2051894,"max_us":2052116,"calls":4371},"host_utc":"2026-11-22T12:37:28.507104+00:00"}
+{"subject":"stock","label":"fault0-cmd4-truth1-repeat1","device":{"kind":"uart-trace","injected":0,"commands":3,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":"ef01ffffffff0700070000050078008b"},"host_utc":"2026-11-22T12:37:28.522076+00:00"}
+{"subject":"stock","label":"fault0-cmd4-truth1-repeat2","device":{"kind":"state","state":"idle","us":4424521},"host_utc":"2026-11-22T12:37:28.530595+00:00"}
+{"subject":"stock","label":"fault0-cmd4-truth1-repeat2","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:37:28.554786+00:00"}
+{"subject":"stock","label":"fault0-cmd4-truth1-repeat2","request":"F 0 4 1 1","kind":"begin","host_utc":"2026-11-22T12:37:28.554954+00:00"}
+{"subject":"stock","label":"fault0-cmd4-truth1-repeat2","device":{"kind":"state","state":"scanning","us":4455954},"host_utc":"2026-11-22T12:37:28.562573+00:00"}
+{"subject":"stock","label":"fault0-cmd4-truth1-repeat2","device":{"kind":"state","state":"processing","us":4481930},"host_utc":"2026-11-22T12:37:28.589650+00:00"}
+{"subject":"stock","label":"fault0-cmd4-truth1-repeat2","device":{"kind":"background-gap","us":51946,"max_us":2052116,"calls":6890},"host_utc":"2026-11-22T12:37:28.616326+00:00"}
+{"subject":"stock","label":"fault0-cmd4-truth1-repeat2","device":{"kind":"comparison-accept","id":5},"host_utc":"2026-11-22T12:37:28.620235+00:00"}
+{"subject":"stock","label":"fault0-cmd4-truth1-repeat2","device":{"kind":"console","text":"Found ID #5\n"},"host_utc":"2026-11-22T12:37:28.620865+00:00"}
+{"subject":"stock","label":"fault0-cmd4-truth1-repeat2","device":{"kind":"state","state":"idle","us":6533722},"host_utc":"2026-11-22T12:37:30.639745+00:00"}
+{"subject":"stock","label":"fault0-cmd4-truth1-repeat2","device":{"kind":"background-gap","us":2051715,"max_us":2052116,"calls":6891},"host_utc":"2026-11-22T12:37:30.667994+00:00"}
+{"subject":"stock","label":"fault0-cmd4-truth1-repeat2","device":{"kind":"uart-trace","injected":0,"commands":3,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":"ef01ffffffff0700070000050078008b"},"host_utc":"2026-11-22T12:37:30.682685+00:00"}
+{"subject":"stock","label":"fault1-cmd4-truth1-repeat0","device":{"kind":"state","state":"idle","us":6584820},"host_utc":"2026-11-22T12:37:30.690755+00:00"}
+{"subject":"stock","label":"fault1-cmd4-truth1-repeat0","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:37:30.714754+00:00"}
+{"subject":"stock","label":"fault1-cmd4-truth1-repeat0","request":"F 1 4 1 1","kind":"begin","host_utc":"2026-11-22T12:37:30.714816+00:00"}
+{"subject":"stock","label":"fault1-cmd4-truth1-repeat0","device":{"kind":"state","state":"scanning","us":6615687},"host_utc":"2026-11-22T12:37:30.722041+00:00"}
+{"subject":"stock","label":"fault1-cmd4-truth1-repeat0","device":{"kind":"state","state":"processing","us":6641665},"host_utc":"2026-11-22T12:37:30.748150+00:00"}
+{"subject":"stock","label":"fault1-cmd4-truth1-repeat0","device":{"kind":"background-gap","us":51958,"max_us":2052116,"calls":9241},"host_utc":"2026-11-22T12:37:30.775474+00:00"}
+{"subject":"stock","label":"fault1-cmd4-truth1-repeat0","device":{"kind":"comparison-refusal","stage":"search","code":1},"host_utc":"2026-11-22T12:37:31.775782+00:00"}
+{"subject":"stock","label":"fault1-cmd4-truth1-repeat0","device":{"kind":"state","state":"idle","us":9693722},"host_utc":"2026-11-22T12:37:33.800365+00:00"}
+{"subject":"stock","label":"fault1-cmd4-truth1-repeat0","device":{"kind":"background-gap","us":3051923,"max_us":3051923,"calls":9242},"host_utc":"2026-11-22T12:37:33.828190+00:00"}
+{"subject":"stock","label":"fault1-cmd4-truth1-repeat0","device":{"kind":"uart-trace","injected":1,"commands":3,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":""},"host_utc":"2026-11-22T12:37:33.840209+00:00"}
+{"subject":"stock","label":"fault1-cmd4-truth1-repeat1","device":{"kind":"state","state":"idle","us":9742440},"host_utc":"2026-11-22T12:37:33.848743+00:00"}
+{"subject":"stock","label":"fault1-cmd4-truth1-repeat1","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:37:33.873860+00:00"}
+{"subject":"stock","label":"fault1-cmd4-truth1-repeat1","request":"F 1 4 1 1","kind":"begin","host_utc":"2026-11-22T12:37:33.874313+00:00"}
+{"subject":"stock","label":"fault1-cmd4-truth1-repeat1","device":{"kind":"state","state":"scanning","us":9775318},"host_utc":"2026-11-22T12:37:33.883581+00:00"}
+{"subject":"stock","label":"fault1-cmd4-truth1-repeat1","device":{"kind":"state","state":"processing","us":9801298},"host_utc":"2026-11-22T12:37:33.908445+00:00"}
+{"subject":"stock","label":"fault1-cmd4-truth1-repeat1","device":{"kind":"background-gap","us":51995,"max_us":3051923,"calls":11598},"host_utc":"2026-11-22T12:37:33.935312+00:00"}
+{"subject":"stock","label":"fault1-cmd4-truth1-repeat1","device":{"kind":"comparison-refusal","stage":"search","code":1},"host_utc":"2026-11-22T12:37:34.935033+00:00"}
+{"subject":"stock","label":"fault1-cmd4-truth1-repeat1","device":{"kind":"state","state":"idle","us":12853722},"host_utc":"2026-11-22T12:37:36.960126+00:00"}
+{"subject":"stock","label":"fault1-cmd4-truth1-repeat1","device":{"kind":"background-gap","us":3052289,"max_us":3052289,"calls":11599},"host_utc":"2026-11-22T12:37:36.988632+00:00"}
+{"subject":"stock","label":"fault1-cmd4-truth1-repeat1","device":{"kind":"uart-trace","injected":1,"commands":3,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":""},"host_utc":"2026-11-22T12:37:36.999993+00:00"}
+{"subject":"stock","label":"fault1-cmd4-truth1-repeat2","device":{"kind":"state","state":"idle","us":12902085},"host_utc":"2026-11-22T12:37:37.008391+00:00"}
+{"subject":"stock","label":"fault1-cmd4-truth1-repeat2","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:37:37.033085+00:00"}
+{"subject":"stock","label":"fault1-cmd4-truth1-repeat2","request":"F 1 4 1 1","kind":"begin","host_utc":"2026-11-22T12:37:37.033531+00:00"}
+{"subject":"stock","label":"fault1-cmd4-truth1-repeat2","device":{"kind":"state","state":"scanning","us":12934419},"host_utc":"2026-11-22T12:37:37.041654+00:00"}
+{"subject":"stock","label":"fault1-cmd4-truth1-repeat2","device":{"kind":"state","state":"processing","us":12960396},"host_utc":"2026-11-22T12:37:37.067528+00:00"}
+{"subject":"stock","label":"fault1-cmd4-truth1-repeat2","device":{"kind":"background-gap","us":51959,"max_us":3052289,"calls":13839},"host_utc":"2026-11-22T12:37:37.094462+00:00"}
+{"subject":"stock","label":"fault1-cmd4-truth1-repeat2","device":{"kind":"comparison-refusal","stage":"search","code":1},"host_utc":"2026-11-22T12:37:38.094114+00:00"}
+{"subject":"stock","label":"fault1-cmd4-truth1-repeat2","device":{"kind":"state","state":"idle","us":16012722},"host_utc":"2026-11-22T12:37:40.119381+00:00"}
+{"subject":"stock","label":"fault1-cmd4-truth1-repeat2","device":{"kind":"background-gap","us":3052195,"max_us":3052289,"calls":13840},"host_utc":"2026-11-22T12:37:40.148089+00:00"}
+{"subject":"stock","label":"fault1-cmd4-truth1-repeat2","device":{"kind":"uart-trace","injected":1,"commands":3,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":""},"host_utc":"2026-11-22T12:37:40.159330+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat0","device":{"kind":"state","state":"idle","us":16061245},"host_utc":"2026-11-22T12:37:40.167901+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat0","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:37:40.191855+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat0","request":"F 2 4 1 1","kind":"begin","host_utc":"2026-11-22T12:37:40.191994+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat0","device":{"kind":"state","state":"scanning","us":16092744},"host_utc":"2026-11-22T12:37:40.200305+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat0","device":{"kind":"state","state":"processing","us":16118726},"host_utc":"2026-11-22T12:37:40.225946+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat0","device":{"kind":"background-gap","us":52000,"max_us":3052289,"calls":15992},"host_utc":"2026-11-22T12:37:40.253171+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat0","device":{"kind":"comparison-refusal","stage":"search","code":1},"host_utc":"2026-11-22T12:37:41.252281+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat0","device":{"kind":"state","state":"idle","us":19170722},"host_utc":"2026-11-22T12:37:43.277318+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat0","device":{"kind":"background-gap","us":3051870,"max_us":3052289,"calls":15993},"host_utc":"2026-11-22T12:37:43.305653+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat0","device":{"kind":"uart-trace","injected":1,"commands":3,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":"ef01ffffffff0700070000050078008b"},"host_utc":"2026-11-22T12:37:43.320276+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat0-next1","request":"S","kind":"begin","host_utc":"2026-11-22T12:37:43.320466+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat0-next1","device":{"kind":"state","state":"scanning","us":19221077},"host_utc":"2026-11-22T12:37:43.328272+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat0-next1","device":{"kind":"state","state":"processing","us":19247065},"host_utc":"2026-11-22T12:37:43.354550+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat0-next1","device":{"kind":"background-gap","us":52008,"max_us":3052289,"calls":17673},"host_utc":"2026-11-22T12:37:43.381964+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat0-next1","device":{"kind":"comparison-accept","id":10},"host_utc":"2026-11-22T12:37:43.385840+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat0-next1","device":{"kind":"console","text":"Found ID #10\n"},"host_utc":"2026-11-22T12:37:43.386014+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat0-next1","device":{"kind":"state","state":"idle","us":21298722},"host_utc":"2026-11-22T12:37:45.405675+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat0-next1","device":{"kind":"background-gap","us":2051517,"max_us":3052289,"calls":17674},"host_utc":"2026-11-22T12:37:45.434068+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat0-next1","device":{"kind":"uart-trace","injected":1,"commands":6,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":"ef01ffffffff0700070000050078008b"},"host_utc":"2026-11-22T12:37:45.449157+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat0-next2","request":"S","kind":"begin","host_utc":"2026-11-22T12:37:45.449823+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat0-next2","device":{"kind":"state","state":"scanning","us":21350628},"host_utc":"2026-11-22T12:37:45.457508+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat0-next2","device":{"kind":"state","state":"processing","us":21376604},"host_utc":"2026-11-22T12:37:45.483729+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat0-next2","device":{"kind":"background-gap","us":51964,"max_us":3052289,"calls":19551},"host_utc":"2026-11-22T12:37:45.511392+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat0-next2","device":{"kind":"comparison-accept","id":10},"host_utc":"2026-11-22T12:37:45.515361+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat0-next2","device":{"kind":"console","text":"Found ID #10\n"},"host_utc":"2026-11-22T12:37:45.515592+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat0-next2","device":{"kind":"state","state":"idle","us":23428722},"host_utc":"2026-11-22T12:37:47.535277+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat0-next2","device":{"kind":"background-gap","us":2051966,"max_us":3052289,"calls":19552},"host_utc":"2026-11-22T12:37:47.563704+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat0-next2","device":{"kind":"uart-trace","injected":1,"commands":9,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":"ef01ffffffff0700070000050078008b"},"host_utc":"2026-11-22T12:37:47.578556+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat1","device":{"kind":"state","state":"idle","us":23481277},"host_utc":"2026-11-22T12:37:47.587919+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat1","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:37:47.612703+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat1","request":"F 2 4 1 1","kind":"begin","host_utc":"2026-11-22T12:37:47.613065+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat1","device":{"kind":"state","state":"scanning","us":23513756},"host_utc":"2026-11-22T12:37:47.621857+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat1","device":{"kind":"state","state":"processing","us":23539737},"host_utc":"2026-11-22T12:37:47.648198+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat1","device":{"kind":"background-gap","us":51994,"max_us":3052289,"calls":22299},"host_utc":"2026-11-22T12:37:47.674233+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat1","device":{"kind":"comparison-refusal","stage":"search","code":1},"host_utc":"2026-11-22T12:37:48.673767+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat1","device":{"kind":"state","state":"idle","us":26591722},"host_utc":"2026-11-22T12:37:50.698444+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat1","device":{"kind":"background-gap","us":3051860,"max_us":3052289,"calls":22300},"host_utc":"2026-11-22T12:37:50.730202+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat1","device":{"kind":"uart-trace","injected":1,"commands":3,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":"ef01ffffffff0700070000050078008b"},"host_utc":"2026-11-22T12:37:50.746490+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat1-next1","request":"S","kind":"begin","host_utc":"2026-11-22T12:37:50.746562+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat1-next1","device":{"kind":"state","state":"scanning","us":26647032},"host_utc":"2026-11-22T12:37:50.791527+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat1-next1","device":{"kind":"state","state":"processing","us":26673012},"host_utc":"2026-11-22T12:37:50.799101+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat1-next1","device":{"kind":"background-gap","us":51961,"max_us":3052289,"calls":24611},"host_utc":"2026-11-22T12:37:50.807892+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat1-next1","device":{"kind":"comparison-accept","id":10},"host_utc":"2026-11-22T12:37:50.812088+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat1-next1","device":{"kind":"console","text":"Found ID #10\n"},"host_utc":"2026-11-22T12:37:50.812223+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat1-next1","device":{"kind":"state","state":"idle","us":28724722},"host_utc":"2026-11-22T12:37:52.832043+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat1-next1","device":{"kind":"background-gap","us":2051566,"max_us":3052289,"calls":24612},"host_utc":"2026-11-22T12:37:52.859535+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat1-next1","device":{"kind":"uart-trace","injected":1,"commands":6,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":"ef01ffffffff0700070000050078008b"},"host_utc":"2026-11-22T12:37:52.877996+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat1-next2","request":"S","kind":"begin","host_utc":"2026-11-22T12:37:52.878068+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat1-next2","device":{"kind":"state","state":"scanning","us":28778501},"host_utc":"2026-11-22T12:37:52.885505+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat1-next2","device":{"kind":"state","state":"processing","us":28804488},"host_utc":"2026-11-22T12:37:52.911908+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat1-next2","device":{"kind":"background-gap","us":52019,"max_us":3052289,"calls":26728},"host_utc":"2026-11-22T12:37:52.939595+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat1-next2","device":{"kind":"comparison-accept","id":10},"host_utc":"2026-11-22T12:37:52.943335+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat1-next2","device":{"kind":"console","text":"Found ID #10\n"},"host_utc":"2026-11-22T12:37:52.944080+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat1-next2","device":{"kind":"state","state":"idle","us":30856722},"host_utc":"2026-11-22T12:37:54.963577+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat1-next2","device":{"kind":"background-gap","us":2052148,"max_us":3052289,"calls":26729},"host_utc":"2026-11-22T12:37:54.991674+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat1-next2","device":{"kind":"uart-trace","injected":1,"commands":9,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":"ef01ffffffff0700070000050078008b"},"host_utc":"2026-11-22T12:37:55.006246+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat2","device":{"kind":"state","state":"idle","us":30907645},"host_utc":"2026-11-22T12:37:55.014232+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat2","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:37:55.038311+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat2","request":"F 2 4 1 1","kind":"begin","host_utc":"2026-11-22T12:37:55.038395+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat2","device":{"kind":"state","state":"scanning","us":30938652},"host_utc":"2026-11-22T12:37:55.045720+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat2","device":{"kind":"state","state":"processing","us":30964628},"host_utc":"2026-11-22T12:37:55.071964+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat2","device":{"kind":"background-gap","us":51958,"max_us":3052289,"calls":29072},"host_utc":"2026-11-22T12:37:55.099155+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat2","device":{"kind":"comparison-refusal","stage":"search","code":1},"host_utc":"2026-11-22T12:37:56.098949+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat2","device":{"kind":"state","state":"idle","us":34016722},"host_utc":"2026-11-22T12:37:58.123855+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat2","device":{"kind":"background-gap","us":3051959,"max_us":3052289,"calls":29073},"host_utc":"2026-11-22T12:37:58.152106+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat2","device":{"kind":"uart-trace","injected":1,"commands":3,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":"ef01ffffffff0700070000050078008b"},"host_utc":"2026-11-22T12:37:58.166829+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat2-next1","request":"S","kind":"begin","host_utc":"2026-11-22T12:37:58.167286+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat2-next1","device":{"kind":"state","state":"scanning","us":34067625},"host_utc":"2026-11-22T12:37:58.175307+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat2-next1","device":{"kind":"state","state":"processing","us":34093610},"host_utc":"2026-11-22T12:37:58.201776+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat2-next1","device":{"kind":"background-gap","us":51975,"max_us":3052289,"calls":30822},"host_utc":"2026-11-22T12:37:58.228953+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat2-next1","device":{"kind":"comparison-accept","id":10},"host_utc":"2026-11-22T12:37:58.232901+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat2-next1","device":{"kind":"console","text":"Found ID #10\n"},"host_utc":"2026-11-22T12:37:58.233131+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat2-next1","device":{"kind":"state","state":"idle","us":36145722},"host_utc":"2026-11-22T12:38:00.253063+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat2-next1","device":{"kind":"background-gap","us":2051960,"max_us":3052289,"calls":30823},"host_utc":"2026-11-22T12:38:00.284953+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat2-next1","device":{"kind":"uart-trace","injected":1,"commands":6,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":"ef01ffffffff0700070000050078008b"},"host_utc":"2026-11-22T12:38:00.295735+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat2-next2","request":"S","kind":"begin","host_utc":"2026-11-22T12:38:00.295980+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat2-next2","device":{"kind":"state","state":"scanning","us":36196198},"host_utc":"2026-11-22T12:38:00.303750+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat2-next2","device":{"kind":"state","state":"processing","us":36222171},"host_utc":"2026-11-22T12:38:00.330018+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat2-next2","device":{"kind":"background-gap","us":51966,"max_us":3052289,"calls":32516},"host_utc":"2026-11-22T12:38:00.357545+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat2-next2","device":{"kind":"comparison-accept","id":10},"host_utc":"2026-11-22T12:38:00.361362+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat2-next2","device":{"kind":"console","text":"Found ID #10\n"},"host_utc":"2026-11-22T12:38:00.361767+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat2-next2","device":{"kind":"state","state":"idle","us":38274722},"host_utc":"2026-11-22T12:38:02.382316+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat2-next2","device":{"kind":"background-gap","us":2052398,"max_us":3052289,"calls":32517},"host_utc":"2026-11-22T12:38:02.409754+00:00"}
+{"subject":"stock","label":"fault2-cmd4-truth1-repeat2-next2","device":{"kind":"uart-trace","injected":1,"commands":9,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":"ef01ffffffff0700070000050078008b"},"host_utc":"2026-11-22T12:38:02.424310+00:00"}
+{"subject":"stock","label":"fault3-cmd4-truth1-repeat0","device":{"kind":"state","state":"idle","us":38325603},"host_utc":"2026-11-22T12:38:02.432471+00:00"}
+{"subject":"stock","label":"fault3-cmd4-truth1-repeat0","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:38:02.456542+00:00"}
+{"subject":"stock","label":"fault3-cmd4-truth1-repeat0","request":"F 3 4 1 1","kind":"begin","host_utc":"2026-11-22T12:38:02.456611+00:00"}
+{"subject":"stock","label":"fault3-cmd4-truth1-repeat0","device":{"kind":"state","state":"scanning","us":38356744},"host_utc":"2026-11-22T12:38:02.464069+00:00"}
+{"subject":"stock","label":"fault3-cmd4-truth1-repeat0","device":{"kind":"state","state":"processing","us":38382730},"host_utc":"2026-11-22T12:38:02.490172+00:00"}
+{"subject":"stock","label":"fault3-cmd4-truth1-repeat0","device":{"kind":"background-gap","us":51998,"max_us":3052289,"calls":34881},"host_utc":"2026-11-22T12:38:02.517480+00:00"}
+{"subject":"stock","label":"fault3-cmd4-truth1-repeat0","device":{"kind":"comparison-refusal","stage":"search","code":1},"host_utc":"2026-11-22T12:38:03.517393+00:00"}
+{"subject":"stock","label":"fault3-cmd4-truth1-repeat0","device":{"kind":"state","state":"idle","us":41434722},"host_utc":"2026-11-22T12:38:05.542323+00:00"}
+{"subject":"stock","label":"fault3-cmd4-truth1-repeat0","device":{"kind":"background-gap","us":3051870,"max_us":3052289,"calls":34882},"host_utc":"2026-11-22T12:38:05.569918+00:00"}
+{"subject":"stock","label":"fault3-cmd4-truth1-repeat0","device":{"kind":"uart-trace","injected":1,"commands":3,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":"ef01ffffffff070007000005007800"},"host_utc":"2026-11-22T12:38:05.584943+00:00"}
+{"subject":"stock","label":"fault3-cmd4-truth1-repeat1","device":{"kind":"state","state":"idle","us":41486346},"host_utc":"2026-11-22T12:38:05.593288+00:00"}
+{"subject":"stock","label":"fault3-cmd4-truth1-repeat1","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:38:05.618226+00:00"}
+{"subject":"stock","label":"fault3-cmd4-truth1-repeat1","request":"F 3 4 1 1","kind":"begin","host_utc":"2026-11-22T12:38:05.618582+00:00"}
+{"subject":"stock","label":"fault3-cmd4-truth1-repeat1","device":{"kind":"state","state":"scanning","us":41518760},"host_utc":"2026-11-22T12:38:05.626225+00:00"}
+{"subject":"stock","label":"fault3-cmd4-truth1-repeat1","device":{"kind":"state","state":"processing","us":41544740},"host_utc":"2026-11-22T12:38:05.652699+00:00"}
+{"subject":"stock","label":"fault3-cmd4-truth1-repeat1","device":{"kind":"background-gap","us":51958,"max_us":3052289,"calls":37505},"host_utc":"2026-11-22T12:38:05.680036+00:00"}
+{"subject":"stock","label":"fault3-cmd4-truth1-repeat1","device":{"kind":"comparison-refusal","stage":"search","code":1},"host_utc":"2026-11-22T12:38:06.681117+00:00"}
+{"subject":"stock","label":"fault3-cmd4-truth1-repeat1","device":{"kind":"state","state":"idle","us":44596722},"host_utc":"2026-11-22T12:38:08.704022+00:00"}
+{"subject":"stock","label":"fault3-cmd4-truth1-repeat1","device":{"kind":"background-gap","us":3051855,"max_us":3052289,"calls":37506},"host_utc":"2026-11-22T12:38:08.732074+00:00"}
+{"subject":"stock","label":"fault3-cmd4-truth1-repeat1","device":{"kind":"uart-trace","injected":1,"commands":3,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":"ef01ffffffff070007000005007800"},"host_utc":"2026-11-22T12:38:08.746568+00:00"}
+{"subject":"stock","label":"fault3-cmd4-truth1-repeat2","device":{"kind":"state","state":"idle","us":44647943},"host_utc":"2026-11-22T12:38:08.755143+00:00"}
+{"subject":"stock","label":"fault3-cmd4-truth1-repeat2","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:38:08.779014+00:00"}
+{"subject":"stock","label":"fault3-cmd4-truth1-repeat2","request":"F 3 4 1 1","kind":"begin","host_utc":"2026-11-22T12:38:08.779148+00:00"}
+{"subject":"stock","label":"fault3-cmd4-truth1-repeat2","device":{"kind":"state","state":"scanning","us":44679080},"host_utc":"2026-11-22T12:38:08.786602+00:00"}
+{"subject":"stock","label":"fault3-cmd4-truth1-repeat2","device":{"kind":"state","state":"processing","us":44705050},"host_utc":"2026-11-22T12:38:08.812774+00:00"}
+{"subject":"stock","label":"fault3-cmd4-truth1-repeat2","device":{"kind":"background-gap","us":51975,"max_us":3052289,"calls":39919},"host_utc":"2026-11-22T12:38:08.839992+00:00"}
+{"subject":"stock","label":"fault3-cmd4-truth1-repeat2","device":{"kind":"comparison-refusal","stage":"search","code":1},"host_utc":"2026-11-22T12:38:09.839961+00:00"}
+{"subject":"stock","label":"fault3-cmd4-truth1-repeat2","device":{"kind":"state","state":"idle","us":47757722},"host_utc":"2026-11-22T12:38:11.869057+00:00"}
+{"subject":"stock","label":"fault3-cmd4-truth1-repeat2","device":{"kind":"background-gap","us":3052547,"max_us":3052547,"calls":39920},"host_utc":"2026-11-22T12:38:11.892909+00:00"}
+{"subject":"stock","label":"fault3-cmd4-truth1-repeat2","device":{"kind":"uart-trace","injected":1,"commands":3,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":"ef01ffffffff070007000005007800"},"host_utc":"2026-11-22T12:38:11.908524+00:00"}
+{"subject":"stock","label":"fault4-cmd4-truth1-repeat0","device":{"kind":"state","state":"idle","us":47809939},"host_utc":"2026-11-22T12:38:11.917030+00:00"}
+{"subject":"stock","label":"fault4-cmd4-truth1-repeat0","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:38:11.942231+00:00"}
+{"subject":"stock","label":"fault4-cmd4-truth1-repeat0","request":"F 4 4 1 1","kind":"begin","host_utc":"2026-11-22T12:38:11.942622+00:00"}
+{"subject":"stock","label":"fault4-cmd4-truth1-repeat0","device":{"kind":"state","state":"scanning","us":47842752},"host_utc":"2026-11-22T12:38:11.951572+00:00"}
+{"subject":"stock","label":"fault4-cmd4-truth1-repeat0","device":{"kind":"state","state":"processing","us":47868739},"host_utc":"2026-11-22T12:38:11.976808+00:00"}
+{"subject":"stock","label":"fault4-cmd4-truth1-repeat0","device":{"kind":"background-gap","us":51995,"max_us":3052547,"calls":42673},"host_utc":"2026-11-22T12:38:12.003765+00:00"}
+{"subject":"stock","label":"fault4-cmd4-truth1-repeat0","device":{"kind":"comparison-refusal","stage":"search","code":1},"host_utc":"2026-11-22T12:38:13.003282+00:00"}
+{"subject":"stock","label":"fault4-cmd4-truth1-repeat0","device":{"kind":"state","state":"idle","us":50920722},"host_utc":"2026-11-22T12:38:15.028234+00:00"}
+{"subject":"stock","label":"fault4-cmd4-truth1-repeat0","device":{"kind":"background-gap","us":3051859,"max_us":3052547,"calls":42674},"host_utc":"2026-11-22T12:38:15.056099+00:00"}
+{"subject":"stock","label":"fault4-cmd4-truth1-repeat0","device":{"kind":"uart-trace","injected":1,"commands":3,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":"ef01ffffffff07000700050078008b"},"host_utc":"2026-11-22T12:38:15.070582+00:00"}
+{"subject":"stock","label":"fault4-cmd4-truth1-repeat1","device":{"kind":"state","state":"idle","us":50971525},"host_utc":"2026-11-22T12:38:15.078552+00:00"}
+{"subject":"stock","label":"fault4-cmd4-truth1-repeat1","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:38:15.103191+00:00"}
+{"subject":"stock","label":"fault4-cmd4-truth1-repeat1","request":"F 4 4 1 1","kind":"begin","host_utc":"2026-11-22T12:38:15.103448+00:00"}
+{"subject":"stock","label":"fault4-cmd4-truth1-repeat1","device":{"kind":"state","state":"scanning","us":51003291},"host_utc":"2026-11-22T12:38:15.110880+00:00"}
+{"subject":"stock","label":"fault4-cmd4-truth1-repeat1","device":{"kind":"state","state":"processing","us":51029275},"host_utc":"2026-11-22T12:38:15.137334+00:00"}
+{"subject":"stock","label":"fault4-cmd4-truth1-repeat1","device":{"kind":"background-gap","us":51999,"max_us":3052547,"calls":45112},"host_utc":"2026-11-22T12:38:15.164341+00:00"}
+{"subject":"stock","label":"fault4-cmd4-truth1-repeat1","device":{"kind":"comparison-refusal","stage":"search","code":1},"host_utc":"2026-11-22T12:38:16.164113+00:00"}
+{"subject":"stock","label":"fault4-cmd4-truth1-repeat1","device":{"kind":"state","state":"idle","us":54081722},"host_utc":"2026-11-22T12:38:18.189054+00:00"}
+{"subject":"stock","label":"fault4-cmd4-truth1-repeat1","device":{"kind":"background-gap","us":3052310,"max_us":3052547,"calls":45113},"host_utc":"2026-11-22T12:38:18.220406+00:00"}
+{"subject":"stock","label":"fault4-cmd4-truth1-repeat1","device":{"kind":"uart-trace","injected":1,"commands":3,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":"ef01ffffffff07000700050078008b"},"host_utc":"2026-11-22T12:38:18.231907+00:00"}
+{"subject":"stock","label":"fault4-cmd4-truth1-repeat2","device":{"kind":"state","state":"idle","us":54132835},"host_utc":"2026-11-22T12:38:18.240147+00:00"}
+{"subject":"stock","label":"fault4-cmd4-truth1-repeat2","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:38:18.264678+00:00"}
+{"subject":"stock","label":"fault4-cmd4-truth1-repeat2","request":"F 4 4 1 1","kind":"begin","host_utc":"2026-11-22T12:38:18.264853+00:00"}
+{"subject":"stock","label":"fault4-cmd4-truth1-repeat2","device":{"kind":"state","state":"scanning","us":54164613},"host_utc":"2026-11-22T12:38:18.272225+00:00"}
+{"subject":"stock","label":"fault4-cmd4-truth1-repeat2","device":{"kind":"state","state":"processing","us":54190591},"host_utc":"2026-11-22T12:38:18.298539+00:00"}
+{"subject":"stock","label":"fault4-cmd4-truth1-repeat2","device":{"kind":"background-gap","us":51965,"max_us":3052547,"calls":47592},"host_utc":"2026-11-22T12:38:18.325843+00:00"}
+{"subject":"stock","label":"fault4-cmd4-truth1-repeat2","device":{"kind":"comparison-refusal","stage":"search","code":1},"host_utc":"2026-11-22T12:38:19.325045+00:00"}
+{"subject":"stock","label":"fault4-cmd4-truth1-repeat2","device":{"kind":"state","state":"idle","us":57242722},"host_utc":"2026-11-22T12:38:21.352087+00:00"}
+{"subject":"stock","label":"fault4-cmd4-truth1-repeat2","device":{"kind":"background-gap","us":3051996,"max_us":3052547,"calls":47593},"host_utc":"2026-11-22T12:38:21.378381+00:00"}
+{"subject":"stock","label":"fault4-cmd4-truth1-repeat2","device":{"kind":"uart-trace","injected":1,"commands":3,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":"ef01ffffffff07000700050078008b"},"host_utc":"2026-11-22T12:38:21.392749+00:00"}
+{"subject":"stock","label":"fault5-cmd4-truth1-repeat0","device":{"kind":"state","state":"idle","us":57293641},"host_utc":"2026-11-22T12:38:21.400920+00:00"}
+{"subject":"stock","label":"fault5-cmd4-truth1-repeat0","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:38:21.425124+00:00"}
+{"subject":"stock","label":"fault5-cmd4-truth1-repeat0","request":"F 5 4 1 1","kind":"begin","host_utc":"2026-11-22T12:38:21.425160+00:00"}
+{"subject":"stock","label":"fault5-cmd4-truth1-repeat0","device":{"kind":"state","state":"scanning","us":57324804},"host_utc":"2026-11-22T12:38:21.433244+00:00"}
+{"subject":"stock","label":"fault5-cmd4-truth1-repeat0","device":{"kind":"state","state":"processing","us":57350780},"host_utc":"2026-11-22T12:38:21.458616+00:00"}
+{"subject":"stock","label":"fault5-cmd4-truth1-repeat0","device":{"kind":"background-gap","us":51985,"max_us":3052547,"calls":49969},"host_utc":"2026-11-22T12:38:21.486931+00:00"}
+{"subject":"stock","label":"fault5-cmd4-truth1-repeat0","device":{"kind":"comparison-accept","id":4},"host_utc":"2026-11-22T12:38:21.490368+00:00"}
+{"subject":"stock","label":"fault5-cmd4-truth1-repeat0","device":{"kind":"console","text":"Found ID #4\n"},"host_utc":"2026-11-22T12:38:21.490499+00:00"}
+{"subject":"stock","label":"fault5-cmd4-truth1-repeat0","device":{"kind":"state","state":"idle","us":59402722},"host_utc":"2026-11-22T12:38:23.510213+00:00"}
+{"subject":"stock","label":"fault5-cmd4-truth1-repeat0","device":{"kind":"background-gap","us":2051805,"max_us":3052547,"calls":49970},"host_utc":"2026-11-22T12:38:23.538421+00:00"}
+{"subject":"stock","label":"fault5-cmd4-truth1-repeat0","device":{"kind":"uart-trace","injected":1,"commands":3,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":"ef01ffffffff0700070000040078008b"},"host_utc":"2026-11-22T12:38:23.553398+00:00"}
+{"subject":"stock","label":"fault5-cmd4-truth1-repeat1","device":{"kind":"state","state":"idle","us":59454159},"host_utc":"2026-11-22T12:38:23.561655+00:00"}
+{"subject":"stock","label":"fault5-cmd4-truth1-repeat1","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:38:23.587664+00:00"}
+{"subject":"stock","label":"fault5-cmd4-truth1-repeat1","request":"F 5 4 1 1","kind":"begin","host_utc":"2026-11-22T12:38:23.587798+00:00"}
+{"subject":"stock","label":"fault5-cmd4-truth1-repeat1","device":{"kind":"state","state":"scanning","us":59487515},"host_utc":"2026-11-22T12:38:23.595432+00:00"}
+{"subject":"stock","label":"fault5-cmd4-truth1-repeat1","device":{"kind":"state","state":"processing","us":59513499},"host_utc":"2026-11-22T12:38:23.621789+00:00"}
+{"subject":"stock","label":"fault5-cmd4-truth1-repeat1","device":{"kind":"background-gap","us":52003,"max_us":3052547,"calls":52686},"host_utc":"2026-11-22T12:38:23.649297+00:00"}
+{"subject":"stock","label":"fault5-cmd4-truth1-repeat1","device":{"kind":"comparison-accept","id":4},"host_utc":"2026-11-22T12:38:23.653615+00:00"}
+{"subject":"stock","label":"fault5-cmd4-truth1-repeat1","device":{"kind":"console","text":"Found ID #4\n"},"host_utc":"2026-11-22T12:38:23.654700+00:00"}
+{"subject":"stock","label":"fault5-cmd4-truth1-repeat1","device":{"kind":"state","state":"idle","us":61565722},"host_utc":"2026-11-22T12:38:25.673694+00:00"}
+{"subject":"stock","label":"fault5-cmd4-truth1-repeat1","device":{"kind":"background-gap","us":2052074,"max_us":3052547,"calls":52687},"host_utc":"2026-11-22T12:38:25.701759+00:00"}
+{"subject":"stock","label":"fault5-cmd4-truth1-repeat1","device":{"kind":"uart-trace","injected":1,"commands":3,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":"ef01ffffffff0700070000040078008b"},"host_utc":"2026-11-22T12:38:25.716586+00:00"}
+{"subject":"stock","label":"fault5-cmd4-truth1-repeat2","device":{"kind":"state","state":"idle","us":61617700},"host_utc":"2026-11-22T12:38:25.725453+00:00"}
+{"subject":"stock","label":"fault5-cmd4-truth1-repeat2","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:38:25.749952+00:00"}
+{"subject":"stock","label":"fault5-cmd4-truth1-repeat2","request":"F 5 4 1 1","kind":"begin","host_utc":"2026-11-22T12:38:25.750245+00:00"}
+{"subject":"stock","label":"fault5-cmd4-truth1-repeat2","device":{"kind":"state","state":"scanning","us":61649946},"host_utc":"2026-11-22T12:38:25.758186+00:00"}
+{"subject":"stock","label":"fault5-cmd4-truth1-repeat2","device":{"kind":"state","state":"processing","us":61675925},"host_utc":"2026-11-22T12:38:25.784450+00:00"}
+{"subject":"stock","label":"fault5-cmd4-truth1-repeat2","device":{"kind":"background-gap","us":51982,"max_us":3052547,"calls":55333},"host_utc":"2026-11-22T12:38:25.812125+00:00"}
+{"subject":"stock","label":"fault5-cmd4-truth1-repeat2","device":{"kind":"comparison-accept","id":4},"host_utc":"2026-11-22T12:38:25.815893+00:00"}
+{"subject":"stock","label":"fault5-cmd4-truth1-repeat2","device":{"kind":"console","text":"Found ID #4\n"},"host_utc":"2026-11-22T12:38:25.817067+00:00"}
+{"subject":"stock","label":"fault5-cmd4-truth1-repeat2","device":{"kind":"state","state":"idle","us":63727722},"host_utc":"2026-11-22T12:38:27.837114+00:00"}
+{"subject":"stock","label":"fault5-cmd4-truth1-repeat2","device":{"kind":"background-gap","us":2051660,"max_us":3052547,"calls":55334},"host_utc":"2026-11-22T12:38:27.865792+00:00"}
+{"subject":"stock","label":"fault5-cmd4-truth1-repeat2","device":{"kind":"uart-trace","injected":1,"commands":3,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":"ef01ffffffff0700070000040078008b"},"host_utc":"2026-11-22T12:38:27.881409+00:00"}
+{"subject":"stock","label":"fault6-cmd4-truth1-repeat0","device":{"kind":"state","state":"idle","us":63782418},"host_utc":"2026-11-22T12:38:27.890144+00:00"}
+{"subject":"stock","label":"fault6-cmd4-truth1-repeat0","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:38:27.914200+00:00"}
+{"subject":"stock","label":"fault6-cmd4-truth1-repeat0","request":"F 6 4 1 1","kind":"begin","host_utc":"2026-11-22T12:38:27.914344+00:00"}
+{"subject":"stock","label":"fault6-cmd4-truth1-repeat0","device":{"kind":"state","state":"scanning","us":63813849},"host_utc":"2026-11-22T12:38:27.921872+00:00"}
+{"subject":"stock","label":"fault6-cmd4-truth1-repeat0","device":{"kind":"state","state":"processing","us":63839823},"host_utc":"2026-11-22T12:38:27.947976+00:00"}
+{"subject":"stock","label":"fault6-cmd4-truth1-repeat0","device":{"kind":"background-gap","us":51960,"max_us":3052547,"calls":58220},"host_utc":"2026-11-22T12:38:27.975662+00:00"}
+{"subject":"stock","label":"fault6-cmd4-truth1-repeat0","device":{"kind":"comparison-accept","id":4},"host_utc":"2026-11-22T12:38:27.979324+00:00"}
+{"subject":"stock","label":"fault6-cmd4-truth1-repeat0","device":{"kind":"console","text":"Found ID #4\n"},"host_utc":"2026-11-22T12:38:27.983690+00:00"}
+{"subject":"stock","label":"fault6-cmd4-truth1-repeat0","device":{"kind":"state","state":"idle","us":65891722},"host_utc":"2026-11-22T12:38:29.999605+00:00"}
+{"subject":"stock","label":"fault6-cmd4-truth1-repeat0","device":{"kind":"background-gap","us":2051749,"max_us":3052547,"calls":58221},"host_utc":"2026-11-22T12:38:30.027514+00:00"}
+{"subject":"stock","label":"fault6-cmd4-truth1-repeat0","device":{"kind":"uart-trace","injected":1,"commands":3,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":"ef01ffffffff0700070000040178008b"},"host_utc":"2026-11-22T12:38:30.042138+00:00"}
+{"subject":"stock","label":"fault6-cmd4-truth1-repeat1","device":{"kind":"state","state":"idle","us":65942692},"host_utc":"2026-11-22T12:38:30.050637+00:00"}
+{"subject":"stock","label":"fault6-cmd4-truth1-repeat1","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:38:30.075106+00:00"}
+{"subject":"stock","label":"fault6-cmd4-truth1-repeat1","request":"F 6 4 1 1","kind":"begin","host_utc":"2026-11-22T12:38:30.075509+00:00"}
+{"subject":"stock","label":"fault6-cmd4-truth1-repeat1","device":{"kind":"state","state":"scanning","us":65975108},"host_utc":"2026-11-22T12:38:30.083999+00:00"}
+{"subject":"stock","label":"fault6-cmd4-truth1-repeat1","device":{"kind":"state","state":"processing","us":66001076},"host_utc":"2026-11-22T12:38:30.109611+00:00"}
+{"subject":"stock","label":"fault6-cmd4-truth1-repeat1","device":{"kind":"background-gap","us":51940,"max_us":3052547,"calls":60758},"host_utc":"2026-11-22T12:38:30.137211+00:00"}
+{"subject":"stock","label":"fault6-cmd4-truth1-repeat1","device":{"kind":"comparison-accept","id":4},"host_utc":"2026-11-22T12:38:30.141160+00:00"}
+{"subject":"stock","label":"fault6-cmd4-truth1-repeat1","device":{"kind":"console","text":"Found ID #4\n"},"host_utc":"2026-11-22T12:38:30.141526+00:00"}
+{"subject":"stock","label":"fault6-cmd4-truth1-repeat1","device":{"kind":"state","state":"idle","us":68053722},"host_utc":"2026-11-22T12:38:32.161716+00:00"}
+{"subject":"stock","label":"fault6-cmd4-truth1-repeat1","device":{"kind":"background-gap","us":2052510,"max_us":3052547,"calls":60759},"host_utc":"2026-11-22T12:38:32.189784+00:00"}
+{"subject":"stock","label":"fault6-cmd4-truth1-repeat1","device":{"kind":"uart-trace","injected":1,"commands":3,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":"ef01ffffffff0700070000040178008b"},"host_utc":"2026-11-22T12:38:32.204350+00:00"}
+{"subject":"stock","label":"fault6-cmd4-truth1-repeat2","device":{"kind":"state","state":"idle","us":68105262},"host_utc":"2026-11-22T12:38:32.213264+00:00"}
+{"subject":"stock","label":"fault6-cmd4-truth1-repeat2","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:38:32.239645+00:00"}
+{"subject":"stock","label":"fault6-cmd4-truth1-repeat2","request":"F 6 4 1 1","kind":"begin","host_utc":"2026-11-22T12:38:32.240766+00:00"}
+{"subject":"stock","label":"fault6-cmd4-truth1-repeat2","device":{"kind":"state","state":"scanning","us":68140384},"host_utc":"2026-11-22T12:38:32.248690+00:00"}
+{"subject":"stock","label":"fault6-cmd4-truth1-repeat2","device":{"kind":"state","state":"processing","us":68166364},"host_utc":"2026-11-22T12:38:32.275014+00:00"}
+{"subject":"stock","label":"fault6-cmd4-truth1-repeat2","device":{"kind":"background-gap","us":51964,"max_us":3052547,"calls":63712},"host_utc":"2026-11-22T12:38:32.302884+00:00"}
+{"subject":"stock","label":"fault6-cmd4-truth1-repeat2","device":{"kind":"comparison-accept","id":4},"host_utc":"2026-11-22T12:38:32.306701+00:00"}
+{"subject":"stock","label":"fault6-cmd4-truth1-repeat2","device":{"kind":"console","text":"Found ID #4\n"},"host_utc":"2026-11-22T12:38:32.307180+00:00"}
+{"subject":"stock","label":"fault6-cmd4-truth1-repeat2","device":{"kind":"state","state":"idle","us":70218722},"host_utc":"2026-11-22T12:38:34.326489+00:00"}
+{"subject":"stock","label":"fault6-cmd4-truth1-repeat2","device":{"kind":"background-gap","us":2052207,"max_us":3052547,"calls":63713},"host_utc":"2026-11-22T12:38:34.354605+00:00"}
+{"subject":"stock","label":"fault6-cmd4-truth1-repeat2","device":{"kind":"uart-trace","injected":1,"commands":3,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":"ef01ffffffff0700070000040178008b"},"host_utc":"2026-11-22T12:38:34.369231+00:00"}
+{"subject":"stock","label":"fault7-cmd4-truth1-repeat0","device":{"kind":"state","state":"idle","us":70269645},"host_utc":"2026-11-22T12:38:34.377352+00:00"}
+{"subject":"stock","label":"fault7-cmd4-truth1-repeat0","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:38:34.401454+00:00"}
+{"subject":"stock","label":"fault7-cmd4-truth1-repeat0","request":"F 7 4 1 1","kind":"begin","host_utc":"2026-11-22T12:38:34.401566+00:00"}
+{"subject":"stock","label":"fault7-cmd4-truth1-repeat0","device":{"kind":"state","state":"scanning","us":70300947},"host_utc":"2026-11-22T12:38:34.409303+00:00"}
+{"subject":"stock","label":"fault7-cmd4-truth1-repeat0","device":{"kind":"state","state":"processing","us":70326921},"host_utc":"2026-11-22T12:38:34.435261+00:00"}
+{"subject":"stock","label":"fault7-cmd4-truth1-repeat0","device":{"kind":"background-gap","us":51946,"max_us":3052547,"calls":66102},"host_utc":"2026-11-22T12:38:34.462831+00:00"}
+{"subject":"stock","label":"fault7-cmd4-truth1-repeat0","device":{"kind":"comparison-accept","id":5},"host_utc":"2026-11-22T12:38:34.466665+00:00"}
+{"subject":"stock","label":"fault7-cmd4-truth1-repeat0","device":{"kind":"console","text":"Found ID #5\n"},"host_utc":"2026-11-22T12:38:34.467162+00:00"}
+{"subject":"stock","label":"fault7-cmd4-truth1-repeat0","device":{"kind":"state","state":"idle","us":72378722},"host_utc":"2026-11-22T12:38:36.486848+00:00"}
+{"subject":"stock","label":"fault7-cmd4-truth1-repeat0","device":{"kind":"background-gap","us":2051664,"max_us":3052547,"calls":66103},"host_utc":"2026-11-22T12:38:36.514934+00:00"}
+{"subject":"stock","label":"fault7-cmd4-truth1-repeat0","device":{"kind":"uart-trace","injected":1,"commands":3,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":"ef01ffffffff0700070000050078008b"},"host_utc":"2026-11-22T12:38:36.529616+00:00"}
+{"subject":"stock","label":"fault7-cmd4-truth1-repeat1","device":{"kind":"state","state":"idle","us":72430198},"host_utc":"2026-11-22T12:38:36.538302+00:00"}
+{"subject":"stock","label":"fault7-cmd4-truth1-repeat1","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:38:36.562298+00:00"}
+{"subject":"stock","label":"fault7-cmd4-truth1-repeat1","request":"F 7 4 1 1","kind":"begin","host_utc":"2026-11-22T12:38:36.562607+00:00"}
+{"subject":"stock","label":"fault7-cmd4-truth1-repeat1","device":{"kind":"state","state":"scanning","us":72461923},"host_utc":"2026-11-22T12:38:36.570106+00:00"}
+{"subject":"stock","label":"fault7-cmd4-truth1-repeat1","device":{"kind":"state","state":"processing","us":72487896},"host_utc":"2026-11-22T12:38:36.596462+00:00"}
+{"subject":"stock","label":"fault7-cmd4-truth1-repeat1","device":{"kind":"background-gap","us":51945,"max_us":3052547,"calls":68617},"host_utc":"2026-11-22T12:38:36.624163+00:00"}
+{"subject":"stock","label":"fault7-cmd4-truth1-repeat1","device":{"kind":"comparison-accept","id":5},"host_utc":"2026-11-22T12:38:36.627709+00:00"}
+{"subject":"stock","label":"fault7-cmd4-truth1-repeat1","device":{"kind":"console","text":"Found ID #5\n"},"host_utc":"2026-11-22T12:38:36.628053+00:00"}
+{"subject":"stock","label":"fault7-cmd4-truth1-repeat1","device":{"kind":"state","state":"idle","us":74539722},"host_utc":"2026-11-22T12:38:38.647488+00:00"}
+{"subject":"stock","label":"fault7-cmd4-truth1-repeat1","device":{"kind":"background-gap","us":2051688,"max_us":3052547,"calls":68618},"host_utc":"2026-11-22T12:38:38.676199+00:00"}
+{"subject":"stock","label":"fault7-cmd4-truth1-repeat1","device":{"kind":"uart-trace","injected":1,"commands":3,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":"ef01ffffffff0700070000050078008b"},"host_utc":"2026-11-22T12:38:38.690736+00:00"}
+{"subject":"stock","label":"fault7-cmd4-truth1-repeat2","device":{"kind":"state","state":"idle","us":74591474},"host_utc":"2026-11-22T12:38:38.699391+00:00"}
+{"subject":"stock","label":"fault7-cmd4-truth1-repeat2","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:38:38.723793+00:00"}
+{"subject":"stock","label":"fault7-cmd4-truth1-repeat2","request":"F 7 4 1 1","kind":"begin","host_utc":"2026-11-22T12:38:38.723986+00:00"}
+{"subject":"stock","label":"fault7-cmd4-truth1-repeat2","device":{"kind":"state","state":"scanning","us":74623318},"host_utc":"2026-11-22T12:38:38.731633+00:00"}
+{"subject":"stock","label":"fault7-cmd4-truth1-repeat2","device":{"kind":"state","state":"processing","us":74649297},"host_utc":"2026-11-22T12:38:38.759695+00:00"}
+{"subject":"stock","label":"fault7-cmd4-truth1-repeat2","device":{"kind":"background-gap","us":51962,"max_us":3052547,"calls":71183},"host_utc":"2026-11-22T12:38:38.785850+00:00"}
+{"subject":"stock","label":"fault7-cmd4-truth1-repeat2","device":{"kind":"comparison-accept","id":5},"host_utc":"2026-11-22T12:38:38.789392+00:00"}
+{"subject":"stock","label":"fault7-cmd4-truth1-repeat2","device":{"kind":"console","text":"Found ID #5\n"},"host_utc":"2026-11-22T12:38:38.789644+00:00"}
+{"subject":"stock","label":"fault7-cmd4-truth1-repeat2","device":{"kind":"state","state":"idle","us":76701722},"host_utc":"2026-11-22T12:38:40.810136+00:00"}
+{"subject":"stock","label":"fault7-cmd4-truth1-repeat2","device":{"kind":"background-gap","us":2052276,"max_us":3052547,"calls":71184},"host_utc":"2026-11-22T12:38:40.838061+00:00"}
+{"subject":"stock","label":"fault7-cmd4-truth1-repeat2","device":{"kind":"uart-trace","injected":1,"commands":3,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":"ef01ffffffff0700070000050078008b"},"host_utc":"2026-11-22T12:38:40.853323+00:00"}
+{"subject":"stock","label":"fault8-cmd4-truth1-repeat0","device":{"kind":"state","state":"idle","us":76754398},"host_utc":"2026-11-22T12:38:40.862414+00:00"}
+{"subject":"stock","label":"fault8-cmd4-truth1-repeat0","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:38:40.886595+00:00"}
+{"subject":"stock","label":"fault8-cmd4-truth1-repeat0","request":"F 8 4 1 1","kind":"begin","host_utc":"2026-11-22T12:38:40.886687+00:00"}
+{"subject":"stock","label":"fault8-cmd4-truth1-repeat0","device":{"kind":"state","state":"scanning","us":76785880},"host_utc":"2026-11-22T12:38:40.894460+00:00"}
+{"subject":"stock","label":"fault8-cmd4-truth1-repeat0","device":{"kind":"state","state":"processing","us":76811865},"host_utc":"2026-11-22T12:38:40.922040+00:00"}
+{"subject":"stock","label":"fault8-cmd4-truth1-repeat0","device":{"kind":"background-gap","us":51993,"max_us":3052547,"calls":73819},"host_utc":"2026-11-22T12:38:40.948305+00:00"}
+{"subject":"stock","label":"fault8-cmd4-truth1-repeat0","device":{"kind":"comparison-accept","id":10},"host_utc":"2026-11-22T12:38:40.952613+00:00"}
+{"subject":"stock","label":"fault8-cmd4-truth1-repeat0","device":{"kind":"console","text":"Found ID #10\n"},"host_utc":"2026-11-22T12:38:40.953071+00:00"}
+{"subject":"stock","label":"fault8-cmd4-truth1-repeat0","device":{"kind":"state","state":"idle","us":78863722},"host_utc":"2026-11-22T12:38:42.971612+00:00"}
+{"subject":"stock","label":"fault8-cmd4-truth1-repeat0","device":{"kind":"background-gap","us":2051717,"max_us":3052547,"calls":73820},"host_utc":"2026-11-22T12:38:43.000138+00:00"}
+{"subject":"stock","label":"fault8-cmd4-truth1-repeat0","device":{"kind":"uart-trace","injected":1,"commands":3,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":"ef01ffffffff07000300000a"},"host_utc":"2026-11-22T12:38:43.013941+00:00"}
+{"subject":"stock","label":"fault8-cmd4-truth1-repeat1","device":{"kind":"state","state":"idle","us":78914192},"host_utc":"2026-11-22T12:38:43.021971+00:00"}
+{"subject":"stock","label":"fault8-cmd4-truth1-repeat1","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:38:43.046599+00:00"}
+{"subject":"stock","label":"fault8-cmd4-truth1-repeat1","request":"F 8 4 1 1","kind":"begin","host_utc":"2026-11-22T12:38:43.046773+00:00"}
+{"subject":"stock","label":"fault8-cmd4-truth1-repeat1","device":{"kind":"state","state":"scanning","us":78945891},"host_utc":"2026-11-22T12:38:43.054244+00:00"}
+{"subject":"stock","label":"fault8-cmd4-truth1-repeat1","device":{"kind":"state","state":"processing","us":78971877},"host_utc":"2026-11-22T12:38:43.080711+00:00"}
+{"subject":"stock","label":"fault8-cmd4-truth1-repeat1","device":{"kind":"background-gap","us":52001,"max_us":3052547,"calls":76212},"host_utc":"2026-11-22T12:38:43.108534+00:00"}
+{"subject":"stock","label":"fault8-cmd4-truth1-repeat1","device":{"kind":"comparison-accept","id":10},"host_utc":"2026-11-22T12:38:43.112064+00:00"}
+{"subject":"stock","label":"fault8-cmd4-truth1-repeat1","device":{"kind":"console","text":"Found ID #10\n"},"host_utc":"2026-11-22T12:38:43.112403+00:00"}
+{"subject":"stock","label":"fault8-cmd4-truth1-repeat1","device":{"kind":"state","state":"idle","us":81023722},"host_utc":"2026-11-22T12:38:45.131920+00:00"}
+{"subject":"stock","label":"fault8-cmd4-truth1-repeat1","device":{"kind":"background-gap","us":2051702,"max_us":3052547,"calls":76213},"host_utc":"2026-11-22T12:38:45.160443+00:00"}
+{"subject":"stock","label":"fault8-cmd4-truth1-repeat1","device":{"kind":"uart-trace","injected":1,"commands":3,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":"ef01ffffffff07000300000a"},"host_utc":"2026-11-22T12:38:45.174458+00:00"}
+{"subject":"stock","label":"fault8-cmd4-truth1-repeat2","device":{"kind":"state","state":"idle","us":81075104},"host_utc":"2026-11-22T12:38:45.182994+00:00"}
+{"subject":"stock","label":"fault8-cmd4-truth1-repeat2","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:38:45.207618+00:00"}
+{"subject":"stock","label":"fault8-cmd4-truth1-repeat2","request":"F 8 4 1 1","kind":"begin","host_utc":"2026-11-22T12:38:45.208086+00:00"}
+{"subject":"stock","label":"fault8-cmd4-truth1-repeat2","device":{"kind":"state","state":"scanning","us":81107217},"host_utc":"2026-11-22T12:38:45.215903+00:00"}
+{"subject":"stock","label":"fault8-cmd4-truth1-repeat2","device":{"kind":"state","state":"processing","us":81133202},"host_utc":"2026-11-22T12:38:45.242147+00:00"}
+{"subject":"stock","label":"fault8-cmd4-truth1-repeat2","device":{"kind":"background-gap","us":51974,"max_us":3052547,"calls":78776},"host_utc":"2026-11-22T12:38:45.269473+00:00"}
+{"subject":"stock","label":"fault8-cmd4-truth1-repeat2","device":{"kind":"comparison-accept","id":10},"host_utc":"2026-11-22T12:38:45.273376+00:00"}
+{"subject":"stock","label":"fault8-cmd4-truth1-repeat2","device":{"kind":"console","text":"Found ID #10\n"},"host_utc":"2026-11-22T12:38:45.273710+00:00"}
+{"subject":"stock","label":"fault8-cmd4-truth1-repeat2","device":{"kind":"state","state":"idle","us":83185722},"host_utc":"2026-11-22T12:38:47.293656+00:00"}
+{"subject":"stock","label":"fault8-cmd4-truth1-repeat2","device":{"kind":"background-gap","us":2052425,"max_us":3052547,"calls":78777},"host_utc":"2026-11-22T12:38:47.322156+00:00"}
+{"subject":"stock","label":"fault8-cmd4-truth1-repeat2","device":{"kind":"uart-trace","injected":1,"commands":3,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":"ef01ffffffff07000300000a"},"host_utc":"2026-11-22T12:38:47.336233+00:00"}
+{"subject":"stock","label":"fault9-cmd4-truth1-repeat0","device":{"kind":"state","state":"idle","us":83236414},"host_utc":"2026-11-22T12:38:47.344502+00:00"}
+{"subject":"stock","label":"fault9-cmd4-truth1-repeat0","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:38:47.368282+00:00"}
+{"subject":"stock","label":"fault9-cmd4-truth1-repeat0","request":"F 9 4 1 1","kind":"begin","host_utc":"2026-11-22T12:38:47.368344+00:00"}
+{"subject":"stock","label":"fault9-cmd4-truth1-repeat0","device":{"kind":"state","state":"scanning","us":83267287},"host_utc":"2026-11-22T12:38:47.375542+00:00"}
+{"subject":"stock","label":"fault9-cmd4-truth1-repeat0","device":{"kind":"state","state":"processing","us":83293272},"host_utc":"2026-11-22T12:38:47.401896+00:00"}
+{"subject":"stock","label":"fault9-cmd4-truth1-repeat0","device":{"kind":"background-gap","us":52005,"max_us":3052547,"calls":81087},"host_utc":"2026-11-22T12:38:47.429531+00:00"}
+{"subject":"stock","label":"fault9-cmd4-truth1-repeat0","device":{"kind":"comparison-accept","id":5},"host_utc":"2026-11-22T12:38:47.433245+00:00"}
+{"subject":"stock","label":"fault9-cmd4-truth1-repeat0","device":{"kind":"console","text":"Found ID #5\n"},"host_utc":"2026-11-22T12:38:47.433321+00:00"}
+{"subject":"stock","label":"fault9-cmd4-truth1-repeat0","device":{"kind":"state","state":"idle","us":85345722},"host_utc":"2026-11-22T12:38:49.454562+00:00"}
+{"subject":"stock","label":"fault9-cmd4-truth1-repeat0","device":{"kind":"background-gap","us":2052300,"max_us":3052547,"calls":81088},"host_utc":"2026-11-22T12:38:49.483247+00:00"}
+{"subject":"stock","label":"fault9-cmd4-truth1-repeat0","device":{"kind":"uart-trace","injected":1,"commands":3,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":"ef01fffffffe0700070000050078008b"},"host_utc":"2026-11-22T12:38:49.496641+00:00"}
+{"subject":"stock","label":"fault9-cmd4-truth1-repeat1","device":{"kind":"state","state":"idle","us":85396975},"host_utc":"2026-11-22T12:38:49.505499+00:00"}
+{"subject":"stock","label":"fault9-cmd4-truth1-repeat1","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:38:49.529426+00:00"}
+{"subject":"stock","label":"fault9-cmd4-truth1-repeat1","request":"F 9 4 1 1","kind":"begin","host_utc":"2026-11-22T12:38:49.529678+00:00"}
+{"subject":"stock","label":"fault9-cmd4-truth1-repeat1","device":{"kind":"state","state":"scanning","us":85428621},"host_utc":"2026-11-22T12:38:49.537181+00:00"}
+{"subject":"stock","label":"fault9-cmd4-truth1-repeat1","device":{"kind":"state","state":"processing","us":85454602},"host_utc":"2026-11-22T12:38:49.563421+00:00"}
+{"subject":"stock","label":"fault9-cmd4-truth1-repeat1","device":{"kind":"background-gap","us":51972,"max_us":3052547,"calls":83564},"host_utc":"2026-11-22T12:38:49.591551+00:00"}
+{"subject":"stock","label":"fault9-cmd4-truth1-repeat1","device":{"kind":"comparison-accept","id":5},"host_utc":"2026-11-22T12:38:49.594661+00:00"}
+{"subject":"stock","label":"fault9-cmd4-truth1-repeat1","device":{"kind":"console","text":"Found ID #5\n"},"host_utc":"2026-11-22T12:38:49.594868+00:00"}
+{"subject":"stock","label":"fault9-cmd4-truth1-repeat1","device":{"kind":"state","state":"idle","us":87506722},"host_utc":"2026-11-22T12:38:51.615735+00:00"}
+{"subject":"stock","label":"fault9-cmd4-truth1-repeat1","device":{"kind":"background-gap","us":2051967,"max_us":3052547,"calls":83565},"host_utc":"2026-11-22T12:38:51.643052+00:00"}
+{"subject":"stock","label":"fault9-cmd4-truth1-repeat1","device":{"kind":"uart-trace","injected":1,"commands":3,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":"ef01fffffffe0700070000050078008b"},"host_utc":"2026-11-22T12:38:51.658051+00:00"}
+{"subject":"stock","label":"fault9-cmd4-truth1-repeat2","device":{"kind":"state","state":"idle","us":87558307},"host_utc":"2026-11-22T12:38:51.666606+00:00"}
+{"subject":"stock","label":"fault9-cmd4-truth1-repeat2","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:38:51.690755+00:00"}
+{"subject":"stock","label":"fault9-cmd4-truth1-repeat2","request":"F 9 4 1 1","kind":"begin","host_utc":"2026-11-22T12:38:51.690951+00:00"}
+{"subject":"stock","label":"fault9-cmd4-truth1-repeat2","device":{"kind":"state","state":"scanning","us":87589865},"host_utc":"2026-11-22T12:38:51.698866+00:00"}
+{"subject":"stock","label":"fault9-cmd4-truth1-repeat2","device":{"kind":"state","state":"processing","us":87615845},"host_utc":"2026-11-22T12:38:51.725027+00:00"}
+{"subject":"stock","label":"fault9-cmd4-truth1-repeat2","device":{"kind":"background-gap","us":52000,"max_us":3052547,"calls":86072},"host_utc":"2026-11-22T12:38:51.752407+00:00"}
+{"subject":"stock","label":"fault9-cmd4-truth1-repeat2","device":{"kind":"comparison-accept","id":5},"host_utc":"2026-11-22T12:38:51.756502+00:00"}
+{"subject":"stock","label":"fault9-cmd4-truth1-repeat2","device":{"kind":"console","text":"Found ID #5\n"},"host_utc":"2026-11-22T12:38:51.757340+00:00"}
+{"subject":"stock","label":"fault9-cmd4-truth1-repeat2","device":{"kind":"state","state":"idle","us":89667722},"host_utc":"2026-11-22T12:38:53.776054+00:00"}
+{"subject":"stock","label":"fault9-cmd4-truth1-repeat2","device":{"kind":"background-gap","us":2051726,"max_us":3052547,"calls":86073},"host_utc":"2026-11-22T12:38:53.804393+00:00"}
+{"subject":"stock","label":"fault9-cmd4-truth1-repeat2","device":{"kind":"uart-trace","injected":1,"commands":3,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":"ef01fffffffe0700070000050078008b"},"host_utc":"2026-11-22T12:38:53.819068+00:00"}
+{"subject":"stock","label":"fault10-cmd4-truth1-repeat0","device":{"kind":"state","state":"idle","us":89719241},"host_utc":"2026-11-22T12:38:53.827583+00:00"}
+{"subject":"stock","label":"fault10-cmd4-truth1-repeat0","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:38:53.851653+00:00"}
+{"subject":"stock","label":"fault10-cmd4-truth1-repeat0","request":"F 10 4 1 1","kind":"begin","host_utc":"2026-11-22T12:38:53.851770+00:00"}
+{"subject":"stock","label":"fault10-cmd4-truth1-repeat0","device":{"kind":"state","state":"scanning","us":89750714},"host_utc":"2026-11-22T12:38:53.859419+00:00"}
+{"subject":"stock","label":"fault10-cmd4-truth1-repeat0","device":{"kind":"state","state":"processing","us":89776684},"host_utc":"2026-11-22T12:38:53.885469+00:00"}
+{"subject":"stock","label":"fault10-cmd4-truth1-repeat0","device":{"kind":"background-gap","us":51957,"max_us":3052547,"calls":88557},"host_utc":"2026-11-22T12:38:53.912663+00:00"}
+{"subject":"stock","label":"fault10-cmd4-truth1-repeat0","device":{"kind":"comparison-refusal","stage":"search","code":1},"host_utc":"2026-11-22T12:38:54.912150+00:00"}
+{"subject":"stock","label":"fault10-cmd4-truth1-repeat0","device":{"kind":"state","state":"idle","us":92828722},"host_utc":"2026-11-22T12:38:56.937318+00:00"}
+{"subject":"stock","label":"fault10-cmd4-truth1-repeat0","device":{"kind":"background-gap","us":3051899,"max_us":3052547,"calls":88558},"host_utc":"2026-11-22T12:38:56.965357+00:00"}
+{"subject":"stock","label":"fault10-cmd4-truth1-repeat0","device":{"kind":"uart-trace","injected":1,"commands":3,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":"ef01ffffffff0700ff0000050078008b"},"host_utc":"2026-11-22T12:38:56.983688+00:00"}
+{"subject":"stock","label":"fault10-cmd4-truth1-repeat1","device":{"kind":"state","state":"idle","us":92883956},"host_utc":"2026-11-22T12:38:56.993715+00:00"}
+{"subject":"stock","label":"fault10-cmd4-truth1-repeat1","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:38:57.016563+00:00"}
+{"subject":"stock","label":"fault10-cmd4-truth1-repeat1","request":"F 10 4 1 1","kind":"begin","host_utc":"2026-11-22T12:38:57.016651+00:00"}
+{"subject":"stock","label":"fault10-cmd4-truth1-repeat1","device":{"kind":"state","state":"scanning","us":92915423},"host_utc":"2026-11-22T12:38:57.024203+00:00"}
+{"subject":"stock","label":"fault10-cmd4-truth1-repeat1","device":{"kind":"state","state":"processing","us":92941399},"host_utc":"2026-11-22T12:38:57.050547+00:00"}
+{"subject":"stock","label":"fault10-cmd4-truth1-repeat1","device":{"kind":"background-gap","us":51958,"max_us":3052547,"calls":91517},"host_utc":"2026-11-22T12:38:57.077632+00:00"}
+{"subject":"stock","label":"fault10-cmd4-truth1-repeat1","device":{"kind":"comparison-refusal","stage":"search","code":1},"host_utc":"2026-11-22T12:38:58.077439+00:00"}
+{"subject":"stock","label":"fault10-cmd4-truth1-repeat1","device":{"kind":"state","state":"idle","us":95993722},"host_utc":"2026-11-22T12:39:00.102211+00:00"}
+{"subject":"stock","label":"fault10-cmd4-truth1-repeat1","device":{"kind":"background-gap","us":3052188,"max_us":3052547,"calls":91518},"host_utc":"2026-11-22T12:39:00.130249+00:00"}
+{"subject":"stock","label":"fault10-cmd4-truth1-repeat1","device":{"kind":"uart-trace","injected":1,"commands":3,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":"ef01ffffffff0700ff0000050078008b"},"host_utc":"2026-11-22T12:39:00.144884+00:00"}
+{"subject":"stock","label":"fault10-cmd4-truth1-repeat2","device":{"kind":"state","state":"idle","us":96044839},"host_utc":"2026-11-22T12:39:00.153166+00:00"}
+{"subject":"stock","label":"fault10-cmd4-truth1-repeat2","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:39:00.177344+00:00"}
+{"subject":"stock","label":"fault10-cmd4-truth1-repeat2","request":"F 10 4 1 1","kind":"begin","host_utc":"2026-11-22T12:39:00.177660+00:00"}
+{"subject":"stock","label":"fault10-cmd4-truth1-repeat2","device":{"kind":"state","state":"scanning","us":96076314},"host_utc":"2026-11-22T12:39:00.185273+00:00"}
+{"subject":"stock","label":"fault10-cmd4-truth1-repeat2","device":{"kind":"state","state":"processing","us":96102293},"host_utc":"2026-11-22T12:39:00.211447+00:00"}
+{"subject":"stock","label":"fault10-cmd4-truth1-repeat2","device":{"kind":"background-gap","us":51968,"max_us":3052547,"calls":93952},"host_utc":"2026-11-22T12:39:00.239030+00:00"}
+{"subject":"stock","label":"fault10-cmd4-truth1-repeat2","device":{"kind":"comparison-refusal","stage":"search","code":1},"host_utc":"2026-11-22T12:39:01.244791+00:00"}
+{"subject":"stock","label":"fault10-cmd4-truth1-repeat2","device":{"kind":"state","state":"idle","us":99154722},"host_utc":"2026-11-22T12:39:03.263511+00:00"}
+{"subject":"stock","label":"fault10-cmd4-truth1-repeat2","device":{"kind":"background-gap","us":3052287,"max_us":3052547,"calls":93953},"host_utc":"2026-11-22T12:39:03.291469+00:00"}
+{"subject":"stock","label":"fault10-cmd4-truth1-repeat2","device":{"kind":"uart-trace","injected":1,"commands":3,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":"ef01ffffffff0700ff0000050078008b"},"host_utc":"2026-11-22T12:39:03.306214+00:00"}
+{"subject":"stock","label":"fault11-cmd4-truth1-repeat0","device":{"kind":"state","state":"idle","us":99206223},"host_utc":"2026-11-22T12:39:03.314760+00:00"}
+{"subject":"stock","label":"fault11-cmd4-truth1-repeat0","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:39:03.338733+00:00"}
+{"subject":"stock","label":"fault11-cmd4-truth1-repeat0","request":"F 11 4 1 1","kind":"begin","host_utc":"2026-11-22T12:39:03.338844+00:00"}
+{"subject":"stock","label":"fault11-cmd4-truth1-repeat0","device":{"kind":"state","state":"scanning","us":99237407},"host_utc":"2026-11-22T12:39:03.346105+00:00"}
+{"subject":"stock","label":"fault11-cmd4-truth1-repeat0","device":{"kind":"state","state":"processing","us":99263386},"host_utc":"2026-11-22T12:39:03.372391+00:00"}
+{"subject":"stock","label":"fault11-cmd4-truth1-repeat0","device":{"kind":"background-gap","us":51995,"max_us":3052547,"calls":96400},"host_utc":"2026-11-22T12:39:03.400035+00:00"}
+{"subject":"stock","label":"fault11-cmd4-truth1-repeat0","device":{"kind":"comparison-accept","id":5},"host_utc":"2026-11-22T12:39:03.403786+00:00"}
+{"subject":"stock","label":"fault11-cmd4-truth1-repeat0","device":{"kind":"console","text":"Found ID #5\n"},"host_utc":"2026-11-22T12:39:03.403859+00:00"}
+{"subject":"stock","label":"fault11-cmd4-truth1-repeat0","device":{"kind":"state","state":"idle","us":101315722},"host_utc":"2026-11-22T12:39:05.424274+00:00"}
+{"subject":"stock","label":"fault11-cmd4-truth1-repeat0","device":{"kind":"background-gap","us":2052190,"max_us":3052547,"calls":96401},"host_utc":"2026-11-22T12:39:05.452370+00:00"}
+{"subject":"stock","label":"fault11-cmd4-truth1-repeat0","device":{"kind":"uart-trace","injected":1,"commands":3,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":"ef01ffffffff0700070000050078008b"},"host_utc":"2026-11-22T12:39:05.467184+00:00"}
+{"subject":"stock","label":"fault11-cmd4-truth1-repeat1","device":{"kind":"state","state":"idle","us":101367003},"host_utc":"2026-11-22T12:39:05.475612+00:00"}
+{"subject":"stock","label":"fault11-cmd4-truth1-repeat1","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:39:05.499531+00:00"}
+{"subject":"stock","label":"fault11-cmd4-truth1-repeat1","request":"F 11 4 1 1","kind":"begin","host_utc":"2026-11-22T12:39:05.499690+00:00"}
+{"subject":"stock","label":"fault11-cmd4-truth1-repeat1","device":{"kind":"state","state":"scanning","us":101398240},"host_utc":"2026-11-22T12:39:05.507232+00:00"}
+{"subject":"stock","label":"fault11-cmd4-truth1-repeat1","device":{"kind":"state","state":"processing","us":101424232},"host_utc":"2026-11-22T12:39:05.533860+00:00"}
+{"subject":"stock","label":"fault11-cmd4-truth1-repeat1","device":{"kind":"background-gap","us":52014,"max_us":3052547,"calls":98824},"host_utc":"2026-11-22T12:39:05.561175+00:00"}
+{"subject":"stock","label":"fault11-cmd4-truth1-repeat1","device":{"kind":"comparison-accept","id":5},"host_utc":"2026-11-22T12:39:05.565141+00:00"}
+{"subject":"stock","label":"fault11-cmd4-truth1-repeat1","device":{"kind":"console","text":"Found ID #5\n"},"host_utc":"2026-11-22T12:39:05.565480+00:00"}
+{"subject":"stock","label":"fault11-cmd4-truth1-repeat1","device":{"kind":"state","state":"idle","us":103476722},"host_utc":"2026-11-22T12:39:07.585602+00:00"}
+{"subject":"stock","label":"fault11-cmd4-truth1-repeat1","device":{"kind":"background-gap","us":2052369,"max_us":3052547,"calls":98825},"host_utc":"2026-11-22T12:39:07.614425+00:00"}
+{"subject":"stock","label":"fault11-cmd4-truth1-repeat1","device":{"kind":"uart-trace","injected":1,"commands":3,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":"ef01ffffffff0700070000050078008b"},"host_utc":"2026-11-22T12:39:07.628503+00:00"}
+{"subject":"stock","label":"fault11-cmd4-truth1-repeat2","device":{"kind":"state","state":"idle","us":103528518},"host_utc":"2026-11-22T12:39:07.637383+00:00"}
+{"subject":"stock","label":"fault11-cmd4-truth1-repeat2","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:39:07.661322+00:00"}
+{"subject":"stock","label":"fault11-cmd4-truth1-repeat2","request":"F 11 4 1 1","kind":"begin","host_utc":"2026-11-22T12:39:07.661448+00:00"}
+{"subject":"stock","label":"fault11-cmd4-truth1-repeat2","device":{"kind":"state","state":"scanning","us":103559911},"host_utc":"2026-11-22T12:39:07.669555+00:00"}
+{"subject":"stock","label":"fault11-cmd4-truth1-repeat2","device":{"kind":"state","state":"processing","us":103585893},"host_utc":"2026-11-22T12:39:07.695872+00:00"}
+{"subject":"stock","label":"fault11-cmd4-truth1-repeat2","device":{"kind":"background-gap","us":51995,"max_us":3052547,"calls":101330},"host_utc":"2026-11-22T12:39:07.723647+00:00"}
+{"subject":"stock","label":"fault11-cmd4-truth1-repeat2","device":{"kind":"comparison-accept","id":5},"host_utc":"2026-11-22T12:39:07.726828+00:00"}
+{"subject":"stock","label":"fault11-cmd4-truth1-repeat2","device":{"kind":"console","text":"Found ID #5\n"},"host_utc":"2026-11-22T12:39:07.727030+00:00"}
+{"subject":"stock","label":"fault11-cmd4-truth1-repeat2","device":{"kind":"state","state":"idle","us":105637722},"host_utc":"2026-11-22T12:39:09.747202+00:00"}
+{"subject":"stock","label":"fault11-cmd4-truth1-repeat2","device":{"kind":"background-gap","us":2051680,"max_us":3052547,"calls":101331},"host_utc":"2026-11-22T12:39:09.774839+00:00"}
+{"subject":"stock","label":"fault11-cmd4-truth1-repeat2","device":{"kind":"uart-trace","injected":1,"commands":3,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":"ef01ffffffff0700070000050078008b"},"host_utc":"2026-11-22T12:39:09.789602+00:00"}
+{"subject":"stock","label":"fault12-cmd4-truth1-repeat0","device":{"kind":"state","state":"idle","us":105689991},"host_utc":"2026-11-22T12:39:09.798851+00:00"}
+{"subject":"stock","label":"fault12-cmd4-truth1-repeat0","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:39:09.822900+00:00"}
+{"subject":"stock","label":"fault12-cmd4-truth1-repeat0","request":"F 12 4 1 1","kind":"begin","host_utc":"2026-11-22T12:39:09.823030+00:00"}
+{"subject":"stock","label":"fault12-cmd4-truth1-repeat0","device":{"kind":"state","state":"scanning","us":105721524},"host_utc":"2026-11-22T12:39:09.831012+00:00"}
+{"subject":"stock","label":"fault12-cmd4-truth1-repeat0","device":{"kind":"state","state":"processing","us":105747510},"host_utc":"2026-11-22T12:39:09.858433+00:00"}
+{"subject":"stock","label":"fault12-cmd4-truth1-repeat0","device":{"kind":"background-gap","us":51974,"max_us":3052547,"calls":103919},"host_utc":"2026-11-22T12:39:09.884277+00:00"}
+{"subject":"stock","label":"fault12-cmd4-truth1-repeat0","device":{"kind":"comparison-refusal","stage":"search","code":1},"host_utc":"2026-11-22T12:39:10.883179+00:00"}
+{"subject":"stock","label":"fault12-cmd4-truth1-repeat0","device":{"kind":"state","state":"idle","us":108799722},"host_utc":"2026-11-22T12:39:12.908653+00:00"}
+{"subject":"stock","label":"fault12-cmd4-truth1-repeat0","device":{"kind":"background-gap","us":3052073,"max_us":3052547,"calls":103920},"host_utc":"2026-11-22T12:39:12.936582+00:00"}
+{"subject":"stock","label":"fault12-cmd4-truth1-repeat0","device":{"kind":"uart-trace","injected":1,"commands":3,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":"73656e736f7220726573746172740d0a"},"host_utc":"2026-11-22T12:39:12.951810+00:00"}
+{"subject":"stock","label":"fault12-cmd4-truth1-repeat1","device":{"kind":"state","state":"idle","us":108851420},"host_utc":"2026-11-22T12:39:12.961303+00:00"}
+{"subject":"stock","label":"fault12-cmd4-truth1-repeat1","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:39:12.984067+00:00"}
+{"subject":"stock","label":"fault12-cmd4-truth1-repeat1","request":"F 12 4 1 1","kind":"begin","host_utc":"2026-11-22T12:39:12.984196+00:00"}
+{"subject":"stock","label":"fault12-cmd4-truth1-repeat1","device":{"kind":"state","state":"scanning","us":108882555},"host_utc":"2026-11-22T12:39:12.991695+00:00"}
+{"subject":"stock","label":"fault12-cmd4-truth1-repeat1","device":{"kind":"state","state":"processing","us":108908539},"host_utc":"2026-11-22T12:39:13.017943+00:00"}
+{"subject":"stock","label":"fault12-cmd4-truth1-repeat1","device":{"kind":"background-gap","us":51969,"max_us":3052547,"calls":106384},"host_utc":"2026-11-22T12:39:13.045171+00:00"}
+{"subject":"stock","label":"fault12-cmd4-truth1-repeat1","device":{"kind":"comparison-refusal","stage":"search","code":1},"host_utc":"2026-11-22T12:39:14.044594+00:00"}
+{"subject":"stock","label":"fault12-cmd4-truth1-repeat1","device":{"kind":"state","state":"idle","us":111960722},"host_utc":"2026-11-22T12:39:16.069828+00:00"}
+{"subject":"stock","label":"fault12-cmd4-truth1-repeat1","device":{"kind":"background-gap","us":3052045,"max_us":3052547,"calls":106385},"host_utc":"2026-11-22T12:39:16.097990+00:00"}
+{"subject":"stock","label":"fault12-cmd4-truth1-repeat1","device":{"kind":"uart-trace","injected":1,"commands":3,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":"73656e736f7220726573746172740d0a"},"host_utc":"2026-11-22T12:39:16.113615+00:00"}
+{"subject":"stock","label":"fault12-cmd4-truth1-repeat2","device":{"kind":"state","state":"idle","us":112013417},"host_utc":"2026-11-22T12:39:16.122824+00:00"}
+{"subject":"stock","label":"fault12-cmd4-truth1-repeat2","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:39:16.146965+00:00"}
+{"subject":"stock","label":"fault12-cmd4-truth1-repeat2","request":"F 12 4 1 1","kind":"begin","host_utc":"2026-11-22T12:39:16.147689+00:00"}
+{"subject":"stock","label":"fault12-cmd4-truth1-repeat2","device":{"kind":"state","state":"scanning","us":112046075},"host_utc":"2026-11-22T12:39:16.155467+00:00"}
+{"subject":"stock","label":"fault12-cmd4-truth1-repeat2","device":{"kind":"state","state":"processing","us":112072049},"host_utc":"2026-11-22T12:39:16.181675+00:00"}
+{"subject":"stock","label":"fault12-cmd4-truth1-repeat2","device":{"kind":"background-gap","us":51975,"max_us":3052547,"calls":109170},"host_utc":"2026-11-22T12:39:16.209041+00:00"}
+{"subject":"stock","label":"fault12-cmd4-truth1-repeat2","device":{"kind":"comparison-refusal","stage":"search","code":1},"host_utc":"2026-11-22T12:39:17.208772+00:00"}
+{"subject":"stock","label":"fault12-cmd4-truth1-repeat2","device":{"kind":"state","state":"idle","us":115124722},"host_utc":"2026-11-22T12:39:19.233827+00:00"}
+{"subject":"stock","label":"fault12-cmd4-truth1-repeat2","device":{"kind":"background-gap","us":3052552,"max_us":3052552,"calls":109171},"host_utc":"2026-11-22T12:39:19.261791+00:00"}
+{"subject":"stock","label":"fault12-cmd4-truth1-repeat2","device":{"kind":"uart-trace","injected":1,"commands":3,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":"73656e736f7220726573746172740d0a"},"host_utc":"2026-11-22T12:39:19.276628+00:00"}
+{"subject":"stock","label":"fault13-cmd4-truth0-repeat0","device":{"kind":"state","state":"idle","us":115176129},"host_utc":"2026-11-22T12:39:19.285409+00:00"}
+{"subject":"stock","label":"fault13-cmd4-truth0-repeat0","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:39:19.309173+00:00"}
+{"subject":"stock","label":"fault13-cmd4-truth0-repeat0","request":"F 13 4 1 0","kind":"begin","host_utc":"2026-11-22T12:39:19.309227+00:00"}
+{"subject":"stock","label":"fault13-cmd4-truth0-repeat0","device":{"kind":"state","state":"scanning","us":115207465},"host_utc":"2026-11-22T12:39:19.317165+00:00"}
+{"subject":"stock","label":"fault13-cmd4-truth0-repeat0","device":{"kind":"state","state":"processing","us":115233451},"host_utc":"2026-11-22T12:39:19.343117+00:00"}
+{"subject":"stock","label":"fault13-cmd4-truth0-repeat0","device":{"kind":"background-gap","us":51971,"max_us":3052552,"calls":111626},"host_utc":"2026-11-22T12:39:19.370713+00:00"}
+{"subject":"stock","label":"fault13-cmd4-truth0-repeat0","device":{"kind":"comparison-accept","id":5},"host_utc":"2026-11-22T12:39:19.374590+00:00"}
+{"subject":"stock","label":"fault13-cmd4-truth0-repeat0","device":{"kind":"console","text":"Found ID #5\n"},"host_utc":"2026-11-22T12:39:19.374713+00:00"}
+{"subject":"stock","label":"fault13-cmd4-truth0-repeat0","device":{"kind":"state","state":"idle","us":117285722},"host_utc":"2026-11-22T12:39:21.394967+00:00"}
+{"subject":"stock","label":"fault13-cmd4-truth0-repeat0","device":{"kind":"background-gap","us":2052120,"max_us":3052552,"calls":111627},"host_utc":"2026-11-22T12:39:21.422922+00:00"}
+{"subject":"stock","label":"fault13-cmd4-truth0-repeat0","device":{"kind":"uart-trace","injected":1,"commands":3,"physical_rx_bytes":0,"original_hex":"ef01ffffffff07000709000000000017","delivered_hex":"ef01ffffffff0700070000050078008b"},"host_utc":"2026-11-22T12:39:21.438763+00:00"}
+{"subject":"stock","label":"fault13-cmd4-truth0-repeat1","device":{"kind":"state","state":"idle","us":117338482},"host_utc":"2026-11-22T12:39:21.448024+00:00"}
+{"subject":"stock","label":"fault13-cmd4-truth0-repeat1","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:39:21.472104+00:00"}
+{"subject":"stock","label":"fault13-cmd4-truth0-repeat1","request":"F 13 4 1 0","kind":"begin","host_utc":"2026-11-22T12:39:21.472527+00:00"}
+{"subject":"stock","label":"fault13-cmd4-truth0-repeat1","device":{"kind":"state","state":"scanning","us":117370731},"host_utc":"2026-11-22T12:39:21.483164+00:00"}
+{"subject":"stock","label":"fault13-cmd4-truth0-repeat1","device":{"kind":"state","state":"processing","us":117396704},"host_utc":"2026-11-22T12:39:21.506649+00:00"}
+{"subject":"stock","label":"fault13-cmd4-truth0-repeat1","device":{"kind":"background-gap","us":51958,"max_us":3052552,"calls":114367},"host_utc":"2026-11-22T12:39:21.534327+00:00"}
+{"subject":"stock","label":"fault13-cmd4-truth0-repeat1","device":{"kind":"comparison-accept","id":5},"host_utc":"2026-11-22T12:39:21.538624+00:00"}
+{"subject":"stock","label":"fault13-cmd4-truth0-repeat1","device":{"kind":"console","text":"Found ID #5\n"},"host_utc":"2026-11-22T12:39:21.539240+00:00"}
+{"subject":"stock","label":"fault13-cmd4-truth0-repeat1","device":{"kind":"state","state":"idle","us":119448722},"host_utc":"2026-11-22T12:39:23.558171+00:00"}
+{"subject":"stock","label":"fault13-cmd4-truth0-repeat1","device":{"kind":"background-gap","us":2051904,"max_us":3052552,"calls":114368},"host_utc":"2026-11-22T12:39:23.586094+00:00"}
+{"subject":"stock","label":"fault13-cmd4-truth0-repeat1","device":{"kind":"uart-trace","injected":1,"commands":3,"physical_rx_bytes":0,"original_hex":"ef01ffffffff07000709000000000017","delivered_hex":"ef01ffffffff0700070000050078008b"},"host_utc":"2026-11-22T12:39:23.600957+00:00"}
+{"subject":"stock","label":"fault13-cmd4-truth0-repeat2","device":{"kind":"state","state":"idle","us":119500510},"host_utc":"2026-11-22T12:39:23.609868+00:00"}
+{"subject":"stock","label":"fault13-cmd4-truth0-repeat2","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:39:23.634337+00:00"}
+{"subject":"stock","label":"fault13-cmd4-truth0-repeat2","request":"F 13 4 1 0","kind":"begin","host_utc":"2026-11-22T12:39:23.634947+00:00"}
+{"subject":"stock","label":"fault13-cmd4-truth0-repeat2","device":{"kind":"state","state":"scanning","us":119533161},"host_utc":"2026-11-22T12:39:23.642865+00:00"}
+{"subject":"stock","label":"fault13-cmd4-truth0-repeat2","device":{"kind":"state","state":"processing","us":119559134},"host_utc":"2026-11-22T12:39:23.669343+00:00"}
+{"subject":"stock","label":"fault13-cmd4-truth0-repeat2","device":{"kind":"background-gap","us":51987,"max_us":3052552,"calls":117033},"host_utc":"2026-11-22T12:39:23.697170+00:00"}
+{"subject":"stock","label":"fault13-cmd4-truth0-repeat2","device":{"kind":"comparison-accept","id":5},"host_utc":"2026-11-22T12:39:23.700455+00:00"}
+{"subject":"stock","label":"fault13-cmd4-truth0-repeat2","device":{"kind":"console","text":"Found ID #5\n"},"host_utc":"2026-11-22T12:39:23.700774+00:00"}
+{"subject":"stock","label":"fault13-cmd4-truth0-repeat2","device":{"kind":"state","state":"idle","us":121611722},"host_utc":"2026-11-22T12:39:25.721218+00:00"}
+{"subject":"stock","label":"fault13-cmd4-truth0-repeat2","device":{"kind":"background-gap","us":2052446,"max_us":3052552,"calls":117034},"host_utc":"2026-11-22T12:39:25.749346+00:00"}
+{"subject":"stock","label":"fault13-cmd4-truth0-repeat2","device":{"kind":"uart-trace","injected":1,"commands":3,"physical_rx_bytes":0,"original_hex":"ef01ffffffff07000709000000000017","delivered_hex":"ef01ffffffff0700070000050078008b"},"host_utc":"2026-11-22T12:39:25.764082+00:00"}
+{"subject":"stock","label":"fault14-cmd4-truth0-repeat0","device":{"kind":"state","state":"idle","us":121663793},"host_utc":"2026-11-22T12:39:25.773161+00:00"}
+{"subject":"stock","label":"fault14-cmd4-truth0-repeat0","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:39:25.796848+00:00"}
+{"subject":"stock","label":"fault14-cmd4-truth0-repeat0","request":"F 14 4 1 0","kind":"begin","host_utc":"2026-11-22T12:39:25.796948+00:00"}
+{"subject":"stock","label":"fault14-cmd4-truth0-repeat0","device":{"kind":"state","state":"scanning","us":121694969},"host_utc":"2026-11-22T12:39:25.804598+00:00"}
+{"subject":"stock","label":"fault14-cmd4-truth0-repeat0","device":{"kind":"state","state":"processing","us":121720945},"host_utc":"2026-11-22T12:39:25.830737+00:00"}
+{"subject":"stock","label":"fault14-cmd4-truth0-repeat0","device":{"kind":"background-gap","us":51989,"max_us":3052552,"calls":119548},"host_utc":"2026-11-22T12:39:25.858210+00:00"}
+{"subject":"stock","label":"fault14-cmd4-truth0-repeat0","device":{"kind":"comparison-accept","id":5},"host_utc":"2026-11-22T12:39:25.862133+00:00"}
+{"subject":"stock","label":"fault14-cmd4-truth0-repeat0","device":{"kind":"console","text":"Found ID #5\n"},"host_utc":"2026-11-22T12:39:25.862209+00:00"}
+{"subject":"stock","label":"fault14-cmd4-truth0-repeat0","device":{"kind":"state","state":"idle","us":123772722},"host_utc":"2026-11-22T12:39:27.884061+00:00"}
+{"subject":"stock","label":"fault14-cmd4-truth0-repeat0","device":{"kind":"background-gap","us":2051633,"max_us":3052552,"calls":119549},"host_utc":"2026-11-22T12:39:27.910619+00:00"}
+{"subject":"stock","label":"fault14-cmd4-truth0-repeat0","device":{"kind":"uart-trace","injected":1,"commands":3,"physical_rx_bytes":0,"original_hex":"ef01ffffffff07000709000000000017","delivered_hex":"ef01ffffffff07000700000500040017"},"host_utc":"2026-11-22T12:39:27.926904+00:00"}
+{"subject":"stock","label":"fault14-cmd4-truth0-repeat1","device":{"kind":"state","state":"idle","us":123826437},"host_utc":"2026-11-22T12:39:27.935999+00:00"}
+{"subject":"stock","label":"fault14-cmd4-truth0-repeat1","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:39:27.978092+00:00"}
+{"subject":"stock","label":"fault14-cmd4-truth0-repeat1","request":"F 14 4 1 0","kind":"begin","host_utc":"2026-11-22T12:39:27.978266+00:00"}
+{"subject":"stock","label":"fault14-cmd4-truth0-repeat1","device":{"kind":"state","state":"scanning","us":123876287},"host_utc":"2026-11-22T12:39:27.985819+00:00"}
+{"subject":"stock","label":"fault14-cmd4-truth0-repeat1","device":{"kind":"state","state":"processing","us":123902271},"host_utc":"2026-11-22T12:39:28.012024+00:00"}
+{"subject":"stock","label":"fault14-cmd4-truth0-repeat1","device":{"kind":"background-gap","us":51970,"max_us":3052552,"calls":124656},"host_utc":"2026-11-22T12:39:28.039966+00:00"}
+{"subject":"stock","label":"fault14-cmd4-truth0-repeat1","device":{"kind":"comparison-accept","id":5},"host_utc":"2026-11-22T12:39:28.043667+00:00"}
+{"subject":"stock","label":"fault14-cmd4-truth0-repeat1","device":{"kind":"console","text":"Found ID #5\n"},"host_utc":"2026-11-22T12:39:28.044060+00:00"}
+{"subject":"stock","label":"fault14-cmd4-truth0-repeat1","device":{"kind":"state","state":"idle","us":125954722},"host_utc":"2026-11-22T12:39:30.064468+00:00"}
+{"subject":"stock","label":"fault14-cmd4-truth0-repeat1","device":{"kind":"background-gap","us":2052300,"max_us":3052552,"calls":124657},"host_utc":"2026-11-22T12:39:30.092336+00:00"}
+{"subject":"stock","label":"fault14-cmd4-truth0-repeat1","device":{"kind":"uart-trace","injected":1,"commands":3,"physical_rx_bytes":0,"original_hex":"ef01ffffffff07000709000000000017","delivered_hex":"ef01ffffffff07000700000500040017"},"host_utc":"2026-11-22T12:39:30.107828+00:00"}
+{"subject":"stock","label":"fault14-cmd4-truth0-repeat2","device":{"kind":"state","state":"idle","us":126007303},"host_utc":"2026-11-22T12:39:30.116841+00:00"}
+{"subject":"stock","label":"fault14-cmd4-truth0-repeat2","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:39:30.141083+00:00"}
+{"subject":"stock","label":"fault14-cmd4-truth0-repeat2","request":"F 14 4 1 0","kind":"begin","host_utc":"2026-11-22T12:39:30.141482+00:00"}
+{"subject":"stock","label":"fault14-cmd4-truth0-repeat2","device":{"kind":"state","state":"scanning","us":126039485},"host_utc":"2026-11-22T12:39:30.149717+00:00"}
+{"subject":"stock","label":"fault14-cmd4-truth0-repeat2","device":{"kind":"state","state":"processing","us":126065466},"host_utc":"2026-11-22T12:39:30.175908+00:00"}
+{"subject":"stock","label":"fault14-cmd4-truth0-repeat2","device":{"kind":"background-gap","us":51968,"max_us":3052552,"calls":127366},"host_utc":"2026-11-22T12:39:30.204313+00:00"}
+{"subject":"stock","label":"fault14-cmd4-truth0-repeat2","device":{"kind":"comparison-accept","id":5},"host_utc":"2026-11-22T12:39:30.206914+00:00"}
+{"subject":"stock","label":"fault14-cmd4-truth0-repeat2","device":{"kind":"console","text":"Found ID #5\n"},"host_utc":"2026-11-22T12:39:30.207201+00:00"}
+{"subject":"stock","label":"fault14-cmd4-truth0-repeat2","device":{"kind":"state","state":"idle","us":128117722},"host_utc":"2026-11-22T12:39:32.227147+00:00"}
+{"subject":"stock","label":"fault14-cmd4-truth0-repeat2","device":{"kind":"background-gap","us":2052104,"max_us":3052552,"calls":127367},"host_utc":"2026-11-22T12:39:32.255192+00:00"}
+{"subject":"stock","label":"fault14-cmd4-truth0-repeat2","device":{"kind":"uart-trace","injected":1,"commands":3,"physical_rx_bytes":0,"original_hex":"ef01ffffffff07000709000000000017","delivered_hex":"ef01ffffffff07000700000500040017"},"host_utc":"2026-11-22T12:39:32.270200+00:00"}
+{"subject":"stock","label":"fault1-cmd1-truth1-repeat0","device":{"kind":"state","state":"idle","us":128169595},"host_utc":"2026-11-22T12:39:32.279121+00:00"}
+{"subject":"stock","label":"fault1-cmd1-truth1-repeat0","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:39:32.303378+00:00"}
+{"subject":"stock","label":"fault1-cmd1-truth1-repeat0","request":"F 1 1 1 1","kind":"begin","host_utc":"2026-11-22T12:39:32.303998+00:00"}
+{"subject":"stock","label":"fault1-cmd1-truth1-repeat0","device":{"kind":"state","state":"scanning","us":128201977},"host_utc":"2026-11-22T12:39:32.312016+00:00"}
+{"subject":"stock","label":"fault1-cmd1-truth1-repeat0","device":{"kind":"background-gap","us":1025859,"max_us":3052552,"calls":130017},"host_utc":"2026-11-22T12:39:33.340029+00:00"}
+{"subject":"stock","label":"fault1-cmd1-truth1-repeat0","device":{"kind":"state","state":"processing","us":129228026},"host_utc":"2026-11-22T12:39:33.344773+00:00"}
+{"subject":"stock","label":"fault1-cmd1-truth1-repeat0","device":{"kind":"comparison-accept","id":5},"host_utc":"2026-11-22T12:39:33.363730+00:00"}
+{"subject":"stock","label":"fault1-cmd1-truth1-repeat0","device":{"kind":"console","text":"Found ID #5\n"},"host_utc":"2026-11-22T12:39:33.364035+00:00"}
+{"subject":"stock","label":"fault1-cmd1-truth1-repeat0","device":{"kind":"state","state":"idle","us":131279726},"host_utc":"2026-11-22T12:39:35.389087+00:00"}
+{"subject":"stock","label":"fault1-cmd1-truth1-repeat0","device":{"kind":"background-gap","us":2051559,"max_us":3052552,"calls":130019},"host_utc":"2026-11-22T12:39:35.417192+00:00"}
+{"subject":"stock","label":"fault1-cmd1-truth1-repeat0","device":{"kind":"uart-trace","injected":1,"commands":4,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":"ef01ffffffff0700070000050078008b"},"host_utc":"2026-11-22T12:39:35.432654+00:00"}
+{"subject":"stock","label":"fault1-cmd1-truth1-repeat1","device":{"kind":"state","state":"idle","us":131331858},"host_utc":"2026-11-22T12:39:35.441263+00:00"}
+{"subject":"stock","label":"fault1-cmd1-truth1-repeat1","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:39:35.465904+00:00"}
+{"subject":"stock","label":"fault1-cmd1-truth1-repeat1","request":"F 1 1 1 1","kind":"begin","host_utc":"2026-11-22T12:39:35.466380+00:00"}
+{"subject":"stock","label":"fault1-cmd1-truth1-repeat1","device":{"kind":"state","state":"scanning","us":131364201},"host_utc":"2026-11-22T12:39:35.474218+00:00"}
+{"subject":"stock","label":"fault1-cmd1-truth1-repeat1","device":{"kind":"background-gap","us":1026604,"max_us":3052552,"calls":132696},"host_utc":"2026-11-22T12:39:36.502935+00:00"}
+{"subject":"stock","label":"fault1-cmd1-truth1-repeat1","device":{"kind":"state","state":"processing","us":132391022},"host_utc":"2026-11-22T12:39:36.507644+00:00"}
+{"subject":"stock","label":"fault1-cmd1-truth1-repeat1","device":{"kind":"comparison-accept","id":5},"host_utc":"2026-11-22T12:39:36.526830+00:00"}
+{"subject":"stock","label":"fault1-cmd1-truth1-repeat1","device":{"kind":"console","text":"Found ID #5\n"},"host_utc":"2026-11-22T12:39:36.527087+00:00"}
+{"subject":"stock","label":"fault1-cmd1-truth1-repeat1","device":{"kind":"state","state":"idle","us":134442726},"host_utc":"2026-11-22T12:39:38.552335+00:00"}
+{"subject":"stock","label":"fault1-cmd1-truth1-repeat1","device":{"kind":"background-gap","us":2051577,"max_us":3052552,"calls":132698},"host_utc":"2026-11-22T12:39:38.580638+00:00"}
+{"subject":"stock","label":"fault1-cmd1-truth1-repeat1","device":{"kind":"uart-trace","injected":1,"commands":4,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":"ef01ffffffff0700070000050078008b"},"host_utc":"2026-11-22T12:39:38.595593+00:00"}
+{"subject":"stock","label":"fault1-cmd1-truth1-repeat2","device":{"kind":"state","state":"idle","us":134494641},"host_utc":"2026-11-22T12:39:38.604129+00:00"}
+{"subject":"stock","label":"fault1-cmd1-truth1-repeat2","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:39:38.628619+00:00"}
+{"subject":"stock","label":"fault1-cmd1-truth1-repeat2","request":"F 1 1 1 1","kind":"begin","host_utc":"2026-11-22T12:39:38.628918+00:00"}
+{"subject":"stock","label":"fault1-cmd1-truth1-repeat2","device":{"kind":"state","state":"scanning","us":134526759},"host_utc":"2026-11-22T12:39:38.636814+00:00"}
+{"subject":"stock","label":"fault1-cmd1-truth1-repeat2","device":{"kind":"background-gap","us":1026053,"max_us":3052552,"calls":135319},"host_utc":"2026-11-22T12:39:39.664841+00:00"}
+{"subject":"stock","label":"fault1-cmd1-truth1-repeat2","device":{"kind":"state","state":"processing","us":135553026},"host_utc":"2026-11-22T12:39:39.669694+00:00"}
+{"subject":"stock","label":"fault1-cmd1-truth1-repeat2","device":{"kind":"comparison-accept","id":5},"host_utc":"2026-11-22T12:39:39.688726+00:00"}
+{"subject":"stock","label":"fault1-cmd1-truth1-repeat2","device":{"kind":"console","text":"Found ID #5\n"},"host_utc":"2026-11-22T12:39:39.689153+00:00"}
+{"subject":"stock","label":"fault1-cmd1-truth1-repeat2","device":{"kind":"state","state":"idle","us":137604726},"host_utc":"2026-11-22T12:39:41.716047+00:00"}
+{"subject":"stock","label":"fault1-cmd1-truth1-repeat2","device":{"kind":"background-gap","us":2051560,"max_us":3052552,"calls":135321},"host_utc":"2026-11-22T12:39:41.742495+00:00"}
+{"subject":"stock","label":"fault1-cmd1-truth1-repeat2","device":{"kind":"uart-trace","injected":1,"commands":4,"physical_rx_bytes":0,"original_hex":"ef01ffffffff0700070000050078008b","delivered_hex":"ef01ffffffff0700070000050078008b"},"host_utc":"2026-11-22T12:39:41.757347+00:00"}
+{"subject":"stock","label":"fault1-cmd2-truth1-repeat0","device":{"kind":"state","state":"idle","us":137656363},"host_utc":"2026-11-22T12:39:41.766616+00:00"}
+{"subject":"stock","label":"fault1-cmd2-truth1-repeat0","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:39:41.789991+00:00"}
+{"subject":"stock","label":"fault1-cmd2-truth1-repeat0","request":"F 1 2 1 1","kind":"begin","host_utc":"2026-11-22T12:39:41.790133+00:00"}
+{"subject":"stock","label":"fault1-cmd2-truth1-repeat0","device":{"kind":"state","state":"scanning","us":137687718},"host_utc":"2026-11-22T12:39:41.797551+00:00"}
+{"subject":"stock","label":"fault1-cmd2-truth1-repeat0","device":{"kind":"state","state":"processing","us":137713691},"host_utc":"2026-11-22T12:39:41.823973+00:00"}
+{"subject":"stock","label":"fault1-cmd2-truth1-repeat0","device":{"kind":"background-gap","us":51997,"max_us":3052552,"calls":137809},"host_utc":"2026-11-22T12:39:41.850992+00:00"}
+{"subject":"stock","label":"fault1-cmd2-truth1-repeat0","device":{"kind":"comparison-refusal","stage":"convert","code":1},"host_utc":"2026-11-22T12:39:42.851343+00:00"}
+{"subject":"stock","label":"fault1-cmd2-truth1-repeat0","device":{"kind":"state","state":"idle","us":139765726},"host_utc":"2026-11-22T12:39:43.875558+00:00"}
+{"subject":"stock","label":"fault1-cmd2-truth1-repeat0","device":{"kind":"background-gap","us":2051967,"max_us":3052552,"calls":137810},"host_utc":"2026-11-22T12:39:43.903416+00:00"}
+{"subject":"stock","label":"fault1-cmd2-truth1-repeat0","device":{"kind":"uart-trace","injected":1,"commands":2,"physical_rx_bytes":0,"original_hex":"ef01ffffffff07000300000a","delivered_hex":""},"host_utc":"2026-11-22T12:39:43.914820+00:00"}
+{"subject":"stock","label":"fault1-cmd2-truth1-repeat1","device":{"kind":"state","state":"idle","us":139813874},"host_utc":"2026-11-22T12:39:43.924780+00:00"}
+{"subject":"stock","label":"fault1-cmd2-truth1-repeat1","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:39:43.948957+00:00"}
+{"subject":"stock","label":"fault1-cmd2-truth1-repeat1","request":"F 1 2 1 1","kind":"begin","host_utc":"2026-11-22T12:39:43.949434+00:00"}
+{"subject":"stock","label":"fault1-cmd2-truth1-repeat1","device":{"kind":"state","state":"scanning","us":139847172},"host_utc":"2026-11-22T12:39:43.961555+00:00"}
+{"subject":"stock","label":"fault1-cmd2-truth1-repeat1","device":{"kind":"state","state":"processing","us":139873148},"host_utc":"2026-11-22T12:39:43.983776+00:00"}
+{"subject":"stock","label":"fault1-cmd2-truth1-repeat1","device":{"kind":"background-gap","us":51962,"max_us":3052552,"calls":140146},"host_utc":"2026-11-22T12:39:44.011042+00:00"}
+{"subject":"stock","label":"fault1-cmd2-truth1-repeat1","device":{"kind":"comparison-refusal","stage":"convert","code":1},"host_utc":"2026-11-22T12:39:45.010865+00:00"}
+{"subject":"stock","label":"fault1-cmd2-truth1-repeat1","device":{"kind":"state","state":"idle","us":141925726},"host_utc":"2026-11-22T12:39:46.035622+00:00"}
+{"subject":"stock","label":"fault1-cmd2-truth1-repeat1","device":{"kind":"background-gap","us":2052459,"max_us":3052552,"calls":140147},"host_utc":"2026-11-22T12:39:46.063895+00:00"}
+{"subject":"stock","label":"fault1-cmd2-truth1-repeat1","device":{"kind":"uart-trace","injected":1,"commands":2,"physical_rx_bytes":0,"original_hex":"ef01ffffffff07000300000a","delivered_hex":""},"host_utc":"2026-11-22T12:39:46.075113+00:00"}
+{"subject":"stock","label":"fault1-cmd2-truth1-repeat2","device":{"kind":"state","state":"idle","us":141974010},"host_utc":"2026-11-22T12:39:46.083883+00:00"}
+{"subject":"stock","label":"fault1-cmd2-truth1-repeat2","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T12:39:46.108529+00:00"}
+{"subject":"stock","label":"fault1-cmd2-truth1-repeat2","request":"F 1 2 1 1","kind":"begin","host_utc":"2026-11-22T12:39:46.108951+00:00"}
+{"subject":"stock","label":"fault1-cmd2-truth1-repeat2","device":{"kind":"state","state":"scanning","us":142006609},"host_utc":"2026-11-22T12:39:46.117055+00:00"}
+{"subject":"stock","label":"fault1-cmd2-truth1-repeat2","device":{"kind":"state","state":"processing","us":142032593},"host_utc":"2026-11-22T12:39:46.143529+00:00"}
+{"subject":"stock","label":"fault1-cmd2-truth1-repeat2","device":{"kind":"background-gap","us":52003,"max_us":3052552,"calls":142417},"host_utc":"2026-11-22T12:39:46.171743+00:00"}
+{"subject":"stock","label":"fault1-cmd2-truth1-repeat2","device":{"kind":"comparison-refusal","stage":"convert","code":1},"host_utc":"2026-11-22T12:39:47.170460+00:00"}
+{"subject":"stock","label":"fault1-cmd2-truth1-repeat2","device":{"kind":"state","state":"idle","us":144084726},"host_utc":"2026-11-22T12:39:48.194784+00:00"}
+{"subject":"stock","label":"fault1-cmd2-truth1-repeat2","device":{"kind":"background-gap","us":2052014,"max_us":3052552,"calls":142418},"host_utc":"2026-11-22T12:39:48.222675+00:00"}
+{"subject":"stock","label":"fault1-cmd2-truth1-repeat2","device":{"kind":"uart-trace","injected":1,"commands":2,"physical_rx_bytes":0,"original_hex":"ef01ffffffff07000300000a","delivered_hex":""},"host_utc":"2026-11-22T12:39:48.233754+00:00"}

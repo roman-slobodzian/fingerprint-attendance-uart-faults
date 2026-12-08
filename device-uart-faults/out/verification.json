@@ -1,0 +1,21 @@
+{
+  "primary_trials": 882,
+  "primary_followup_records": 7053,
+  "unusable_followup_usb_records": 3,
+  "excluded_old_shim_tail_records": 44,
+  "ui_scans": 171,
+  "gpio_readbacks": 51,
+  "production_cost_batches": 63,
+  "production_cost_scans": 63000,
+  "checked_snapshot_references": 466,
+  "fixed_shim_device_rerun_complete": true,
+  "corrected_alignment_trials": 45,
+  "corrected_alignment_followups": 360,
+  "live_search_ui_complete": true,
+  "live_ui_scans": 63,
+  "unregistered_finger_fault_scans": 9,
+  "live_gpio_readbacks": 22,
+  "final_uninjected_touch_check": true,
+  "initial_shim_limit": "Consumed-prefix overflow manufactured resynchronization at next scan7 in initial old-driver replay sequences. Their affected tail remains excluded. The corrected shim passed native sanitizer checks and the separate 360-follow-up ESP32 rerun.",
+  "note": "Known USB losses: stock negative-control repeat38 followups2/3; PR live-late-capture repeat3 followup4. No initial trial/cost records lost. All search-late comparison groups are complete."
+}

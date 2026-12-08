@@ -1,0 +1,16 @@
+{
+  "status": "complete-operator-confirmed",
+  "as_of_utc": "2026-11-22T16:32:12.120336+00:00",
+  "last_successfully_flashed": "method_offline: method, touch/OLED/GPIO2, no test injector",
+  "firmware_sha256": "0a799db024206061650d2eafef19cfa63b23cdd745df82bc3e982bc0332bbb3e",
+  "touch_ui_active": true,
+  "network": "offline",
+  "templates_left": [
+    1,
+    2
+  ],
+  "gpio_test_pin": 2,
+  "pending": [],
+  "confirmation": "interactive-confirmation.json",
+  "original_flash_backup": "../build/private/original-flash.bin (private, ignored, not published)"
+}

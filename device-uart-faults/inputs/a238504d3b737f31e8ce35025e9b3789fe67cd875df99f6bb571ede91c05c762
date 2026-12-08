@@ -1,0 +1,81 @@
+; PlatformIO Project Configuration File
+;
+;   Build options: build flags, source filter
+;   Upload options: custom upload port, speed and extra flags
+;   Library options: dependencies, extra library storages
+;   Advanced options: extra scripting
+;
+; Please visit documentation for the other options and examples
+; https://docs.platformio.org/page/projectconf.html
+
+[platformio]
+extra_configs =
+  secrets.ini
+
+[env]
+platform = espressif32
+board = esp32doit-devkit-v1
+framework = arduino
+monitor_speed = 115200
+upload_speed = 115200
+lib_deps =
+  adafruit/Adafruit SSD1306 @ ^2.5.7
+  adafruit/Adafruit GFX Library @ ^1.11.5
+  adafruit/Adafruit Fingerprint Sensor Library @ ^2.1.3
+  bblanchon/ArduinoJson @ ^6.21.3
+  knolleary/PubSubClient @ ^2.8
+
+[env:dev]
+build_flags =
+  -D ENV_DEVELOPMENT
+  -D CORE_DEBUG_LEVEL=3
+  ; API
+  '-D API_HOST="192.168.1.50"'
+  -D API_PORT=3000
+  -D USE_SSL=3000
+  ; Network Config (Mapped from secrets.ini)
+  '-D WIFI_SSID="${secrets.wifi_ssid}"'
+  '-D WIFI_PASS="${secrets.wifi_pass}"'
+  '-D MQTT_HOST="${secrets.mqtt_host}"'
+  '-D MQTT_LOGIN="${secrets.mqtt_login}"'
+  '-D MQTT_PASS="${secrets.mqtt_pass}"'
+
+;[env:prod]
+;build_flags =
+;  -D CORE_DEBUG_LEVEL=1
+;  ; API
+;  '-D API_HOST="my-api.fingerprint-attendance.com"'
+;  -D API_PORT=443
+;  -D USE_SSL=443
+;  ; Network Config (Mapped from secrets.ini)
+;  '-D WIFI_SSID="${prod_secrets.wifi_ssid}"'
+;  '-D WIFI_PASS="${prod_secrets.wifi_pass}"'
+;  '-D API_KEY="${prod_secrets.api_key}"'
+
+; Original firmware remains available as env:dev.
+[env:method]
+extends = env:dev
+lib_deps =
+lib_extra_dirs = .pio/libdeps/dev
+build_flags = ${env:dev.build_flags} -D TERMINAL_FAILSAFE
+
+; Research builds: UART injection and serial scan trigger, network offline.
+[env:lab_stock]
+extends = env:dev
+lib_deps =
+lib_extra_dirs = .pio/libdeps/dev
+build_flags = -D TERMINAL_TEST_FAULTS -D TERMINAL_LAB_OFFLINE -D TERMINAL_STANDARD_SEARCH -D TERMINAL_SENSOR_CAPACITY=150
+
+[env:lab_pr143]
+extends = env:lab_stock
+lib_ignore = Adafruit Fingerprint Sensor Library
+build_flags = ${env:lab_stock.build_flags} -D TERMINAL_DRIVER_PR143 -I../../results/host-uart-faults/drivers/pr143-c4e2795
+
+[env:lab_method]
+extends = env:method
+build_flags = -D TERMINAL_FAILSAFE -D TERMINAL_TEST_FAULTS -D TERMINAL_LAB_OFFLINE
+
+; Live terminal demonstration: touch/OLED/GPIO2, no injection or network waits.
+[env:method_offline]
+extends = env:method
+build_flags = -D TERMINAL_FAILSAFE -D TERMINAL_LAB_OFFLINE

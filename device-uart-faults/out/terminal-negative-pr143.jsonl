@@ -1,0 +1,46 @@
+{"kind":"console","text":"ets Jul 29 2019 12:21:46\r\n","host_utc":"2026-11-22T16:20:19.782919+00:00"}
+{"kind":"console","text":"\r\n","host_utc":"2026-11-22T16:20:19.783576+00:00"}
+{"kind":"console","text":"rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)\r\n","host_utc":"2026-11-22T16:20:19.788260+00:00"}
+{"kind":"console","text":"configsip: 0, SPIWP:0xee\r\n","host_utc":"2026-11-22T16:20:19.791095+00:00"}
+{"kind":"console","text":"clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00\r\n","host_utc":"2026-11-22T16:20:19.796636+00:00"}
+{"kind":"console","text":"mode:DIO, clock div:2\r\n","host_utc":"2026-11-22T16:20:19.799400+00:00"}
+{"kind":"console","text":"load:0x3fff0030,len:1184\r\n","host_utc":"2026-11-22T16:20:19.802061+00:00"}
+{"kind":"console","text":"load:0x40078000,len:13232\r\n","host_utc":"2026-11-22T16:20:19.805052+00:00"}
+{"kind":"console","text":"load:0x40080400,len:3028\r\n","host_utc":"2026-11-22T16:20:19.805175+00:00"}
+{"kind":"console","text":"entry 0x400805e4\r\n","host_utc":"2026-11-22T16:20:19.808296+00:00"}
+{"kind":"console","text":"Fingerprint sensor found!\r\n","host_utc":"2026-11-22T16:20:20.057408+00:00"}
+{"kind":"state","state":"idle","us":65273,"host_utc":"2026-11-22T16:20:20.061929+00:00"}
+{"kind":"terminal-ready","host_utc":"2026-11-22T16:20:20.084949+00:00"}
+{"subject":"pr143","label":"fault14-cmd4-truth0-repeat0","device":{"kind":"state","state":"idle","us":98962},"host_utc":"2026-11-22T16:20:20.093459+00:00"}
+{"subject":"pr143","label":"fault14-cmd4-truth0-repeat0","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T16:20:20.117765+00:00"}
+{"subject":"pr143","label":"fault14-cmd4-truth0-repeat0","request":"F 14 4 0 0","kind":"begin","host_utc":"2026-11-22T16:20:20.117841+00:00"}
+{"subject":"pr143","label":"fault14-cmd4-truth0-repeat0","device":{"kind":"state","state":"scanning","us":130319},"host_utc":"2026-11-22T16:20:20.125281+00:00"}
+{"subject":"pr143","label":"fault14-cmd4-truth0-repeat0","device":{"kind":"state","state":"processing","us":255144},"host_utc":"2026-11-22T16:20:20.250462+00:00"}
+{"subject":"pr143","label":"fault14-cmd4-truth0-repeat0","device":{"kind":"background-gap","us":150913,"max_us":150913,"calls":1444},"host_utc":"2026-11-22T16:20:20.277390+00:00"}
+{"subject":"pr143","label":"fault14-cmd4-truth0-repeat0","device":{"kind":"comparison-accept","id":1},"host_utc":"2026-11-22T16:20:20.591208+00:00"}
+{"subject":"pr143","label":"fault14-cmd4-truth0-repeat0","device":{"kind":"console","text":"Found ID #1\n"},"host_utc":"2026-11-22T16:20:20.591617+00:00"}
+{"subject":"pr143","label":"fault14-cmd4-truth0-repeat0","device":{"kind":"state","state":"idle","us":2621781},"host_utc":"2026-11-22T16:20:22.616437+00:00"}
+{"subject":"pr143","label":"fault14-cmd4-truth0-repeat0","device":{"kind":"background-gap","us":2366643,"max_us":2366643,"calls":1445},"host_utc":"2026-11-22T16:20:22.644799+00:00"}
+{"subject":"pr143","label":"fault14-cmd4-truth0-repeat0","device":{"kind":"uart-trace","injected":1,"commands":3,"physical_rx_bytes":40,"queue_overflow_bytes":0,"gpio2_after_idle":0,"original_hex":"ef01ffffffff07000709011d00110046","delivered_hex":"ef01ffffffff07000700000100370046"},"host_utc":"2026-11-22T16:20:22.661614+00:00"}
+{"subject":"pr143","label":"fault14-cmd4-truth0-repeat1","device":{"kind":"state","state":"idle","us":2675285},"host_utc":"2026-11-22T16:20:22.669868+00:00"}
+{"subject":"pr143","label":"fault14-cmd4-truth0-repeat1","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T16:20:22.694139+00:00"}
+{"subject":"pr143","label":"fault14-cmd4-truth0-repeat1","request":"F 14 4 0 0","kind":"begin","host_utc":"2026-11-22T16:20:22.694276+00:00"}
+{"subject":"pr143","label":"fault14-cmd4-truth0-repeat1","device":{"kind":"state","state":"scanning","us":2706707},"host_utc":"2026-11-22T16:20:22.701691+00:00"}
+{"subject":"pr143","label":"fault14-cmd4-truth0-repeat1","device":{"kind":"state","state":"processing","us":2832112},"host_utc":"2026-11-22T16:20:22.827386+00:00"}
+{"subject":"pr143","label":"fault14-cmd4-truth0-repeat1","device":{"kind":"background-gap","us":151466,"max_us":2366643,"calls":2797},"host_utc":"2026-11-22T16:20:22.854623+00:00"}
+{"subject":"pr143","label":"fault14-cmd4-truth0-repeat1","device":{"kind":"comparison-accept","id":1},"host_utc":"2026-11-22T16:20:23.165942+00:00"}
+{"subject":"pr143","label":"fault14-cmd4-truth0-repeat1","device":{"kind":"console","text":"Found ID #1\n"},"host_utc":"2026-11-22T16:20:23.166134+00:00"}
+{"subject":"pr143","label":"fault14-cmd4-truth0-repeat1","device":{"kind":"state","state":"idle","us":5196785},"host_utc":"2026-11-22T16:20:25.191396+00:00"}
+{"subject":"pr143","label":"fault14-cmd4-truth0-repeat1","device":{"kind":"background-gap","us":2364693,"max_us":2366643,"calls":2798},"host_utc":"2026-11-22T16:20:25.219904+00:00"}
+{"subject":"pr143","label":"fault14-cmd4-truth0-repeat1","device":{"kind":"uart-trace","injected":1,"commands":3,"physical_rx_bytes":40,"queue_overflow_bytes":0,"gpio2_after_idle":0,"original_hex":"ef01ffffffff07000709011c00110045","delivered_hex":"ef01ffffffff07000700000100360045"},"host_utc":"2026-11-22T16:20:25.236593+00:00"}
+{"subject":"pr143","label":"fault14-cmd4-truth0-repeat2","device":{"kind":"state","state":"idle","us":5250174},"host_utc":"2026-11-22T16:20:25.244701+00:00"}
+{"subject":"pr143","label":"fault14-cmd4-truth0-repeat2","device":{"kind":"fault-armed"},"host_utc":"2026-11-22T16:20:25.269008+00:00"}
+{"subject":"pr143","label":"fault14-cmd4-truth0-repeat2","request":"F 14 4 0 0","kind":"begin","host_utc":"2026-11-22T16:20:25.269059+00:00"}
+{"subject":"pr143","label":"fault14-cmd4-truth0-repeat2","device":{"kind":"state","state":"scanning","us":5281377},"host_utc":"2026-11-22T16:20:25.276209+00:00"}
+{"subject":"pr143","label":"fault14-cmd4-truth0-repeat2","device":{"kind":"state","state":"processing","us":5406112},"host_utc":"2026-11-22T16:20:25.401397+00:00"}
+{"subject":"pr143","label":"fault14-cmd4-truth0-repeat2","device":{"kind":"background-gap","us":150804,"max_us":2366643,"calls":4116},"host_utc":"2026-11-22T16:20:25.428652+00:00"}
+{"subject":"pr143","label":"fault14-cmd4-truth0-repeat2","device":{"kind":"comparison-accept","id":1},"host_utc":"2026-11-22T16:20:25.741880+00:00"}
+{"subject":"pr143","label":"fault14-cmd4-truth0-repeat2","device":{"kind":"console","text":"Found ID #1\n"},"host_utc":"2026-11-22T16:20:25.742082+00:00"}
+{"subject":"pr143","label":"fault14-cmd4-truth0-repeat2","device":{"kind":"state","state":"idle","us":7772785},"host_utc":"2026-11-22T16:20:27.767538+00:00"}
+{"subject":"pr143","label":"fault14-cmd4-truth0-repeat2","device":{"kind":"background-gap","us":2366689,"max_us":2366689,"calls":4117},"host_utc":"2026-11-22T16:20:27.795959+00:00"}
+{"subject":"pr143","label":"fault14-cmd4-truth0-repeat2","device":{"kind":"uart-trace","injected":1,"commands":3,"physical_rx_bytes":40,"queue_overflow_bytes":0,"gpio2_after_idle":0,"original_hex":"ef01ffffffff07000709011d00110046","delivered_hex":"ef01ffffffff07000700000100370046"},"host_utc":"2026-11-22T16:20:27.812736+00:00"}

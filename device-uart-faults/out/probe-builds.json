@@ -1,0 +1,14 @@
+{
+  "stock": {
+    "firmware_sha256": "25a04eb606d8a35c97da1c5a40b6061322bb4d530bf5b0a8fa24ee2d47c5f243",
+    "firmware_bytes": 304272
+  },
+  "pr143": {
+    "firmware_sha256": "242a996de5dd565e2174c20bae46da29910cbdc59863564e950bc954182b6edb",
+    "firmware_bytes": 304336
+  },
+  "method": {
+    "firmware_sha256": "ee8bd8d952782b74c77b17bd1da3039942ac345924c3a0fb88e0b7a557409eb4",
+    "firmware_bytes": 304960
+  }
+}

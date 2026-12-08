@@ -1,0 +1,4 @@
+# Every file here is checked byte for byte against a SHA256SUMS manifest, and the
+# CSV outputs use CRLF line endings, as Python's csv module writes them.
+# Store and check out all files exactly as written: no line-ending conversion.
+* -text

@@ -1,0 +1,16 @@
+{
+  "phase": "admin-profile",
+  "firmware_sha256": "66d83a59abd4b4092f7777d1c26ac07e90a0117ca1dccf45c7a39d2adfde1e59",
+  "inputs": {
+    "device-uart-faults/firmware/platformio.ini": "00b6eb41bfb574342ba63edf5f6ad1384a7ab70633efb3b4f0709b1368bab05d",
+    "device-uart-faults/firmware/src/Experiments.cpp": "ce5e3af22a00a7837dd1e7f95603aee22f79c397a1f10a952a0354e3c63283fb",
+    "device-uart-faults/firmware/src/Experiments.h": "7383959398a493f88f32c7b219b54ffc5a7c064170d95d79f392255719cb6a54",
+    "device-uart-faults/firmware/src/FaultStream.h": "edd9655d481895475c26578748a59d3d0c3aae28038c5e1af1e9bc1bfb318683",
+    "device-uart-faults/firmware/src/MeasuredProfile.h": "9df09cdac4668563e3a368072b8bd9458780c44c859aa4caf300179fb1fbde66",
+    "device-uart-faults/firmware/src/Subject.h": "6df4dcd0d4b45b4fda9f1551c4b5a48a91f0660d98a95a54ac8d0e333cb77acb",
+    "device-uart-faults/firmware/src/SubjectImpl.cpp": "722db580c49e81bc98a00aa938a6802f651c1e82b2ad5a16d93d438d5f14a36f",
+    "device-uart-faults/firmware/src/main.cpp": "c5980f9c868c7cf7653a60f5d2cb958fda0a39d0ad0d027dba40406469e72e4c",
+    "device-uart-faults/method/FailSafeFingerprint.h": "e60efe67cc459909d90cffcb9e2a372e4af80123b0b8f974a90782e11f545e20",
+    "device-uart-faults/method/FailSafeFingerprint.cpp": "f9f94084567482e13af966b63cc84716ed3073a3e1dd6667ec511a337f8d24f7"
+  }
+}

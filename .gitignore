@@ -1,0 +1,21 @@
+# Build outputs and caches (firmware builds, restored libraries, private backups)
+build/
+.pio/
+__pycache__/
+*.py[cod]
+
+# Local network settings; create from integration/secrets.ini.example
+secrets*.ini
+
+# Editor, IDE and Python environment files (PlatformIO IDE writes absolute paths to .vscode/)
+.vscode/
+.idea/
+.venv/
+
+# Operating-system metadata
+.DS_Store
+
+# Logs, except the host compiler logs cited as evidence in host-uart-faults/README.md
+*.log
+logs/
+!host-uart-faults/out/*-build.log

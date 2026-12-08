@@ -1,0 +1,127 @@
+subject	scenario	busy	scan	truth_match	result	start_ms	elapsed_ms	commands
+method-schema	none	queues	1	1	E:ok	10000	2150	3
+method-schema	none	queues	2	0	U:ok	15150	2150	3
+method-schema	none	queues	3	1	E:ok	20300	2150	3
+method-schema	none	queues	4	0	U:ok	25450	2150	3
+method-schema	none	queues	5	1	E:ok	30600	2150	3
+method-schema	none	queues	6	0	U:ok	35750	2150	3
+method-schema	none	queues	7	1	E:ok	40900	2150	3
+method-schema	none	queues	8	0	U:ok	46050	2150	3
+method-schema	none	queues	9	1	E:ok	51200	2150	3
+method-schema	none	drops	1	1	E:ok	10000	2150	3
+method-schema	none	drops	2	0	U:ok	15150	2150	3
+method-schema	none	drops	3	1	E:ok	20300	2150	3
+method-schema	none	drops	4	0	U:ok	25450	2150	3
+method-schema	none	drops	5	1	E:ok	30600	2150	3
+method-schema	none	drops	6	0	U:ok	35750	2150	3
+method-schema	none	drops	7	1	E:ok	40900	2150	3
+method-schema	none	drops	8	0	U:ok	46050	2150	3
+method-schema	none	drops	9	1	E:ok	51200	2150	3
+method-schema	getImage reply lost	queues	1	1	E:rej	10000	1000	1
+method-schema	getImage reply lost	queues	2	0	U:ok	14000	2150	3
+method-schema	getImage reply lost	queues	3	1	E:ok	19150	2150	3
+method-schema	getImage reply lost	queues	4	0	U:ok	24300	2150	3
+method-schema	getImage reply lost	queues	5	1	E:ok	29450	2150	3
+method-schema	getImage reply lost	queues	6	0	U:ok	34600	2150	3
+method-schema	getImage reply lost	queues	7	1	E:ok	39750	2150	3
+method-schema	getImage reply lost	queues	8	0	U:ok	44900	2150	3
+method-schema	getImage reply lost	queues	9	1	E:ok	50050	2150	3
+method-schema	getImage reply lost	drops	1	1	E:rej	10000	1000	1
+method-schema	getImage reply lost	drops	2	0	U:ok	14000	2150	3
+method-schema	getImage reply lost	drops	3	1	E:ok	19150	2150	3
+method-schema	getImage reply lost	drops	4	0	U:ok	24300	2150	3
+method-schema	getImage reply lost	drops	5	1	E:ok	29450	2150	3
+method-schema	getImage reply lost	drops	6	0	U:ok	34600	2150	3
+method-schema	getImage reply lost	drops	7	1	E:ok	39750	2150	3
+method-schema	getImage reply lost	drops	8	0	U:ok	44900	2150	3
+method-schema	getImage reply lost	drops	9	1	E:ok	50050	2150	3
+method-schema	image2Tz reply lost	queues	1	1	E:rej	10000	2050	2
+method-schema	image2Tz reply lost	queues	2	0	U:ok	15050	2150	3
+method-schema	image2Tz reply lost	queues	3	1	E:ok	20200	2150	3
+method-schema	image2Tz reply lost	queues	4	0	U:ok	25350	2150	3
+method-schema	image2Tz reply lost	queues	5	1	E:ok	30500	2150	3
+method-schema	image2Tz reply lost	queues	6	0	U:ok	35650	2150	3
+method-schema	image2Tz reply lost	queues	7	1	E:ok	40800	2150	3
+method-schema	image2Tz reply lost	queues	8	0	U:ok	45950	2150	3
+method-schema	image2Tz reply lost	queues	9	1	E:ok	51100	2150	3
+method-schema	image2Tz reply lost	drops	1	1	E:rej	10000	2050	2
+method-schema	image2Tz reply lost	drops	2	0	U:ok	15050	2150	3
+method-schema	image2Tz reply lost	drops	3	1	E:ok	20200	2150	3
+method-schema	image2Tz reply lost	drops	4	0	U:ok	25350	2150	3
+method-schema	image2Tz reply lost	drops	5	1	E:ok	30500	2150	3
+method-schema	image2Tz reply lost	drops	6	0	U:ok	35650	2150	3
+method-schema	image2Tz reply lost	drops	7	1	E:ok	40800	2150	3
+method-schema	image2Tz reply lost	drops	8	0	U:ok	45950	2150	3
+method-schema	image2Tz reply lost	drops	9	1	E:ok	51100	2150	3
+method-schema	search reply lost	queues	1	1	E:rej	10000	3100	3
+method-schema	search reply lost	queues	2	0	U:ok	16100	2150	3
+method-schema	search reply lost	queues	3	1	E:ok	21250	2150	3
+method-schema	search reply lost	queues	4	0	U:ok	26400	2150	3
+method-schema	search reply lost	queues	5	1	E:ok	31550	2150	3
+method-schema	search reply lost	queues	6	0	U:ok	36700	2150	3
+method-schema	search reply lost	queues	7	1	E:ok	41850	2150	3
+method-schema	search reply lost	queues	8	0	U:ok	47000	2150	3
+method-schema	search reply lost	queues	9	1	E:ok	52150	2150	3
+method-schema	search reply lost	drops	1	1	E:rej	10000	3100	3
+method-schema	search reply lost	drops	2	0	U:ok	16100	2150	3
+method-schema	search reply lost	drops	3	1	E:ok	21250	2150	3
+method-schema	search reply lost	drops	4	0	U:ok	26400	2150	3
+method-schema	search reply lost	drops	5	1	E:ok	31550	2150	3
+method-schema	search reply lost	drops	6	0	U:ok	36700	2150	3
+method-schema	search reply lost	drops	7	1	E:ok	41850	2150	3
+method-schema	search reply lost	drops	8	0	U:ok	47000	2150	3
+method-schema	search reply lost	drops	9	1	E:ok	52150	2150	3
+method-schema	getImage reply late (1100 ms)	queues	1	1	E:rej	10000	1000	1
+method-schema	getImage reply late (1100 ms)	queues	2	0	U:ok	14000	2100	3
+method-schema	getImage reply late (1100 ms)	queues	3	1	E:rej	19100	0	1
+method-schema	getImage reply late (1100 ms)	queues	4	0	U:ok	22100	2100	3
+method-schema	getImage reply late (1100 ms)	queues	5	1	E:rej	27200	0	1
+method-schema	getImage reply late (1100 ms)	queues	6	0	U:ok	30200	2100	3
+method-schema	getImage reply late (1100 ms)	queues	7	1	E:rej	35300	0	1
+method-schema	getImage reply late (1100 ms)	queues	8	0	U:ok	38300	2100	3
+method-schema	getImage reply late (1100 ms)	queues	9	1	E:rej	43400	0	1
+method-schema	getImage reply late (1100 ms)	drops	1	1	E:rej	10000	1000	1
+method-schema	getImage reply late (1100 ms)	drops	2	0	U:ok	14000	2100	3
+method-schema	getImage reply late (1100 ms)	drops	3	1	E:ok	19100	2150	3
+method-schema	getImage reply late (1100 ms)	drops	4	0	U:ok	24250	2150	3
+method-schema	getImage reply late (1100 ms)	drops	5	1	E:ok	29400	2150	3
+method-schema	getImage reply late (1100 ms)	drops	6	0	U:ok	34550	2150	3
+method-schema	getImage reply late (1100 ms)	drops	7	1	E:ok	39700	2150	3
+method-schema	getImage reply late (1100 ms)	drops	8	0	U:ok	44850	2150	3
+method-schema	getImage reply late (1100 ms)	drops	9	1	E:ok	50000	2150	3
+method-schema	image2Tz reply late (1100 ms)	queues	1	1	E:rej	10000	2050	2
+method-schema	image2Tz reply late (1100 ms)	queues	2	0	U:ok	15050	2100	3
+method-schema	image2Tz reply late (1100 ms)	queues	3	1	E:rej	20150	0	1
+method-schema	image2Tz reply late (1100 ms)	queues	4	0	U:ok	23150	2100	3
+method-schema	image2Tz reply late (1100 ms)	queues	5	1	E:rej	28250	0	1
+method-schema	image2Tz reply late (1100 ms)	queues	6	0	U:ok	31250	2100	3
+method-schema	image2Tz reply late (1100 ms)	queues	7	1	E:rej	36350	0	1
+method-schema	image2Tz reply late (1100 ms)	queues	8	0	U:ok	39350	2100	3
+method-schema	image2Tz reply late (1100 ms)	queues	9	1	E:rej	44450	0	1
+method-schema	image2Tz reply late (1100 ms)	drops	1	1	E:rej	10000	2050	2
+method-schema	image2Tz reply late (1100 ms)	drops	2	0	U:ok	15050	2100	3
+method-schema	image2Tz reply late (1100 ms)	drops	3	1	E:ok	20150	2150	3
+method-schema	image2Tz reply late (1100 ms)	drops	4	0	U:ok	25300	2150	3
+method-schema	image2Tz reply late (1100 ms)	drops	5	1	E:ok	30450	2150	3
+method-schema	image2Tz reply late (1100 ms)	drops	6	0	U:ok	35600	2150	3
+method-schema	image2Tz reply late (1100 ms)	drops	7	1	E:ok	40750	2150	3
+method-schema	image2Tz reply late (1100 ms)	drops	8	0	U:ok	45900	2150	3
+method-schema	image2Tz reply late (1100 ms)	drops	9	1	E:ok	51050	2150	3
+method-schema	search reply late (1100 ms)	queues	1	1	E:rej	10000	3100	3
+method-schema	search reply late (1100 ms)	queues	2	0	U:ok	16100	0	1
+method-schema	search reply late (1100 ms)	queues	3	1	E:rej	19100	2100	3
+method-schema	search reply late (1100 ms)	queues	4	0	U:ok	24200	0	1
+method-schema	search reply late (1100 ms)	queues	5	1	E:rej	27200	2100	3
+method-schema	search reply late (1100 ms)	queues	6	0	U:ok	32300	0	1
+method-schema	search reply late (1100 ms)	queues	7	1	E:rej	35300	2100	3
+method-schema	search reply late (1100 ms)	queues	8	0	U:ok	40400	0	1
+method-schema	search reply late (1100 ms)	queues	9	1	E:rej	43400	2100	3
+method-schema	search reply late (1100 ms)	drops	1	1	E:rej	10000	3100	3
+method-schema	search reply late (1100 ms)	drops	2	0	U:ok	16100	0	1
+method-schema	search reply late (1100 ms)	drops	3	1	E:ok	19100	2100	3
+method-schema	search reply late (1100 ms)	drops	4	0	U:ok	24200	2150	3
+method-schema	search reply late (1100 ms)	drops	5	1	E:ok	29350	2150	3
+method-schema	search reply late (1100 ms)	drops	6	0	U:ok	34500	2150	3
+method-schema	search reply late (1100 ms)	drops	7	1	E:ok	39650	2150	3
+method-schema	search reply late (1100 ms)	drops	8	0	U:ok	44800	2150	3
+method-schema	search reply late (1100 ms)	drops	9	1	E:ok	49950	2150	3

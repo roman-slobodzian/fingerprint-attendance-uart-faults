@@ -1,0 +1,454 @@
+{
+  "physical_exchanges": 1189,
+  "physical_frames": 1471,
+  "stray_bytes": 20,
+  "overflow": 0,
+  "trials": 939,
+  "followups": 7509,
+  "cost_samples": 126,
+  "timing_ms": {
+    "admin-profile-reset.jsonl:admin/status-00": {
+      "n": 1,
+      "minimum": 4.934,
+      "median": 4.934,
+      "p95": 4.934,
+      "maximum": 4.934,
+      "mean": 4.934,
+      "sample_sd": 0
+    },
+    "admin-profile-reset.jsonl:admin-before/status-00": {
+      "n": 1,
+      "minimum": 4.76,
+      "median": 4.76,
+      "p95": 4.76,
+      "maximum": 4.76,
+      "mean": 4.76,
+      "sample_sd": 0
+    },
+    "admin-profile-reset.jsonl:admin-read/status-00": {
+      "n": 4,
+      "minimum": 4.265,
+      "median": 9.917,
+      "p95": 12.5847,
+      "maximum": 13.05,
+      "mean": 9.28725,
+      "sample_sd": 3.6595252310465995
+    },
+    "admin-profile-reset.jsonl:soft-reset/status-00": {
+      "n": 20,
+      "minimum": 4.233,
+      "median": 4.234500000000001,
+      "p95": 4.235,
+      "maximum": 4.235,
+      "mean": 4.23445,
+      "sample_sd": 0.0006048053188295014
+    },
+    "admin-profile-reset.jsonl:after-reset-before-password-capture/status-02": {
+      "n": 20,
+      "minimum": 4.305,
+      "median": 4.310499999999999,
+      "p95": 4.337,
+      "maximum": 4.337,
+      "mean": 4.31925,
+      "sample_sd": 0.014581440979979628
+    },
+    "admin-profile-reset.jsonl:after-reset-password/status-00": {
+      "n": 20,
+      "minimum": 4.964,
+      "median": 4.966,
+      "p95": 4.968,
+      "maximum": 4.968,
+      "mean": 4.9658,
+      "sample_sd": 0.0011964860832321136
+    },
+    "admin-profile-reset.jsonl:admin-after/status-00": {
+      "n": 2,
+      "minimum": 4.736,
+      "median": 7.843999999999999,
+      "p95": 10.6412,
+      "maximum": 10.952,
+      "mean": 7.843999999999999,
+      "sample_sd": 4.395375751855579
+    },
+    "profile-convert-busy.jsonl:convert-busy/status-00": {
+      "n": 1,
+      "minimum": 4.946,
+      "median": 4.946,
+      "p95": 4.946,
+      "maximum": 4.946,
+      "mean": 4.946,
+      "sample_sd": 0
+    },
+    "profile-enrolled-id1.jsonl:finger-verify/status-00": {
+      "n": 1,
+      "minimum": 4.945,
+      "median": 4.945,
+      "p95": 4.945,
+      "maximum": 4.945,
+      "mean": 4.945,
+      "sample_sd": 0
+    },
+    "profile-enrolled-id1.jsonl:enrolled-id1-capture/status-02": {
+      "n": 21,
+      "minimum": 4.277,
+      "median": 4.279,
+      "p95": 4.318,
+      "maximum": 119.535,
+      "mean": 9.769047619047619,
+      "sample_sd": 25.150540750600552
+    },
+    "profile-enrolled-id1.jsonl:enrolled-id1-convert/status-07": {
+      "n": 21,
+      "minimum": 7.962,
+      "median": 8.2,
+      "p95": 8.322,
+      "maximum": 282.736,
+      "mean": 21.282999999999998,
+      "sample_sd": 59.90649165741556
+    },
+    "profile-enrolled-id1.jsonl:enrolled-id1-search/status-09": {
+      "n": 50,
+      "minimum": 5.95,
+      "median": 14.8375,
+      "p95": 15.10445,
+      "maximum": 15.201,
+      "mean": 11.21454,
+      "sample_sd": 4.449651214077209
+    },
+    "profile-enrolled-id1.jsonl:enrolled-id1-capture/status-00": {
+      "n": 29,
+      "minimum": 98.206,
+      "median": 98.954,
+      "p95": 99.4696,
+      "maximum": 99.585,
+      "mean": 98.9676896551724,
+      "sample_sd": 0.31869657574119337
+    },
+    "profile-enrolled-id1.jsonl:enrolled-id1-convert/status-00": {
+      "n": 29,
+      "minimum": 286.274,
+      "median": 288.082,
+      "p95": 289.82759999999996,
+      "maximum": 289.882,
+      "mean": 288.0284137931035,
+      "sample_sd": 1.0878435587778144
+    },
+    "profile-id1-repositioned.jsonl:reposition/status-00": {
+      "n": 1,
+      "minimum": 4.94,
+      "median": 4.94,
+      "p95": 4.94,
+      "maximum": 4.94,
+      "mean": 4.94,
+      "sample_sd": 0
+    },
+    "profile-id1-repositioned.jsonl:reposition-capture/status-00": {
+      "n": 30,
+      "minimum": 98.44,
+      "median": 98.95150000000001,
+      "p95": 99.6008,
+      "maximum": 99.727,
+      "mean": 99.06706666666666,
+      "sample_sd": 0.3188244499486474
+    },
+    "profile-id1-repositioned.jsonl:reposition-convert/status-00": {
+      "n": 30,
+      "minimum": 287.261,
+      "median": 290.04049999999995,
+      "p95": 291.7811,
+      "maximum": 292.279,
+      "mean": 290.3298,
+      "sample_sd": 1.1033235183783996
+    },
+    "profile-id1-repositioned.jsonl:reposition-search/status-09": {
+      "n": 30,
+      "minimum": 51.902,
+      "median": 54.2405,
+      "p95": 54.670899999999996,
+      "maximum": 54.749,
+      "mean": 54.16576666666666,
+      "sample_sd": 0.4868634789409005
+    },
+    "profile-id1-stable-check.jsonl:finger-verify/status-00": {
+      "n": 1,
+      "minimum": 4.944,
+      "median": 4.944,
+      "p95": 4.944,
+      "maximum": 4.944,
+      "mean": 4.944,
+      "sample_sd": 0
+    },
+    "profile-id1-stable-check.jsonl:enrolled-id1-capture/status-00": {
+      "n": 10,
+      "minimum": 98.597,
+      "median": 98.99000000000001,
+      "p95": 99.42415,
+      "maximum": 99.43,
+      "mean": 99.0121,
+      "sample_sd": 0.3228227755974572
+    },
+    "profile-id1-stable-check.jsonl:enrolled-id1-convert/status-00": {
+      "n": 10,
+      "minimum": 287.149,
+      "median": 288.8095,
+      "p95": 289.94185,
+      "maximum": 289.981,
+      "mean": 288.7546,
+      "sample_sd": 1.0460934948655405
+    },
+    "profile-id1-stable-check.jsonl:enrolled-id1-search/status-09": {
+      "n": 10,
+      "minimum": 13.984,
+      "median": 14.283999999999999,
+      "p95": 14.3322,
+      "maximum": 14.334,
+      "mean": 14.237,
+      "sample_sd": 0.11760574437973297
+    },
+    "profile-live-led-position.jsonl:live-led/status-00": {
+      "n": 1,
+      "minimum": 4.946,
+      "median": 4.946,
+      "p95": 4.946,
+      "maximum": 4.946,
+      "mean": 4.946,
+      "sample_sd": 0
+    },
+    "profile-matching-position.jsonl:finger-verify/status-00": {
+      "n": 1,
+      "minimum": 4.943,
+      "median": 4.943,
+      "p95": 4.943,
+      "maximum": 4.943,
+      "mean": 4.943,
+      "sample_sd": 0
+    },
+    "profile-matching-position.jsonl:enrolled-id1-capture/status-00": {
+      "n": 45,
+      "minimum": 98.409,
+      "median": 99.062,
+      "p95": 99.57639999999999,
+      "maximum": 99.809,
+      "mean": 99.04346666666666,
+      "sample_sd": 0.3338487409264589
+    },
+    "profile-matching-position.jsonl:enrolled-id1-convert/status-00": {
+      "n": 46,
+      "minimum": 278.825,
+      "median": 290.9665,
+      "p95": 292.59375,
+      "maximum": 293.16,
+      "mean": 290.27617391304346,
+      "sample_sd": 2.1589151730991416
+    },
+    "profile-matching-position.jsonl:enrolled-id1-search/status-00": {
+      "n": 22,
+      "minimum": 22.566,
+      "median": 36.9335,
+      "p95": 45.971199999999996,
+      "maximum": 46.163,
+      "mean": 35.842,
+      "sample_sd": 8.424280480791674
+    },
+    "profile-matching-position.jsonl:enrolled-id1-capture/status-02": {
+      "n": 5,
+      "minimum": 4.279,
+      "median": 4.326,
+      "p95": 96.47419999999998,
+      "maximum": 119.51,
+      "mean": 27.3534,
+      "sample_sd": 51.51710968503571
+    },
+    "profile-matching-position.jsonl:enrolled-id1-convert/status-07": {
+      "n": 4,
+      "minimum": 8.31,
+      "median": 146.154,
+      "p95": 285.1674,
+      "maximum": 285.375,
+      "mean": 146.49824999999998,
+      "sample_sd": 159.56300561507567
+    },
+    "profile-matching-position.jsonl:enrolled-id1-search/status-09": {
+      "n": 28,
+      "minimum": 5.977,
+      "median": 69.65350000000001,
+      "p95": 71.74755,
+      "maximum": 71.757,
+      "mean": 54.18696428571429,
+      "sample_sd": 24.780128242997815
+    },
+    "profile-post-enroll-inventory.jsonl:inventory/status-00": {
+      "n": 4,
+      "minimum": 4.732,
+      "median": 6.011,
+      "p95": 10.380249999999998,
+      "maximum": 10.963,
+      "mean": 6.92925,
+      "sample_sd": 2.890351232981901
+    },
+    "profile-standard-search-sequence.jsonl:verify/status-00": {
+      "n": 1,
+      "minimum": 4.955,
+      "median": 4.955,
+      "p95": 4.955,
+      "maximum": 4.955,
+      "mean": 4.955,
+      "sample_sd": 0
+    },
+    "profile-standard-search-sequence.jsonl:unattended-sequence-capture/status-02": {
+      "n": 50,
+      "minimum": 4.297,
+      "median": 4.302,
+      "p95": 4.30455,
+      "maximum": 4.337,
+      "mean": 4.30274,
+      "sample_sd": 0.005157954031970234
+    },
+    "profile-standard-search-sequence.jsonl:unattended-sequence-convert/status-07": {
+      "n": 50,
+      "minimum": 7.971,
+      "median": 8.188,
+      "p95": 8.316,
+      "maximum": 8.316,
+      "mean": 8.19382,
+      "sample_sd": 0.09776495970918618
+    },
+    "profile-standard-search-sequence.jsonl:unattended-sequence-search/status-09": {
+      "n": 50,
+      "minimum": 5.947,
+      "median": 5.951,
+      "p95": 5.9648,
+      "maximum": 5.977,
+      "mean": 5.952,
+      "sample_sd": 0.006037299031175922
+    },
+    "profile-unattended-sequence.jsonl:verify/status-00": {
+      "n": 1,
+      "minimum": 4.953,
+      "median": 4.953,
+      "p95": 4.953,
+      "maximum": 4.953,
+      "mean": 4.953,
+      "sample_sd": 0
+    },
+    "profile-unattended-sequence.jsonl:unattended-sequence-capture/status-02": {
+      "n": 50,
+      "minimum": 4.279,
+      "median": 4.296,
+      "p95": 4.298,
+      "maximum": 4.299,
+      "mean": 4.2959,
+      "sample_sd": 0.002704870889823081
+    },
+    "profile-unattended-sequence.jsonl:unattended-sequence-convert/status-07": {
+      "n": 50,
+      "minimum": 8.064,
+      "median": 8.1765,
+      "p95": 8.25755,
+      "maximum": 8.287,
+      "mean": 8.18238,
+      "sample_sd": 0.0508526843952615
+    },
+    "profile-unattended-sequence.jsonl:unattended-sequence-search/status-fc": {
+      "n": 50,
+      "minimum": 5.12,
+      "median": 5.123,
+      "p95": 5.124,
+      "maximum": 5.125,
+      "mean": 5.12268,
+      "sample_sd": 0.0010190031142928626
+    },
+    "profile-unattended.jsonl:verify/status-00": {
+      "n": 1,
+      "minimum": 4.954,
+      "median": 4.954,
+      "p95": 4.954,
+      "maximum": 4.954,
+      "mean": 4.954,
+      "sample_sd": 0
+    },
+    "profile-unattended.jsonl:parameters/status-00": {
+      "n": 20,
+      "minimum": 7.047,
+      "median": 7.051,
+      "p95": 7.0526,
+      "maximum": 7.064,
+      "mean": 7.0511,
+      "sample_sd": 0.0032589956476772076
+    },
+    "profile-unattended.jsonl:count/status-00": {
+      "n": 20,
+      "minimum": 4.723,
+      "median": 4.7485,
+      "p95": 4.7523,
+      "maximum": 4.758,
+      "mean": 4.7395499999999995,
+      "sample_sd": 0.013311945565425105
+    },
+    "profile-unattended.jsonl:capture/status-02": {
+      "n": 50,
+      "minimum": 4.292,
+      "median": 4.295,
+      "p95": 4.29755,
+      "maximum": 4.309,
+      "mean": 4.29482,
+      "sample_sd": 0.0025208518158652414
+    }
+  },
+  "cost_us_per_scan": {
+    "fault-harness/method": {
+      "n": 21,
+      "minimum": 204.433,
+      "median": 204.433,
+      "p95": 204.433,
+      "maximum": 204.494,
+      "mean": 204.43590476190477,
+      "sample_sd": 0.013311291304397073
+    },
+    "fault-harness/pr143": {
+      "n": 21,
+      "minimum": 155.844,
+      "median": 155.845,
+      "p95": 155.847,
+      "maximum": 155.89,
+      "mean": 155.8467619047619,
+      "sample_sd": 0.00993430803782707
+    },
+    "fault-harness/stock": {
+      "n": 21,
+      "minimum": 153.261,
+      "median": 154.85,
+      "p95": 154.85,
+      "maximum": 154.879,
+      "mean": 154.7112380952381,
+      "sample_sd": 0.44467548895367326
+    },
+    "production/method": {
+      "n": 21,
+      "minimum": 74.415,
+      "median": 74.415,
+      "p95": 74.415,
+      "maximum": 74.614,
+      "mean": 74.4244761904762,
+      "sample_sd": 0.043425360156962065
+    },
+    "production/pr143": {
+      "n": 21,
+      "minimum": 25.857,
+      "median": 25.858,
+      "p95": 25.858,
+      "maximum": 25.998,
+      "mean": 25.864619047619048,
+      "sample_sd": 0.030562192641360463
+    },
+    "production/stock": {
+      "n": 21,
+      "minimum": 24.941,
+      "median": 24.941,
+      "p95": 24.953,
+      "maximum": 25.071,
+      "mean": 24.947761904761904,
+      "sample_sd": 0.028358252347253487
+    }
+  }
+}

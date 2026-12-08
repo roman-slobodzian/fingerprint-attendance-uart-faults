@@ -1,0 +1,127 @@
+subject	scenario	busy	scan	truth_match	result	start_ms	elapsed_ms	commands
+method-full	none	queues	1	1	E:ok	10000	3350	3
+method-full	none	queues	2	0	U:ok	16350	2150	3
+method-full	none	queues	3	1	E:ok	21500	2150	3
+method-full	none	queues	4	0	U:ok	26650	2150	3
+method-full	none	queues	5	1	E:ok	31800	2150	3
+method-full	none	queues	6	0	U:ok	36950	2150	3
+method-full	none	queues	7	1	E:ok	42100	2150	3
+method-full	none	queues	8	0	U:ok	47250	2150	3
+method-full	none	queues	9	1	E:ok	52400	2150	3
+method-full	none	drops	1	1	E:ok	10000	3350	3
+method-full	none	drops	2	0	U:ok	16350	2150	3
+method-full	none	drops	3	1	E:ok	21500	2150	3
+method-full	none	drops	4	0	U:ok	26650	2150	3
+method-full	none	drops	5	1	E:ok	31800	2150	3
+method-full	none	drops	6	0	U:ok	36950	2150	3
+method-full	none	drops	7	1	E:ok	42100	2150	3
+method-full	none	drops	8	0	U:ok	47250	2150	3
+method-full	none	drops	9	1	E:ok	52400	2150	3
+method-full	getImage reply lost	queues	1	1	E:rej	10000	3400	1
+method-full	getImage reply lost	queues	2	0	U:ok	16400	2150	3
+method-full	getImage reply lost	queues	3	1	E:ok	21550	2150	3
+method-full	getImage reply lost	queues	4	0	U:ok	26700	2150	3
+method-full	getImage reply lost	queues	5	1	E:ok	31850	2150	3
+method-full	getImage reply lost	queues	6	0	U:ok	37000	2150	3
+method-full	getImage reply lost	queues	7	1	E:ok	42150	2150	3
+method-full	getImage reply lost	queues	8	0	U:ok	47300	2150	3
+method-full	getImage reply lost	queues	9	1	E:ok	52450	2150	3
+method-full	getImage reply lost	drops	1	1	E:rej	10000	3400	1
+method-full	getImage reply lost	drops	2	0	U:ok	16400	2150	3
+method-full	getImage reply lost	drops	3	1	E:ok	21550	2150	3
+method-full	getImage reply lost	drops	4	0	U:ok	26700	2150	3
+method-full	getImage reply lost	drops	5	1	E:ok	31850	2150	3
+method-full	getImage reply lost	drops	6	0	U:ok	37000	2150	3
+method-full	getImage reply lost	drops	7	1	E:ok	42150	2150	3
+method-full	getImage reply lost	drops	8	0	U:ok	47300	2150	3
+method-full	getImage reply lost	drops	9	1	E:ok	52450	2150	3
+method-full	image2Tz reply lost	queues	1	1	E:rej	10000	4450	2
+method-full	image2Tz reply lost	queues	2	0	U:ok	17450	2150	3
+method-full	image2Tz reply lost	queues	3	1	E:ok	22600	2150	3
+method-full	image2Tz reply lost	queues	4	0	U:ok	27750	2150	3
+method-full	image2Tz reply lost	queues	5	1	E:ok	32900	2150	3
+method-full	image2Tz reply lost	queues	6	0	U:ok	38050	2150	3
+method-full	image2Tz reply lost	queues	7	1	E:ok	43200	2150	3
+method-full	image2Tz reply lost	queues	8	0	U:ok	48350	2150	3
+method-full	image2Tz reply lost	queues	9	1	E:ok	53500	2150	3
+method-full	image2Tz reply lost	drops	1	1	E:rej	10000	4450	2
+method-full	image2Tz reply lost	drops	2	0	U:ok	17450	2150	3
+method-full	image2Tz reply lost	drops	3	1	E:ok	22600	2150	3
+method-full	image2Tz reply lost	drops	4	0	U:ok	27750	2150	3
+method-full	image2Tz reply lost	drops	5	1	E:ok	32900	2150	3
+method-full	image2Tz reply lost	drops	6	0	U:ok	38050	2150	3
+method-full	image2Tz reply lost	drops	7	1	E:ok	43200	2150	3
+method-full	image2Tz reply lost	drops	8	0	U:ok	48350	2150	3
+method-full	image2Tz reply lost	drops	9	1	E:ok	53500	2150	3
+method-full	search reply lost	queues	1	1	E:rej	10000	5500	3
+method-full	search reply lost	queues	2	0	U:ok	18500	2150	3
+method-full	search reply lost	queues	3	1	E:ok	23650	2150	3
+method-full	search reply lost	queues	4	0	U:ok	28800	2150	3
+method-full	search reply lost	queues	5	1	E:ok	33950	2150	3
+method-full	search reply lost	queues	6	0	U:ok	39100	2150	3
+method-full	search reply lost	queues	7	1	E:ok	44250	2150	3
+method-full	search reply lost	queues	8	0	U:ok	49400	2150	3
+method-full	search reply lost	queues	9	1	E:ok	54550	2150	3
+method-full	search reply lost	drops	1	1	E:rej	10000	5500	3
+method-full	search reply lost	drops	2	0	U:ok	18500	2150	3
+method-full	search reply lost	drops	3	1	E:ok	23650	2150	3
+method-full	search reply lost	drops	4	0	U:ok	28800	2150	3
+method-full	search reply lost	drops	5	1	E:ok	33950	2150	3
+method-full	search reply lost	drops	6	0	U:ok	39100	2150	3
+method-full	search reply lost	drops	7	1	E:ok	44250	2150	3
+method-full	search reply lost	drops	8	0	U:ok	49400	2150	3
+method-full	search reply lost	drops	9	1	E:ok	54550	2150	3
+method-full	getImage reply late (1100 ms)	queues	1	1	E:rej	10000	3400	1
+method-full	getImage reply late (1100 ms)	queues	2	0	U:ok	16400	2150	3
+method-full	getImage reply late (1100 ms)	queues	3	1	E:ok	21550	2150	3
+method-full	getImage reply late (1100 ms)	queues	4	0	U:ok	26700	2150	3
+method-full	getImage reply late (1100 ms)	queues	5	1	E:ok	31850	2150	3
+method-full	getImage reply late (1100 ms)	queues	6	0	U:ok	37000	2150	3
+method-full	getImage reply late (1100 ms)	queues	7	1	E:ok	42150	2150	3
+method-full	getImage reply late (1100 ms)	queues	8	0	U:ok	47300	2150	3
+method-full	getImage reply late (1100 ms)	queues	9	1	E:ok	52450	2150	3
+method-full	getImage reply late (1100 ms)	drops	1	1	E:rej	10000	3400	1
+method-full	getImage reply late (1100 ms)	drops	2	0	U:ok	16400	2150	3
+method-full	getImage reply late (1100 ms)	drops	3	1	E:ok	21550	2150	3
+method-full	getImage reply late (1100 ms)	drops	4	0	U:ok	26700	2150	3
+method-full	getImage reply late (1100 ms)	drops	5	1	E:ok	31850	2150	3
+method-full	getImage reply late (1100 ms)	drops	6	0	U:ok	37000	2150	3
+method-full	getImage reply late (1100 ms)	drops	7	1	E:ok	42150	2150	3
+method-full	getImage reply late (1100 ms)	drops	8	0	U:ok	47300	2150	3
+method-full	getImage reply late (1100 ms)	drops	9	1	E:ok	52450	2150	3
+method-full	image2Tz reply late (1100 ms)	queues	1	1	E:rej	10000	4450	2
+method-full	image2Tz reply late (1100 ms)	queues	2	0	U:ok	17450	2150	3
+method-full	image2Tz reply late (1100 ms)	queues	3	1	E:ok	22600	2150	3
+method-full	image2Tz reply late (1100 ms)	queues	4	0	U:ok	27750	2150	3
+method-full	image2Tz reply late (1100 ms)	queues	5	1	E:ok	32900	2150	3
+method-full	image2Tz reply late (1100 ms)	queues	6	0	U:ok	38050	2150	3
+method-full	image2Tz reply late (1100 ms)	queues	7	1	E:ok	43200	2150	3
+method-full	image2Tz reply late (1100 ms)	queues	8	0	U:ok	48350	2150	3
+method-full	image2Tz reply late (1100 ms)	queues	9	1	E:ok	53500	2150	3
+method-full	image2Tz reply late (1100 ms)	drops	1	1	E:rej	10000	4450	2
+method-full	image2Tz reply late (1100 ms)	drops	2	0	U:ok	17450	2150	3
+method-full	image2Tz reply late (1100 ms)	drops	3	1	E:ok	22600	2150	3
+method-full	image2Tz reply late (1100 ms)	drops	4	0	U:ok	27750	2150	3
+method-full	image2Tz reply late (1100 ms)	drops	5	1	E:ok	32900	2150	3
+method-full	image2Tz reply late (1100 ms)	drops	6	0	U:ok	38050	2150	3
+method-full	image2Tz reply late (1100 ms)	drops	7	1	E:ok	43200	2150	3
+method-full	image2Tz reply late (1100 ms)	drops	8	0	U:ok	48350	2150	3
+method-full	image2Tz reply late (1100 ms)	drops	9	1	E:ok	53500	2150	3
+method-full	search reply late (1100 ms)	queues	1	1	E:rej	10000	5500	3
+method-full	search reply late (1100 ms)	queues	2	0	U:ok	18500	2150	3
+method-full	search reply late (1100 ms)	queues	3	1	E:ok	23650	2150	3
+method-full	search reply late (1100 ms)	queues	4	0	U:ok	28800	2150	3
+method-full	search reply late (1100 ms)	queues	5	1	E:ok	33950	2150	3
+method-full	search reply late (1100 ms)	queues	6	0	U:ok	39100	2150	3
+method-full	search reply late (1100 ms)	queues	7	1	E:ok	44250	2150	3
+method-full	search reply late (1100 ms)	queues	8	0	U:ok	49400	2150	3
+method-full	search reply late (1100 ms)	queues	9	1	E:ok	54550	2150	3
+method-full	search reply late (1100 ms)	drops	1	1	E:rej	10000	5500	3
+method-full	search reply late (1100 ms)	drops	2	0	U:ok	18500	2150	3
+method-full	search reply late (1100 ms)	drops	3	1	E:ok	23650	2150	3
+method-full	search reply late (1100 ms)	drops	4	0	U:ok	28800	2150	3
+method-full	search reply late (1100 ms)	drops	5	1	E:ok	33950	2150	3
+method-full	search reply late (1100 ms)	drops	6	0	U:ok	39100	2150	3
+method-full	search reply late (1100 ms)	drops	7	1	E:ok	44250	2150	3
+method-full	search reply late (1100 ms)	drops	8	0	U:ok	49400	2150	3
+method-full	search reply late (1100 ms)	drops	9	1	E:ok	54550	2150	3

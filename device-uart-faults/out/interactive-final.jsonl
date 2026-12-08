@@ -1,0 +1,36 @@
+{"kind":"console","text":"ets Jul 29 2019 12:21:46\r\n","host_utc":"2026-11-22T16:28:43.259524+00:00"}
+{"kind":"console","text":"\r\n","host_utc":"2026-11-22T16:28:43.260102+00:00"}
+{"kind":"console","text":"rst:0x1 (POWERON_RESET),boot:0x17 (SPI_FAST_FLASH_BOOT)\r\n","host_utc":"2026-11-22T16:28:43.264987+00:00"}
+{"kind":"console","text":"configsip: 0, SPIWP:0xee\r\n","host_utc":"2026-11-22T16:28:43.267761+00:00"}
+{"kind":"console","text":"clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00\r\n","host_utc":"2026-11-22T16:28:43.273294+00:00"}
+{"kind":"console","text":"mode:DIO, clock div:2\r\n","host_utc":"2026-11-22T16:28:43.276033+00:00"}
+{"kind":"console","text":"load:0x3fff0030,len:1184\r\n","host_utc":"2026-11-22T16:28:43.278913+00:00"}
+{"kind":"console","text":"load:0x40078000,len:13232\r\n","host_utc":"2026-11-22T16:28:43.281595+00:00"}
+{"kind":"console","text":"load:0x40080400,len:3028\r\n","host_utc":"2026-11-22T16:28:43.281719+00:00"}
+{"kind":"console","text":"entry 0x400805e4\r\n","host_utc":"2026-11-22T16:28:43.285004+00:00"}
+{"kind":"console","text":"Fingerprint sensor found!\r\n","host_utc":"2026-11-22T16:28:43.524708+00:00"}
+{"kind":"live-ready","mode":"method_offline","parameters_status":0,"capacity_reported":150,"count_status":0,"template_count_reported":2,"access_gpio":2,"host_utc":"2026-11-22T16:28:43.573696+00:00"}
+{"device":{"kind":"touch-level","gpio":4,"level":1},"label":"final-uninjected-touch-check","host_utc":"2026-11-22T16:28:43.578536+00:00"}
+{"device":{"kind":"touch-level","gpio":4,"level":0},"label":"final-uninjected-touch-check","host_utc":"2026-11-22T16:30:35.386109+00:00"}
+{"device":{"kind":"background-gap","us":774832,"max_us":774832,"calls":76476276},"label":"final-uninjected-touch-check","host_utc":"2026-11-22T16:30:36.189112+00:00"}
+{"device":{"kind":"decision","access_granted":false,"id":65535,"score":0,"reason":"sensor-refusal","gpio":2,"gpio_readback":0},"label":"final-uninjected-touch-check","host_utc":"2026-11-22T16:30:36.494263+00:00"}
+{"device":{"kind":"background-gap","us":2352768,"max_us":2352768,"calls":76476277},"label":"final-uninjected-touch-check","host_utc":"2026-11-22T16:30:38.542130+00:00"}
+{"device":{"kind":"background-gap","us":119321,"max_us":2352768,"calls":76476279},"label":"final-uninjected-touch-check","host_utc":"2026-11-22T16:30:38.687762+00:00"}
+{"device":{"kind":"background-gap","us":119083,"max_us":2352768,"calls":76476316},"label":"final-uninjected-touch-check","host_utc":"2026-11-22T16:30:38.986306+00:00"}
+{"device":{"kind":"background-gap","us":120083,"max_us":2352768,"calls":76476353},"label":"final-uninjected-touch-check","host_utc":"2026-11-22T16:30:39.286201+00:00"}
+{"device":{"kind":"touch-level","gpio":4,"level":1},"label":"final-uninjected-touch-check","host_utc":"2026-11-22T16:30:39.289578+00:00"}
+{"device":{"kind":"background-gap","us":119122,"max_us":2352768,"calls":76476390},"label":"final-uninjected-touch-check","host_utc":"2026-11-22T16:30:39.585236+00:00"}
+{"device":{"kind":"touch-level","gpio":4,"level":0},"label":"final-uninjected-touch-check","host_utc":"2026-11-22T16:30:39.588932+00:00"}
+{"device":{"kind":"background-gap","us":119083,"max_us":2352768,"calls":76476427},"label":"final-uninjected-touch-check","host_utc":"2026-11-22T16:30:39.884111+00:00"}
+{"device":{"kind":"background-gap","us":119083,"max_us":2352768,"calls":76476464},"label":"final-uninjected-touch-check","host_utc":"2026-11-22T16:30:40.183187+00:00"}
+{"device":{"kind":"background-gap","us":119122,"max_us":2352768,"calls":76476501},"label":"final-uninjected-touch-check","host_utc":"2026-11-22T16:30:40.482094+00:00"}
+{"device":{"kind":"background-gap","us":119121,"max_us":2352768,"calls":76476538},"label":"final-uninjected-touch-check","host_utc":"2026-11-22T16:30:40.782524+00:00"}
+{"device":{"kind":"background-gap","us":119083,"max_us":2352768,"calls":76476575},"label":"final-uninjected-touch-check","host_utc":"2026-11-22T16:30:41.080969+00:00"}
+{"device":{"kind":"background-gap","us":119083,"max_us":2352768,"calls":76476612},"label":"final-uninjected-touch-check","host_utc":"2026-11-22T16:30:41.379006+00:00"}
+{"device":{"kind":"background-gap","us":119380,"max_us":2352768,"calls":76476648},"label":"final-uninjected-touch-check","host_utc":"2026-11-22T16:30:41.714911+00:00"}
+{"device":{"kind":"background-gap","us":120028,"max_us":2352768,"calls":76476685},"label":"final-uninjected-touch-check","host_utc":"2026-11-22T16:30:42.015182+00:00"}
+{"device":{"kind":"touch-level","gpio":4,"level":1},"label":"final-uninjected-touch-check","host_utc":"2026-11-22T16:30:42.018797+00:00"}
+{"device":{"kind":"background-gap","us":125024,"max_us":2352768,"calls":76476722},"label":"final-uninjected-touch-check","host_utc":"2026-11-22T16:30:42.320302+00:00"}
+{"device":{"kind":"touch-level","gpio":4,"level":0},"label":"final-uninjected-touch-check","host_utc":"2026-11-22T16:30:42.323828+00:00"}
+{"device":{"kind":"decision","access_granted":true,"id":1,"score":75,"reason":"ok","gpio":2,"gpio_readback":1},"label":"final-uninjected-touch-check","host_utc":"2026-11-22T16:30:42.662445+00:00"}
+{"kind":"interactive-check-complete","accepted":1,"refused":1,"host_utc":"2026-11-22T16:30:42.664109+00:00"}

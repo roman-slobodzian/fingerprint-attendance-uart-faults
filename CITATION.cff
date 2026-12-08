@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article listed under preferred-citation."
+title: 'Code and data for "Method for fail-safe processing of biometric sensor responses in embedded attendance and access control terminals"'
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Slobodzian
+    given-names: Roman
+    affiliation: Khmelnytskyi National University
+    orcid: "https://orcid.org/0009-0000-3148-6662"
+  - family-names: Pavlova
+    given-names: Olha
+    affiliation: Khmelnytskyi National University
+    orcid: "https://orcid.org/0000-0001-7019-0354"
+preferred-citation:
+  type: article
+  title: "Method for fail-safe processing of biometric sensor responses in embedded attendance and access control terminals"
+  authors:
+    - family-names: Slobodzian
+      given-names: Roman
+      affiliation: Khmelnytskyi National University
+      orcid: "https://orcid.org/0009-0000-3148-6662"
+    - family-names: Pavlova
+      given-names: Olha
+      affiliation: Khmelnytskyi National University
+      orcid: "https://orcid.org/0000-0001-7019-0354"
+  journal: "Bulletin of V. N. Karazin Kharkiv National University, series Mathematical modelling. Information technology. Automated control systems"
+  year: 2026

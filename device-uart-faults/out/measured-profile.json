@@ -1,0 +1,44 @@
+{
+  "capacity": 150,
+  "address": "ffffffff",
+  "search_command": 4,
+  "not_found_payload_bytes": 5,
+  "timeout_ms": 1000,
+  "recovery_guard_ms": 650,
+  "quiet_ms": 20,
+  "recovery_limit_ms": 850,
+  "gpio": 2,
+  "max_observed_reply_ms": 293.16,
+  "max_observed_within_frame_gap_ms": 1.823,
+  "rule": "timeout=max(1000,ceil(3*max_reply/100)*100); quiet=max(20,ceil(4*max_gap/5)*5); guard=max(250,ceil((2*max_reply+quiet)/50)*50); limit=guard+max(200,5*quiet)",
+  "scope": "Local test profile, two occupied templates; no guaranteed latency bound or full-library/power-cycle/broker-load qualification.",
+  "payload_shapes": {
+    "01/00": [
+      1
+    ],
+    "01/02": [
+      1
+    ],
+    "02/00": [
+      1
+    ],
+    "02/07": [
+      1
+    ],
+    "04/00": [
+      5
+    ],
+    "04/09": [
+      5
+    ]
+  },
+  "inputs": {
+    "profile-enrolled-id1.jsonl": "f7ccabd72d475655ff41c10220f5bdcb6adfdb55d373482170ba95a49f0b0b71",
+    "profile-id1-repositioned.jsonl": "ab9cf1d3578431765171c9fc496ce939958aeacb0087e1bf550bfb029647a2fc",
+    "profile-id1-stable-check.jsonl": "e5736f1cd9b40ace0406360b146bea15af7ec391b6b984713d3498921888fb77",
+    "profile-matching-position.jsonl": "32e0abd7c2d03fb6d6ec075edd156295ea962281ed3cb23273b4f76bf3d6746f",
+    "profile-standard-search-sequence.jsonl": "e5c7948ca522c566001a80b23705ce52fe002717466e8c2499ae9ef33367fe89",
+    "profile-unattended-sequence.jsonl": "abbd5c6634a4bc88f37a99680df5105420ba12866ccd5b35da91920f07ceee0a",
+    "profile-unattended.jsonl": "424d1ee725e2368188da42aa756134047b61704f3416dd31afdc7ac75376de88"
+  }
+}

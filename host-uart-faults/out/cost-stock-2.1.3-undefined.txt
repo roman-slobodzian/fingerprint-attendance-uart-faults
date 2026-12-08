@@ -1,0 +1,3 @@
+___stack_chk_fail
+___stack_chk_guard
+_g_now_ms
