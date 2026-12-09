@@ -93,4 +93,4 @@ Third-party code keeps its own license; each copy includes its original license 
 
 ## How to cite
 
-Please cite the article. Citation metadata for the article and this repository is in [CITATION.cff](CITATION.cff).
+Please cite the article. Version 1.0.0 of this repository, on which the article's results are based, is archived on Zenodo: [10.5281/zenodo.25003210](https://doi.org/10.5281/zenodo.25003210). Citation metadata for the article and this repository is in [CITATION.cff](CITATION.cff).
